@@ -22,6 +22,9 @@ blocks by hand — they are overwritten by `make sync-readme`.
      period: "2026+"
      category: Digital-CodeGen      # see data/categories.yaml
      subcategory: "RTL Generation, RAG"
+     first_author: "Example Author"
+     corresponding_author: "Example PI"    # use "—" if not stated
+     affiliation: "University A; Company B"
      method_tags: [rtl, rag]
      url: https://arxiv.org/abs/XXXX.XXXXX
      source: awesome_llm_circuit_agent

@@ -647,181 +647,181 @@ flowchart TB
 
 ### 📝 Code Generation & Synthesis
 
-| Title | Venue | Date | Code | Topic |
-|:------|:-----:|:----:|:----:|:------|
-| [**RTLREX: LLM-Guided Framework for Exact High-Level RTL Recovery**](https://arxiv.org/abs/2611.10798) | arXiv | 2026.11 | [GitHub](https://github.com/wuqian-tang/RTLREX) | RTL Recovery, Tool-Grounded Reasoning, Sequential Equivalence |
-| [**Search-Guided Reasoning Trace Curation for Verilog Generation**](https://arxiv.org/abs/2610.37706) | arXiv | 2026.10 | - | Verilog Generation, MCTS, Verifier-Guided Trace Curation, Supervised Fine-Tuning |
-| [**CorrectRTL: Boost RTL Generation Quality Through Automated Self-Correction with Instruction Decomposition**](https://arxiv.org/abs/2610.24977) | ICCAD 2026 | 2026.10 | [Benchmark and Dataset](https://github.com/hkust-zhiyao/CorrectRTL) | RTL Generation, Instruction Decomposition, Assertion-Guided Correction, ScaleBench |
-| [**SpecLens: LLM-Based Verilog Generation with Specification-Derived Constraints via Behavioral Divergence**](https://arxiv.org/abs/2609.16729) | ASP-DAC 2027 | 2026.09 | [Code](https://anonymous.4open.science/r/SpecLens-4632/) | Verilog Generation, Specification-Derived Constraints, Behavioral Divergence, Spec-to-RTL |
-| [**RTLGuard: A Lightweight Teacher-Student Defense for Poisoned RTL Code Generation Models**](https://arxiv.org/abs/2608.26049) | ICCAD 2026 | 2026.08 | - | RTL Code Generation, Backdoor Defense, Teacher-Student Learning, Knowledge Distillation |
-| [**Execution-Anchored Hallucination Calibration Reranking for Verilog Code Generation**](https://arxiv.org/abs/2608.22938) | arXiv | 2026.08 | - | Verilog Generation, Candidate Reranking, Execution Verification, Hallucination Calibration |
-| [**SeqFeed: Improving Agentic RTL Code Generation with Sequential Behavior Feedback**](https://arxiv.org/abs/2608.16934) | arXiv | 2026.08 | - | Agentic RTL Generation, Sequential Feedback, Waveform Querying, Dependency Tracing |
-| [**HINT: Toward an Executable Hardware-Intent Representation Layer for LLM-Driven RTL Generation**](https://arxiv.org/abs/2608.07625) | arXiv | 2026.08 | - | Hardware-Intent IR, Pre-RTL Checking, RTL Lowering, Staged Workflow |
-| [**RTLCurator: Label-Efficient Data Curation for RTL Generation**](https://arxiv.org/abs/2607.29283) | arXiv | 2026.07 | - | RTL Generation, Data Curation, Label Efficiency, Behavior-Aware Filtering |
-| [**CircuitWeave: Topology-Behavior Alignment for Executable Multimodal RTL Generation**](https://arxiv.org/abs/2607.23523) | arXiv | 2026.07 | [Dataset](https://huggingface.co/datasets/fengjiahao0421/CircuitWeave) | Multimodal RTL Generation, Topology-Behavior Alignment, Circuit Contracts |
-| [**VClare: Resolving Imperfect Specifications in LLM-Based Verilog Generation**](https://arxiv.org/abs/2607.24854) | arXiv | 2026.07 | [Code](https://anonymous.4open.science/r/VClare/) | Verilog Generation, Specification Repair, Imperfect Specifications |
-| [**VeriRefine: A Progressive Approach to Synthesizable RTL Design Generation Using LLMs**](https://arxiv.org/abs/2607.18519) | arXiv | 2026.07 | - | RTL Generation, Spec Refinement, ASTF, Agentic Repair |
-| [**LLM4RTL: Tool-Assisted LLM for RTL Generation**](https://arxiv.org/abs/2606.15500) | arXiv | 2026.06 | - | RTL Generation, Tool-Augmented LLM, JRCRC Pipeline |
-| [**EstRTL: Functional Estimation Guided RTL Code Generation**](https://arxiv.org/abs/2606.09867) | arXiv | 2026.06 | - | RTL Generation, Functional Estimation, Multi-Agent |
-| [**Programming Domain-Specific FPGA Hardblocks from HLS: An RTL Blackbox Approach**](https://arxiv.org/abs/2606.08380) | arXiv | 2026.06 | - | HLS, FPGA Hardblocks, RTL Blackbox |
-| [**CASS-RTL: Correctness-Aware Subspace Steering for RTL Generation with LLMs**](https://arxiv.org/abs/2606.05680) | arXiv | 2026.06 | [Github](https://github.com/mhakyash/CASS-RTL) | RTL Generation, Inference-time Steering, Correctness |
-| [**CPPL: A Circuit Prompt Programming Language**](https://arxiv.org/abs/2605.17892) | arXiv | 2026.05 | [Github](https://github.com/SawyDust1228/CPPL) | RTL Generation, Compiler-Mediated, CIRCT, Circuit IR |
-| [**SafeTune: Mitigating Data Poisoning in LLM Fine-Tuning for RTL Code Generation**](https://arxiv.org/abs/2604.27238) | arXiv | 2026.04 | - | RTL Code Generation, Fine-Tuning Security, Data Poisoning, Hardware Trojan |
-| [**Exploring LLM-based Verilog Code Generation with Data-Efficient Fine-Tuning and Testbench Automation**](https://arxiv.org/abs/2604.15388) | arXiv | 2026.04 | - | Verilog Generation, Data-Efficient Fine-Tuning, Testbench Automation |
-| [**Agent Factories for High Level Synthesis: How Far Can General-Purpose Coding Agents Go in Hardware Optimization?**](https://arxiv.org/abs/2603.25719) | arXiv | 2026.03 | - | HLS, Coding Agents, Multi-Agent, Hardware Optimization |
-| [**IncreRTL: Traceability-Guided Incremental RTL Generation under Requirement Evolution**](https://arxiv.org/abs/2603.25769) | arXiv | 2026.03 | - | Incremental RTL, Requirement Evolution, Traceability, EvoRTL-Bench |
-| [**MING: An Automated CNN-to-Edge MLIR HLS framework**](https://arxiv.org/abs/2602.11966) | arXiv | 2026.02 | - | HLS, MLIR, CNN, Edge Computing |
-| [**ACE-RTL: When Agentic Context Evolution Meets RTL-Specialized LLMs**](https://arxiv.org/abs/2602.10218) | arXiv | 2026.02 | - | Agentic Context Evolution, RTL-Specialized LLM |
-| [**AutoFSM: A Multi-agent Framework for FSM Code Generation with IR and SystemC-Based Testing**](https://arxiv.org/abs/2512.11398) | arXiv | 2025.12 | - | FSM, Multi-Agent, IR, SystemC |
-| [**When Forgetting Builds Reliability: LLM Unlearning for Reliable Hardware Code Generation**](https://arxiv.org/pdf/2512.05341) | arXiv | 2025.12 | - | LLM Unlearning, Hardware Code Generation |
-| [**Mitigating Hallucinations and Omissions in LLMs for Invertible Problems: An Application to Hardware Logic Design Automation**](https://arxiv.org/pdf/2512.03053) | arXiv | 2025.12 | - | Hallucination Mitigation, LCT, Autoencoder |
-| [**PrefixGPT: Prefix Adder Optimization by a Generative Pre-trained Transformer**](https://arxiv.org/abs/2511.19472) | AAAI 2026 | 2025.11 | [Github](https://github.com/Mightlaus/PrefixGPT-AAAI26) | Prefix Adder, Transformer |
-| [**QiMeng-CRUX: Narrowing the Gap between Natural Language and Verilog via Core Refined Understanding eXpression**](https://arxiv.org/abs/2511.20099) | arXiv | 2025.11 | - | NL2Verilog, CRUX |
-| [**LocalV: Exploiting Information Locality for IP-level Verilog Generation**](https://openreview.net/forum?id=jiFcyj5VLe) | ICLR 2026 | 2025.09 | - | Verilog, IP-level |
-| [**SPARC-RTL: Stochastic Prompt-Assisted RTL Code Synthesis**](https://openreview.net/forum?id=VdoEQJufI8) | ICLR 2026 | 2025.09 | - | Prompt Engineering |
-| [**VeriGRAG: Enhancing LLM-Based Verilog Code Generation with Structure-Aware Soft Prompts**](https://arxiv.org/abs/2510.15914) | arXiv | 2025.10 | - | Structure-Aware |
-| [**DeepV: A Model-Agnostic Retrieval-Augmented Framework for Verilog Code Generation**](https://arxiv.org/abs/2510.05327) | arXiv | 2025.10 | [Space](https://huggingface.co/spaces/FICS-LLM/DeepV) | RAG |
-| [**CodeV: Empowering LLMs with HDL Generation through Multi-Level Summarization**](https://arxiv.org/abs/2407.10424) | arXiv | 2024.07 | [Model](https://huggingface.co/yang-z/CodeV-DS-6.7B) | Summarization |
-| [**Data is all you need: Finetuning LLMs for Chip Design via an Automated design-data augmentation framework**](https://arxiv.org/abs/2403.11202) | DAC 2024 | 2024.03 | - | Finetuning |
-| [**VeriGen: A Large Language Model for Verilog Code Generation**](https://arxiv.org/abs/2308.00708) | arXiv | 2023.07 | [Model](https://huggingface.co/shailja/fine-tuned-codegen-2B-Verilog) | Finetuning |
-| [**Chip-Chat: Challenges and Opportunities in Conversational Hardware Design**](https://arxiv.org/pdf/2305.13243v2) | arXiv | 2023.05 | [Github](https://github.com/MJoergen/ChipChatData) | Conversational LLM, Tapeout |
-| [**RTL-LLM: Large Language Models for Hardware Design**](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2025/EECS-2025-104.pdf) | UC Berkeley | 2025 | - | Multi-Language |
+| Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [**RTLREX: LLM-Guided Framework for Exact High-Level RTL Recovery**](https://arxiv.org/abs/2611.10798) |Wuqian Tang|Wuqian Tang|National Tsing Hua University; The Chinese University of Hong Kong| arXiv | 2026.11 | [GitHub](https://github.com/wuqian-tang/RTLREX) | RTL Recovery, Tool-Grounded Reasoning, Sequential Equivalence |
+| [**Search-Guided Reasoning Trace Curation for Verilog Generation**](https://arxiv.org/abs/2610.37706) |-|-|-| arXiv | 2026.10 | - | Verilog Generation, MCTS, Verifier-Guided Trace Curation, Supervised Fine-Tuning |
+| [**CorrectRTL: Boost RTL Generation Quality Through Automated Self-Correction with Instruction Decomposition**](https://arxiv.org/abs/2610.24977) |-|-|-| ICCAD 2026 | 2026.10 | [Benchmark and Dataset](https://github.com/hkust-zhiyao/CorrectRTL) | RTL Generation, Instruction Decomposition, Assertion-Guided Correction, ScaleBench |
+| [**SpecLens: LLM-Based Verilog Generation with Specification-Derived Constraints via Behavioral Divergence**](https://arxiv.org/abs/2609.16729) |-|-|-| ASP-DAC 2027 | 2026.09 | [Code](https://anonymous.4open.science/r/SpecLens-4632/) | Verilog Generation, Specification-Derived Constraints, Behavioral Divergence, Spec-to-RTL |
+| [**RTLGuard: A Lightweight Teacher-Student Defense for Poisoned RTL Code Generation Models**](https://arxiv.org/abs/2608.26049) |-|-|-| ICCAD 2026 | 2026.08 | - | RTL Code Generation, Backdoor Defense, Teacher-Student Learning, Knowledge Distillation |
+| [**Execution-Anchored Hallucination Calibration Reranking for Verilog Code Generation**](https://arxiv.org/abs/2608.22938) |-|-|-| arXiv | 2026.08 | - | Verilog Generation, Candidate Reranking, Execution Verification, Hallucination Calibration |
+| [**SeqFeed: Improving Agentic RTL Code Generation with Sequential Behavior Feedback**](https://arxiv.org/abs/2608.16934) |-|-|-| arXiv | 2026.08 | - | Agentic RTL Generation, Sequential Feedback, Waveform Querying, Dependency Tracing |
+| [**HINT: Toward an Executable Hardware-Intent Representation Layer for LLM-Driven RTL Generation**](https://arxiv.org/abs/2608.07625) |-|-|-| arXiv | 2026.08 | - | Hardware-Intent IR, Pre-RTL Checking, RTL Lowering, Staged Workflow |
+| [**RTLCurator: Label-Efficient Data Curation for RTL Generation**](https://arxiv.org/abs/2607.29283) |-|-|-| arXiv | 2026.07 | - | RTL Generation, Data Curation, Label Efficiency, Behavior-Aware Filtering |
+| [**CircuitWeave: Topology-Behavior Alignment for Executable Multimodal RTL Generation**](https://arxiv.org/abs/2607.23523) |-|-|-| arXiv | 2026.07 | [Dataset](https://huggingface.co/datasets/fengjiahao0421/CircuitWeave) | Multimodal RTL Generation, Topology-Behavior Alignment, Circuit Contracts |
+| [**VClare: Resolving Imperfect Specifications in LLM-Based Verilog Generation**](https://arxiv.org/abs/2607.24854) |-|-|-| arXiv | 2026.07 | [Code](https://anonymous.4open.science/r/VClare/) | Verilog Generation, Specification Repair, Imperfect Specifications |
+| [**VeriRefine: A Progressive Approach to Synthesizable RTL Design Generation Using LLMs**](https://arxiv.org/abs/2607.18519) |-|-|-| arXiv | 2026.07 | - | RTL Generation, Spec Refinement, ASTF, Agentic Repair |
+| [**LLM4RTL: Tool-Assisted LLM for RTL Generation**](https://arxiv.org/abs/2606.15500) |-|-|-| arXiv | 2026.06 | - | RTL Generation, Tool-Augmented LLM, JRCRC Pipeline |
+| [**EstRTL: Functional Estimation Guided RTL Code Generation**](https://arxiv.org/abs/2606.09867) |-|-|-| arXiv | 2026.06 | - | RTL Generation, Functional Estimation, Multi-Agent |
+| [**Programming Domain-Specific FPGA Hardblocks from HLS: An RTL Blackbox Approach**](https://arxiv.org/abs/2606.08380) |-|-|-| arXiv | 2026.06 | - | HLS, FPGA Hardblocks, RTL Blackbox |
+| [**CASS-RTL: Correctness-Aware Subspace Steering for RTL Generation with LLMs**](https://arxiv.org/abs/2606.05680) |-|-|-| arXiv | 2026.06 | [Github](https://github.com/mhakyash/CASS-RTL) | RTL Generation, Inference-time Steering, Correctness |
+| [**CPPL: A Circuit Prompt Programming Language**](https://arxiv.org/abs/2605.17892) |-|-|-| arXiv | 2026.05 | [Github](https://github.com/SawyDust1228/CPPL) | RTL Generation, Compiler-Mediated, CIRCT, Circuit IR |
+| [**SafeTune: Mitigating Data Poisoning in LLM Fine-Tuning for RTL Code Generation**](https://arxiv.org/abs/2604.27238) |-|-|-| arXiv | 2026.04 | - | RTL Code Generation, Fine-Tuning Security, Data Poisoning, Hardware Trojan |
+| [**Exploring LLM-based Verilog Code Generation with Data-Efficient Fine-Tuning and Testbench Automation**](https://arxiv.org/abs/2604.15388) |-|-|-| arXiv | 2026.04 | - | Verilog Generation, Data-Efficient Fine-Tuning, Testbench Automation |
+| [**Agent Factories for High Level Synthesis: How Far Can General-Purpose Coding Agents Go in Hardware Optimization?**](https://arxiv.org/abs/2603.25719) |-|-|-| arXiv | 2026.03 | - | HLS, Coding Agents, Multi-Agent, Hardware Optimization |
+| [**IncreRTL: Traceability-Guided Incremental RTL Generation under Requirement Evolution**](https://arxiv.org/abs/2603.25769) |-|-|-| arXiv | 2026.03 | - | Incremental RTL, Requirement Evolution, Traceability, EvoRTL-Bench |
+| [**MING: An Automated CNN-to-Edge MLIR HLS framework**](https://arxiv.org/abs/2602.11966) |-|-|-| arXiv | 2026.02 | - | HLS, MLIR, CNN, Edge Computing |
+| [**ACE-RTL: When Agentic Context Evolution Meets RTL-Specialized LLMs**](https://arxiv.org/abs/2602.10218) |-|-|-| arXiv | 2026.02 | - | Agentic Context Evolution, RTL-Specialized LLM |
+| [**AutoFSM: A Multi-agent Framework for FSM Code Generation with IR and SystemC-Based Testing**](https://arxiv.org/abs/2512.11398) |-|-|-| arXiv | 2025.12 | - | FSM, Multi-Agent, IR, SystemC |
+| [**When Forgetting Builds Reliability: LLM Unlearning for Reliable Hardware Code Generation**](https://arxiv.org/pdf/2512.05341) |-|-|-| arXiv | 2025.12 | - | LLM Unlearning, Hardware Code Generation |
+| [**Mitigating Hallucinations and Omissions in LLMs for Invertible Problems: An Application to Hardware Logic Design Automation**](https://arxiv.org/pdf/2512.03053) |-|-|-| arXiv | 2025.12 | - | Hallucination Mitigation, LCT, Autoencoder |
+| [**PrefixGPT: Prefix Adder Optimization by a Generative Pre-trained Transformer**](https://arxiv.org/abs/2511.19472) |-|-|-| AAAI 2026 | 2025.11 | [Github](https://github.com/Mightlaus/PrefixGPT-AAAI26) | Prefix Adder, Transformer |
+| [**QiMeng-CRUX: Narrowing the Gap between Natural Language and Verilog via Core Refined Understanding eXpression**](https://arxiv.org/abs/2511.20099) |-|-|-| arXiv | 2025.11 | - | NL2Verilog, CRUX |
+| [**LocalV: Exploiting Information Locality for IP-level Verilog Generation**](https://openreview.net/forum?id=jiFcyj5VLe) |-|-|-| ICLR 2026 | 2025.09 | - | Verilog, IP-level |
+| [**SPARC-RTL: Stochastic Prompt-Assisted RTL Code Synthesis**](https://openreview.net/forum?id=VdoEQJufI8) |-|-|-| ICLR 2026 | 2025.09 | - | Prompt Engineering |
+| [**VeriGRAG: Enhancing LLM-Based Verilog Code Generation with Structure-Aware Soft Prompts**](https://arxiv.org/abs/2510.15914) |-|-|-| arXiv | 2025.10 | - | Structure-Aware |
+| [**DeepV: A Model-Agnostic Retrieval-Augmented Framework for Verilog Code Generation**](https://arxiv.org/abs/2510.05327) |-|-|-| arXiv | 2025.10 | [Space](https://huggingface.co/spaces/FICS-LLM/DeepV) | RAG |
+| [**CodeV: Empowering LLMs with HDL Generation through Multi-Level Summarization**](https://arxiv.org/abs/2407.10424) |-|-|-| arXiv | 2024.07 | [Model](https://huggingface.co/yang-z/CodeV-DS-6.7B) | Summarization |
+| [**Data is all you need: Finetuning LLMs for Chip Design via an Automated design-data augmentation framework**](https://arxiv.org/abs/2403.11202) |-|-|-| DAC 2024 | 2024.03 | - | Finetuning |
+| [**VeriGen: A Large Language Model for Verilog Code Generation**](https://arxiv.org/abs/2308.00708) |-|-|-| arXiv | 2023.07 | [Model](https://huggingface.co/shailja/fine-tuned-codegen-2B-Verilog) | Finetuning |
+| [**Chip-Chat: Challenges and Opportunities in Conversational Hardware Design**](https://arxiv.org/pdf/2305.13243v2) |-|-|-| arXiv | 2023.05 | [Github](https://github.com/MJoergen/ChipChatData) | Conversational LLM, Tapeout |
+| [**RTL-LLM: Large Language Models for Hardware Design**](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2025/EECS-2025-104.pdf) |-|-|-| UC Berkeley | 2025 | - | Multi-Language |
 
 ### ✅ Verification & Testing
 
-| Title | Venue | Date | Code | Topic |
-|:------|:-----:|:----:|:----:|:------|
-| [**REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback**](https://arxiv.org/abs/2611.33748) | arXiv | 2026.11 | - | RTL Bug Repair, Structured Context, Verification Feedback |
-| [**SecID: An LLM-Guided Framework for Threat-Aware Secondary Asset Identification with Quantitative RTL Analysis**](https://arxiv.org/abs/2611.33453) | arXiv | 2026.11 | - | Hardware Security, Asset Identification, Quantitative RTL Analysis |
-| [**From FIPS to FPGA with LLM Agents: Measuring What Tests and Reviews Miss in Post-Quantum Cryptographic Hardware**](https://arxiv.org/abs/2611.25339) | arXiv | 2026.11 | - | Post-Quantum Cryptography, FPGA, Hardware Verification Gaps |
-| [**Inference-Time Scaling in Agentic Hardware Verification Workflows: A Multi-Strategy Characterization Across Protocol Complexity**](https://arxiv.org/abs/2611.23905) | arXiv | 2026.11 | - | Agentic UVM Verification, Inference-Time Scaling, Protocol Complexity |
-| [**An Agentic Python Framework for LLM-Driven UVM Testbench Synthesis with Closed-Loop Compiler Feedback**](https://arxiv.org/abs/2611.16202) | arXiv | 2026.11 | - | UVM Testbench Synthesis, Compiler Feedback, Coverage Closure |
-| [**Agentic AI Meets Formal Verification in the Era of Agentic Hardware Development**](https://arxiv.org/abs/2611.13705) | arXiv | 2026.11 | - | Agentic Formal Verification, Specification, Proof Construction |
-| [**Evidence-Guided Repository-Level RTL Repair**](https://arxiv.org/abs/2610.03219) | arXiv | 2026.10 | - | Repository-Level RTL Repair, Failure Reproduction, Waveform Localization, Patch Validation |
-| [**Independent Data-Integrity Verification for LLM-Driven Functional Coverage Closure in Hardware Design**](https://arxiv.org/abs/2610.21570) | arXiv | 2026.10 | [GitHub](https://github.com/KrishnaKumarVedantam/AMBU-CovAgent/) | Coverage Closure, Simulation Reports, Scoreboard, Preliminary Data-Integrity Evaluation |
-| [**Back to the Future: Rethinking EDA Infrastructure for Agentic Systems in Chip Design Verification**](https://arxiv.org/abs/2610.06790) | arXiv | 2026.10 | - | Agentic Verification, Waveform Debugging, SQLite, RTL Traceability |
-| [**NoTB: Oracle-Free Triage of LLM-Generated RTL via Cross-Model Formal Consensus**](https://arxiv.org/abs/2608.21962) | MLCAD 2026 | 2026.08 | - | Oracle-Free Triage, Sequential Equivalence Checking, Cross-Model Consensus |
-| [**Spec-Driven Hardware Evolution via Executable Contract Refinement and Proof-Guided RTL Update**](https://arxiv.org/abs/2608.12684) | arXiv | 2026.08 | [Artifact](https://anonymous.4open.science/r/SDHE-3A6C) | RTL Evolution, Executable Contracts, Mutation Probing, Proof-Guided Repair |
-| [**LLM-Assisted Detection and Repair of Hardware Security Vulnerabilities in Verilog Designs**](https://arxiv.org/abs/2608.04907) | arXiv | 2026.08 | [Github](https://github.com/JazzCat4/LLM-CWE-Detection) | Hardware Security, CWE Detection, Verilog Repair, LLM-Assisted Verification |
-| [**Open-Source LLM-Driven Formal Verification: A Multi-Agent Pipeline for RTL Repair**](https://arxiv.org/abs/2607.28877) | arXiv | 2026.07 | [Github](https://github.com/trunghafromvietnam/rtl-repair-framework) | Formal Verification, RTL Repair, Multi-Agent, Counterexample-Guided Iteration |
-| [**CircuitProver: Agentic Lean 4 Theorem Proving with Reusable Circuit Proof Library for Hardware Verification**](https://arxiv.org/abs/2607.27259) | arXiv | 2026.07 | - | Formal Verification, Lean 4, Theorem Proving, Proof Reuse |
-| [**MechMem-RTL: Reusing Verified Mechanism Memories for LLM-Based RTL Repair**](https://arxiv.org/abs/2607.17053) | arXiv | 2026.07 | - | RTL Repair, Mechanism Memory, Verification Feedback |
-| [**Rtl2lean: Automated RTL-to-Lean Translation with Hierarchical Theorem Generation and Lemma Reuse**](https://arxiv.org/abs/2607.16855) | arXiv | 2026.07 | - | Formal Verification, RTL-to-Lean, Theorem Proving |
-| [**VeriPilot: An LLM-Powered Verilog Debugging Framework**](https://arxiv.org/abs/2606.23759) | arXiv | 2026.06 | [Github](https://github.com/YihanWn/VeriPilot) | RTL Debugging, Golden Model, CDFG |
-| [**Shift-Left High-Level Synthesis Verification via Knowledge-Augmented LLM Agent**](https://arxiv.org/abs/2606.17128) | arXiv | 2026.06 | [Github](https://github.com/cz-5f/HLS-LeVeri) | HLS Verification, Shift-Left, Knowledge Graph |
-| [**UVmarvel: an Automated LLM-aided UVM Machine for Subsystem-level RTL Verification**](https://arxiv.org/abs/2605.04704) | arXiv | 2026.05 | - | UVM Verification, Subsystem-level RTL, Stimuli Refinement |
-| [**HAVEN: Hybrid Automated Verification ENgine for UVM Testbench Synthesis with LLMs**](https://arxiv.org/abs/2604.27643) | arXiv | 2026.04 | - | UVM Testbench Generation, Verification Automation, Protocol-Aware DSL |
-| [**From Language to Logic: Bridging LLMs & Formal Representations for RTL Assertion Generation**](https://arxiv.org/abs/2604.23100) | arXiv | 2026.04 | - | SVA Generation, Formal Verification, Solver-in-the-loop |
-| [**ChatSVA: Bridging SVA Generation for Hardware Verification via Task-Specific LLMs**](https://arxiv.org/abs/2604.02811) | arXiv | 2026.04 | - | SVA Generation, Hardware Verification, Task-Specific LLMs |
-| [**Automated SVA Generation with LLMs**](https://arxiv.org/abs/2604.11044) | arXiv | 2026.04 | - | SVA Generation, Hardware Verification, LLMs |
-| [**From Indiscriminate to Targeted: Efficient RTL Verification via Functionally Key Signal-Driven LLM Assertion Generation**](https://arxiv.org/abs/2604.08932) | arXiv | 2026.04 | - | RTL Verification, Assertion Generation, Key Signal-Driven |
-| [**UCAgent: An End-to-End Agent for Block-Level Functional Verification**](https://arxiv.org/abs/2603.25768) | arXiv | 2026.03 | - | Functional Verification, Block-Level, Multi-Stage Agent |
-| [**QiMeng-CodeV-SVA: Training Specialized LLMs for Hardware Assertion Generation via RTL-Grounded Bidirectional Data Synthesis**](https://arxiv.org/abs/2603.14239) | arXiv | 2026.03 | - | Assertion Generation, NL2SVA, Data Synthesis |
-| [**AutoVeriFix+: High-Correctness RTL Generation via Trace-Aware Causal Fix and Semantic Redundancy Pruning**](https://arxiv.org/abs/2603.11489) | arXiv | 2026.03 | - | RTL Fixing, Concolic Testing, Functional Correctness |
-| [**SpecLoop: An Agentic RTL-to-Specification Framework with Formal Verification Feedback Loop**](https://arxiv.org/abs/2603.02895) | arXiv | 2026.03 | - | RTL-to-Specification, Formal Verification, Agentic |
-| [**FormalRTL: Verified RTL Synthesis at Scale**](https://arxiv.org/abs/2603.08738) | arXiv | 2026.02 | - | Verified RTL Synthesis, Formal Equivalence, Multi-Agent |
-| [**GRPO with State Mutations: Improving LLM-Based Hardware Test Plan Generation**](https://arxiv.org/abs/2601.07593) | arXiv | 2026.01 | - | Test Plan Generation, GRPO, RL |
-| [**Duet: Agentic Design Understanding via Experimentation and Testing**](https://arxiv.org/pdf/2512.06247) | arXiv | 2025.12 | - | Design Understanding, Experimentation, EDA Tools |
-| [**R3A: Reliable RTL Repair Framework with Multi-Agent Fault Localization and Stochastic Tree-of-Thoughts Patch Generation**](https://arxiv.org/abs/2511.20090) | arXiv | 2025.11 | - | RTL Repair, Multi-Agent |
-| [**TB or Not TB: Coverage-Driven Direct Preference Optimization for Verilog Stimulus Generation**](https://arxiv.org/abs/2511.15767) | arXiv | 2025.11 | - | Stimulus Gen, DPO |
-| [**Automating Hardware Design and Verification from Architectural Papers via a Neural-Symbolic Graph Framework**](https://arxiv.org/abs/2511.06067) | arXiv | 2025.11 | - | Neural-Symbolic |
-| [**Think with Self-Decoupling and Self-Verification: Automated RTL Design with Backtrack-ToT**](https://arxiv.org/abs/2511.13139) | arXiv | 2025.11 | - | Self-Verification |
-| ![Star](https://img.shields.io/github/stars/AgenticHDL/CorrectHDL.svg?style=social&label=Star) <br> [**CorrectHDL: Agentic HDL Design with LLMs Leveraging High-Level Synthesis as Reference**](https://arxiv.org/abs/2511.16395) | arXiv | 2025.11 | [Github](https://github.com/AgenticHDL/CorrectHDL) | HLS, RAG |
-| [**BugGen: A Self-Correcting Multi-Agent LLM Pipeline for Realistic RTL Bug Synthesis**](https://arxiv.org/abs/2506.10501) | arXiv | 2025.06 | - | Bug Synthesis, Multi-Agent |
-| [**VeriSynth: Learning-Based Framework for Formal Verification of Hardware Designs**](https://arxiv.org/pdf/2505.09172) | arXiv | 2025.05 | [Github](https://github.com/eelab-dev/VeriSynth) | Formal Verification |
-| [**RTL-Repair: Fast Symbolic Repair of Hardware Design Code**](https://kevinlaeufer.com/pdfs/rtl_repair_kevin_laeufer_asplos2024.pdf) | ASPLOS 2024 | 2024.04 | [Github](https://github.com/ekiwi/rtl-repair) | RTL Repair, Symbolic |
+| Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [**REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback**](https://arxiv.org/abs/2611.33748) |Tanvir Hossain|-|University of Kansas; University of Florida| arXiv | 2026.11 | - | RTL Bug Repair, Structured Context, Verification Feedback |
+| [**SecID: An LLM-Guided Framework for Threat-Aware Secondary Asset Identification with Quantitative RTL Analysis**](https://arxiv.org/abs/2611.33453) |Md Ajoad Hasan|-|Auburn University; University of Florida| arXiv | 2026.11 | - | Hardware Security, Asset Identification, Quantitative RTL Analysis |
+| [**From FIPS to FPGA with LLM Agents: Measuring What Tests and Reviews Miss in Post-Quantum Cryptographic Hardware**](https://arxiv.org/abs/2611.25339) |Jungmin Park|-|Lucid Motors; EYL Inc.| arXiv | 2026.11 | - | Post-Quantum Cryptography, FPGA, Hardware Verification Gaps |
+| [**Inference-Time Scaling in Agentic Hardware Verification Workflows: A Multi-Strategy Characterization Across Protocol Complexity**](https://arxiv.org/abs/2611.23905) |Vikash Kumar|Vikash Kumar|Arm| arXiv | 2026.11 | - | Agentic UVM Verification, Inference-Time Scaling, Protocol Complexity |
+| [**An Agentic Python Framework for LLM-Driven UVM Testbench Synthesis with Closed-Loop Compiler Feedback**](https://arxiv.org/abs/2611.16202) |Vikash Kumar|Vikash Kumar|Arm| arXiv | 2026.11 | - | UVM Testbench Synthesis, Compiler Feedback, Coverage Closure |
+| [**Agentic AI Meets Formal Verification in the Era of Agentic Hardware Development**](https://arxiv.org/abs/2611.13705) |Wenji Fang|Zhiyao Xie|Hong Kong University of Science and Technology| arXiv | 2026.11 | - | Agentic Formal Verification, Specification, Proof Construction |
+| [**Evidence-Guided Repository-Level RTL Repair**](https://arxiv.org/abs/2610.03219) |-|-|-| arXiv | 2026.10 | - | Repository-Level RTL Repair, Failure Reproduction, Waveform Localization, Patch Validation |
+| [**Independent Data-Integrity Verification for LLM-Driven Functional Coverage Closure in Hardware Design**](https://arxiv.org/abs/2610.21570) |-|-|-| arXiv | 2026.10 | [GitHub](https://github.com/KrishnaKumarVedantam/AMBU-CovAgent/) | Coverage Closure, Simulation Reports, Scoreboard, Preliminary Data-Integrity Evaluation |
+| [**Back to the Future: Rethinking EDA Infrastructure for Agentic Systems in Chip Design Verification**](https://arxiv.org/abs/2610.06790) |-|-|-| arXiv | 2026.10 | - | Agentic Verification, Waveform Debugging, SQLite, RTL Traceability |
+| [**NoTB: Oracle-Free Triage of LLM-Generated RTL via Cross-Model Formal Consensus**](https://arxiv.org/abs/2608.21962) |-|-|-| MLCAD 2026 | 2026.08 | - | Oracle-Free Triage, Sequential Equivalence Checking, Cross-Model Consensus |
+| [**Spec-Driven Hardware Evolution via Executable Contract Refinement and Proof-Guided RTL Update**](https://arxiv.org/abs/2608.12684) |-|-|-| arXiv | 2026.08 | [Artifact](https://anonymous.4open.science/r/SDHE-3A6C) | RTL Evolution, Executable Contracts, Mutation Probing, Proof-Guided Repair |
+| [**LLM-Assisted Detection and Repair of Hardware Security Vulnerabilities in Verilog Designs**](https://arxiv.org/abs/2608.04907) |-|-|-| arXiv | 2026.08 | [Github](https://github.com/JazzCat4/LLM-CWE-Detection) | Hardware Security, CWE Detection, Verilog Repair, LLM-Assisted Verification |
+| [**Open-Source LLM-Driven Formal Verification: A Multi-Agent Pipeline for RTL Repair**](https://arxiv.org/abs/2607.28877) |-|-|-| arXiv | 2026.07 | [Github](https://github.com/trunghafromvietnam/rtl-repair-framework) | Formal Verification, RTL Repair, Multi-Agent, Counterexample-Guided Iteration |
+| [**CircuitProver: Agentic Lean 4 Theorem Proving with Reusable Circuit Proof Library for Hardware Verification**](https://arxiv.org/abs/2607.27259) |-|-|-| arXiv | 2026.07 | - | Formal Verification, Lean 4, Theorem Proving, Proof Reuse |
+| [**MechMem-RTL: Reusing Verified Mechanism Memories for LLM-Based RTL Repair**](https://arxiv.org/abs/2607.17053) |-|-|-| arXiv | 2026.07 | - | RTL Repair, Mechanism Memory, Verification Feedback |
+| [**Rtl2lean: Automated RTL-to-Lean Translation with Hierarchical Theorem Generation and Lemma Reuse**](https://arxiv.org/abs/2607.16855) |-|-|-| arXiv | 2026.07 | - | Formal Verification, RTL-to-Lean, Theorem Proving |
+| [**VeriPilot: An LLM-Powered Verilog Debugging Framework**](https://arxiv.org/abs/2606.23759) |-|-|-| arXiv | 2026.06 | [Github](https://github.com/YihanWn/VeriPilot) | RTL Debugging, Golden Model, CDFG |
+| [**Shift-Left High-Level Synthesis Verification via Knowledge-Augmented LLM Agent**](https://arxiv.org/abs/2606.17128) |-|-|-| arXiv | 2026.06 | [Github](https://github.com/cz-5f/HLS-LeVeri) | HLS Verification, Shift-Left, Knowledge Graph |
+| [**UVmarvel: an Automated LLM-aided UVM Machine for Subsystem-level RTL Verification**](https://arxiv.org/abs/2605.04704) |-|-|-| arXiv | 2026.05 | - | UVM Verification, Subsystem-level RTL, Stimuli Refinement |
+| [**HAVEN: Hybrid Automated Verification ENgine for UVM Testbench Synthesis with LLMs**](https://arxiv.org/abs/2604.27643) |-|-|-| arXiv | 2026.04 | - | UVM Testbench Generation, Verification Automation, Protocol-Aware DSL |
+| [**From Language to Logic: Bridging LLMs & Formal Representations for RTL Assertion Generation**](https://arxiv.org/abs/2604.23100) |-|-|-| arXiv | 2026.04 | - | SVA Generation, Formal Verification, Solver-in-the-loop |
+| [**ChatSVA: Bridging SVA Generation for Hardware Verification via Task-Specific LLMs**](https://arxiv.org/abs/2604.02811) |-|-|-| arXiv | 2026.04 | - | SVA Generation, Hardware Verification, Task-Specific LLMs |
+| [**Automated SVA Generation with LLMs**](https://arxiv.org/abs/2604.11044) |-|-|-| arXiv | 2026.04 | - | SVA Generation, Hardware Verification, LLMs |
+| [**From Indiscriminate to Targeted: Efficient RTL Verification via Functionally Key Signal-Driven LLM Assertion Generation**](https://arxiv.org/abs/2604.08932) |-|-|-| arXiv | 2026.04 | - | RTL Verification, Assertion Generation, Key Signal-Driven |
+| [**UCAgent: An End-to-End Agent for Block-Level Functional Verification**](https://arxiv.org/abs/2603.25768) |-|-|-| arXiv | 2026.03 | - | Functional Verification, Block-Level, Multi-Stage Agent |
+| [**QiMeng-CodeV-SVA: Training Specialized LLMs for Hardware Assertion Generation via RTL-Grounded Bidirectional Data Synthesis**](https://arxiv.org/abs/2603.14239) |-|-|-| arXiv | 2026.03 | - | Assertion Generation, NL2SVA, Data Synthesis |
+| [**AutoVeriFix+: High-Correctness RTL Generation via Trace-Aware Causal Fix and Semantic Redundancy Pruning**](https://arxiv.org/abs/2603.11489) |-|-|-| arXiv | 2026.03 | - | RTL Fixing, Concolic Testing, Functional Correctness |
+| [**SpecLoop: An Agentic RTL-to-Specification Framework with Formal Verification Feedback Loop**](https://arxiv.org/abs/2603.02895) |-|-|-| arXiv | 2026.03 | - | RTL-to-Specification, Formal Verification, Agentic |
+| [**FormalRTL: Verified RTL Synthesis at Scale**](https://arxiv.org/abs/2603.08738) |-|-|-| arXiv | 2026.02 | - | Verified RTL Synthesis, Formal Equivalence, Multi-Agent |
+| [**GRPO with State Mutations: Improving LLM-Based Hardware Test Plan Generation**](https://arxiv.org/abs/2601.07593) |-|-|-| arXiv | 2026.01 | - | Test Plan Generation, GRPO, RL |
+| [**Duet: Agentic Design Understanding via Experimentation and Testing**](https://arxiv.org/pdf/2512.06247) |-|-|-| arXiv | 2025.12 | - | Design Understanding, Experimentation, EDA Tools |
+| [**R3A: Reliable RTL Repair Framework with Multi-Agent Fault Localization and Stochastic Tree-of-Thoughts Patch Generation**](https://arxiv.org/abs/2511.20090) |-|-|-| arXiv | 2025.11 | - | RTL Repair, Multi-Agent |
+| [**TB or Not TB: Coverage-Driven Direct Preference Optimization for Verilog Stimulus Generation**](https://arxiv.org/abs/2511.15767) |-|-|-| arXiv | 2025.11 | - | Stimulus Gen, DPO |
+| [**Automating Hardware Design and Verification from Architectural Papers via a Neural-Symbolic Graph Framework**](https://arxiv.org/abs/2511.06067) |-|-|-| arXiv | 2025.11 | - | Neural-Symbolic |
+| [**Think with Self-Decoupling and Self-Verification: Automated RTL Design with Backtrack-ToT**](https://arxiv.org/abs/2511.13139) |-|-|-| arXiv | 2025.11 | - | Self-Verification |
+| ![Star](https://img.shields.io/github/stars/AgenticHDL/CorrectHDL.svg?style=social&label=Star) <br> [**CorrectHDL: Agentic HDL Design with LLMs Leveraging High-Level Synthesis as Reference**](https://arxiv.org/abs/2511.16395) |-|-|-| arXiv | 2025.11 | [Github](https://github.com/AgenticHDL/CorrectHDL) | HLS, RAG |
+| [**BugGen: A Self-Correcting Multi-Agent LLM Pipeline for Realistic RTL Bug Synthesis**](https://arxiv.org/abs/2506.10501) |-|-|-| arXiv | 2025.06 | - | Bug Synthesis, Multi-Agent |
+| [**VeriSynth: Learning-Based Framework for Formal Verification of Hardware Designs**](https://arxiv.org/pdf/2505.09172) |-|-|-| arXiv | 2025.05 | [Github](https://github.com/eelab-dev/VeriSynth) | Formal Verification |
+| [**RTL-Repair: Fast Symbolic Repair of Hardware Design Code**](https://kevinlaeufer.com/pdfs/rtl_repair_kevin_laeufer_asplos2024.pdf) |-|-|-| ASPLOS 2024 | 2024.04 | [Github](https://github.com/ekiwi/rtl-repair) | RTL Repair, Symbolic |
 
 ### 🚀 Optimization (PPA-aware)
 
-| Title | Venue | Date | Code | Topic |
-|:------|:-----:|:----:|:----:|:------|
-| [**Toward Autonomous RTL and Synthesis Optimization: Benchmarking and Self-Improving Agents**](https://arxiv.org/abs/2611.13713) | arXiv | 2026.11 | - | RTL Optimization, Autonomous Benchmarking, Self-Improving Skills |
-| [**GoalEvolve: From Handcrafted Algorithm Priors to Goal-Driven Evolution of Physical Design Algorithms**](https://arxiv.org/abs/2608.16733) | arXiv | 2026.08 | - | Physical Design, Goal-Driven Evolution, Multi-Agent, Full-Flow QoR, OpenROAD |
-| [**SynAct: A Reasoning-Acting Large Language Model Agent for Adaptive Synthesis Optimization**](https://arxiv.org/abs/2608.12751) | arXiv | 2026.08 | - | Logic Synthesis, Closed-Loop Agent, WNS Optimization, Tool-Grounded Reasoning |
-| [**ARES: Adaptive Reasoning-Effort Steering for PPA- and Cost-Aware RTL Optimization with LLM Agents**](https://arxiv.org/abs/2607.27879) | arXiv | 2026.07 | - | RTL Optimization, PPA, Cost-Aware Agents, Adaptive Reasoning Effort |
-| [**AUTOGATE: Automated Clock Gating via Toggling-Aware LLM-based RTL Rewriting**](https://arxiv.org/abs/2606.17461) | arXiv | 2026.06 | - | RTL Optimization, Clock Gating, Power, Multi-Agent |
-| [**LongRTL: Graph-Similarity-Guided LLM-driven Long Context RTL Optimization**](https://arxiv.org/abs/2606.08944) | arXiv | 2026.06 | - | RTL Optimization, Long Context, Graph-RAG, Multi-Agent |
-| [**RTLScout: Joint Agentic Code and Synthesis Optimization for Efficient Digital Circuits**](https://arxiv.org/abs/2606.06530) | arXiv | 2026.06 | - | RTL Optimization, Agentic Workflow, PPA, Synthesis |
-| [**PipeRTL: Timing-Aware Pipeline Optimization at IR-Level for RTL Generation**](https://arxiv.org/abs/2605.01836) | arXiv | 2026.05 | - | RTL Optimization, Pipeline Optimization, Timing-Aware, CIRCT |
-| [**How Can Reinforcement Learning Achieve Expert-level Placement?**](https://arxiv.org/abs/2604.25191) | DAC 2026 | 2026.04 | - | Chip Placement, Reinforcement Learning, Reward Modeling, Expert Imitation |
-| [**RAG-Enhanced Kernel-Based Heuristic Synthesis (RKHS): A Structured Methodology Using Large Language Models for Hardware Design**](https://arxiv.org/abs/2604.26153) | arXiv | 2026.04 | - | HLS Scheduling, Heuristic Synthesis, RAG, LLM |
-| [**TimingLLM: A Two-Stage Retrieval-Augmented Framework for Pre-Synthesis Timing Prediction from Verilog**](https://arxiv.org/abs/2604.23602) | arXiv | 2026.04 | - | Timing Prediction, RTL Analysis, Retrieval-Augmented |
-| [**Autonomous Evolution of EDA Tools: Multi-Agent Self-Evolved ABC**](https://arxiv.org/abs/2604.15082) | arXiv | 2026.04 | - | EDA Tools, Multi-Agent, Self-Evolution, ABC |
-| [**Dr. RTL: Autonomous Agentic RTL Optimization through Tool-Grounded Self-Improvement**](https://arxiv.org/abs/2604.14989) | arXiv | 2026.04 | - | RTL Optimization, Agentic Workflow, Tool-Grounded Self-Improvement |
-| [**POET: Power-Oriented Evolutionary Tuning for LLM-Based RTL PPA Optimization**](https://arxiv.org/abs/2603.19333) | arXiv | 2026.03 | - | PPA Optimization, Power-Oriented, Evolutionary Tuning |
-| [**CODMAS: A Dialectic Multi-Agent Collaborative Framework for Structured RTL Optimization**](https://arxiv.org/abs/2603.17204) | arXiv | 2026.03 | - | RTL Optimization, Multi-Agent, PPA |
-| [**Retrieve, Schedule, Reflect: LLM Agents for Chip QoR Optimization**](https://arxiv.org/abs/2603.13767) | arXiv | 2026.03 | [Github](https://github.com/YiKangOY/Open-LLM-ECO) | QoR Optimization, Agentic Workflow, RAG |
-| [**LUMINA: LLM-Guided GPU Architecture Exploration via Bottleneck Analysis**](https://arxiv.org/abs/2603.05904) | arXiv | 2026.03 | - | GPU DSE, Bottleneck Analysis, LLM-guided |
-| [**TriGen: NPU Architecture for End-to-End Acceleration of Large Language Models based on SW-HW Co-Design**](https://arxiv.org/abs/2602.12962) | arXiv | 2026.02 | - | NPU Architecture, SW-HW Co-Design, LLM Acceleration |
-| [**Automated QoR improvement in OpenROAD with coding agents**](https://arxiv.org/abs/2601.06268) | arXiv | 2026.01 | - | OpenROAD, Coding Agents, PPA, QoR |
-| [**LLM-VeriPPA: Power, Performance, and Area Optimization aware Verilog Code Generation**](https://arxiv.org/abs/2510.15899) | arXiv | 2025.10 | - | PPA Optimization |
-| [**ChipSeek-R1: Generating Human-Surpassing RTL with LLM via Hierarchical Reward-Driven RL**](https://arxiv.org/abs/2507.04736) | arXiv | 2025.07 | - | RL, PPA |
-| ![Star](https://img.shields.io/github/stars/ABKGroup/ORFS-Agent.svg?style=social&label=Star) <br> [**ORFS-agent: Tool-Using Agents for Chip Design Optimization**](https://arxiv.org/abs/2506.08332) | arXiv | 2025.06 | [Github](https://github.com/ABKGroup/ORFS-Agent) | Physical Design |
-| [**SymRTLO: Enhancing RTL Code Optimization with LLMs and Neuron-Inspired Symbolic Reasoning**](https://arxiv.org/abs/2504.10369) | arXiv | 2025.04 | - | Symbolic Reasoning |
-| [**Improving Large Language Model Hardware Generating Quality through Post-LLM Search**](https://mlforsystems.org/assets/papers/neurips2023/paper12.pdf) | NeurIPS 2023 | 2023.12 | - | Post-LLM Search |
+| Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [**Toward Autonomous RTL and Synthesis Optimization: Benchmarking and Self-Improving Agents**](https://arxiv.org/abs/2611.13713) |Wenji Fang|Zhiyao Xie|Hong Kong University of Science and Technology| arXiv | 2026.11 | - | RTL Optimization, Autonomous Benchmarking, Self-Improving Skills |
+| [**GoalEvolve: From Handcrafted Algorithm Priors to Goal-Driven Evolution of Physical Design Algorithms**](https://arxiv.org/abs/2608.16733) |-|-|-| arXiv | 2026.08 | - | Physical Design, Goal-Driven Evolution, Multi-Agent, Full-Flow QoR, OpenROAD |
+| [**SynAct: A Reasoning-Acting Large Language Model Agent for Adaptive Synthesis Optimization**](https://arxiv.org/abs/2608.12751) |-|-|-| arXiv | 2026.08 | - | Logic Synthesis, Closed-Loop Agent, WNS Optimization, Tool-Grounded Reasoning |
+| [**ARES: Adaptive Reasoning-Effort Steering for PPA- and Cost-Aware RTL Optimization with LLM Agents**](https://arxiv.org/abs/2607.27879) |-|-|-| arXiv | 2026.07 | - | RTL Optimization, PPA, Cost-Aware Agents, Adaptive Reasoning Effort |
+| [**AUTOGATE: Automated Clock Gating via Toggling-Aware LLM-based RTL Rewriting**](https://arxiv.org/abs/2606.17461) |-|-|-| arXiv | 2026.06 | - | RTL Optimization, Clock Gating, Power, Multi-Agent |
+| [**LongRTL: Graph-Similarity-Guided LLM-driven Long Context RTL Optimization**](https://arxiv.org/abs/2606.08944) |-|-|-| arXiv | 2026.06 | - | RTL Optimization, Long Context, Graph-RAG, Multi-Agent |
+| [**RTLScout: Joint Agentic Code and Synthesis Optimization for Efficient Digital Circuits**](https://arxiv.org/abs/2606.06530) |-|-|-| arXiv | 2026.06 | - | RTL Optimization, Agentic Workflow, PPA, Synthesis |
+| [**PipeRTL: Timing-Aware Pipeline Optimization at IR-Level for RTL Generation**](https://arxiv.org/abs/2605.01836) |-|-|-| arXiv | 2026.05 | - | RTL Optimization, Pipeline Optimization, Timing-Aware, CIRCT |
+| [**How Can Reinforcement Learning Achieve Expert-level Placement?**](https://arxiv.org/abs/2604.25191) |-|-|-| DAC 2026 | 2026.04 | - | Chip Placement, Reinforcement Learning, Reward Modeling, Expert Imitation |
+| [**RAG-Enhanced Kernel-Based Heuristic Synthesis (RKHS): A Structured Methodology Using Large Language Models for Hardware Design**](https://arxiv.org/abs/2604.26153) |-|-|-| arXiv | 2026.04 | - | HLS Scheduling, Heuristic Synthesis, RAG, LLM |
+| [**TimingLLM: A Two-Stage Retrieval-Augmented Framework for Pre-Synthesis Timing Prediction from Verilog**](https://arxiv.org/abs/2604.23602) |-|-|-| arXiv | 2026.04 | - | Timing Prediction, RTL Analysis, Retrieval-Augmented |
+| [**Autonomous Evolution of EDA Tools: Multi-Agent Self-Evolved ABC**](https://arxiv.org/abs/2604.15082) |-|-|-| arXiv | 2026.04 | - | EDA Tools, Multi-Agent, Self-Evolution, ABC |
+| [**Dr. RTL: Autonomous Agentic RTL Optimization through Tool-Grounded Self-Improvement**](https://arxiv.org/abs/2604.14989) |-|-|-| arXiv | 2026.04 | - | RTL Optimization, Agentic Workflow, Tool-Grounded Self-Improvement |
+| [**POET: Power-Oriented Evolutionary Tuning for LLM-Based RTL PPA Optimization**](https://arxiv.org/abs/2603.19333) |-|-|-| arXiv | 2026.03 | - | PPA Optimization, Power-Oriented, Evolutionary Tuning |
+| [**CODMAS: A Dialectic Multi-Agent Collaborative Framework for Structured RTL Optimization**](https://arxiv.org/abs/2603.17204) |-|-|-| arXiv | 2026.03 | - | RTL Optimization, Multi-Agent, PPA |
+| [**Retrieve, Schedule, Reflect: LLM Agents for Chip QoR Optimization**](https://arxiv.org/abs/2603.13767) |-|-|-| arXiv | 2026.03 | [Github](https://github.com/YiKangOY/Open-LLM-ECO) | QoR Optimization, Agentic Workflow, RAG |
+| [**LUMINA: LLM-Guided GPU Architecture Exploration via Bottleneck Analysis**](https://arxiv.org/abs/2603.05904) |-|-|-| arXiv | 2026.03 | - | GPU DSE, Bottleneck Analysis, LLM-guided |
+| [**TriGen: NPU Architecture for End-to-End Acceleration of Large Language Models based on SW-HW Co-Design**](https://arxiv.org/abs/2602.12962) |-|-|-| arXiv | 2026.02 | - | NPU Architecture, SW-HW Co-Design, LLM Acceleration |
+| [**Automated QoR improvement in OpenROAD with coding agents**](https://arxiv.org/abs/2601.06268) |-|-|-| arXiv | 2026.01 | - | OpenROAD, Coding Agents, PPA, QoR |
+| [**LLM-VeriPPA: Power, Performance, and Area Optimization aware Verilog Code Generation**](https://arxiv.org/abs/2510.15899) |-|-|-| arXiv | 2025.10 | - | PPA Optimization |
+| [**ChipSeek-R1: Generating Human-Surpassing RTL with LLM via Hierarchical Reward-Driven RL**](https://arxiv.org/abs/2507.04736) |-|-|-| arXiv | 2025.07 | - | RL, PPA |
+| ![Star](https://img.shields.io/github/stars/ABKGroup/ORFS-Agent.svg?style=social&label=Star) <br> [**ORFS-agent: Tool-Using Agents for Chip Design Optimization**](https://arxiv.org/abs/2506.08332) |-|-|-| arXiv | 2025.06 | [Github](https://github.com/ABKGroup/ORFS-Agent) | Physical Design |
+| [**SymRTLO: Enhancing RTL Code Optimization with LLMs and Neuron-Inspired Symbolic Reasoning**](https://arxiv.org/abs/2504.10369) |-|-|-| arXiv | 2025.04 | - | Symbolic Reasoning |
+| [**Improving Large Language Model Hardware Generating Quality through Post-LLM Search**](https://mlforsystems.org/assets/papers/neurips2023/paper12.pdf) |-|-|-| NeurIPS 2023 | 2023.12 | - | Post-LLM Search |
 
 ### 🤖 Reinforcement Learning Approaches
 
-| Title | Venue | Date | Code | Topic |
-|:------|:-----:|:----:|:----:|:------|
-| [**Pareto-Optimal RTL Code Generation via Multi-Objective Reinforcement Learning with Large Language Models**](https://arxiv.org/abs/2610.26904) | COLM 2026 | 2026.10 | - | RTL Generation, Multi-Objective RL, PPA, Pareto Front, Hypervolume Contribution |
-| [**StepPRM-RTL: Stepwise Process-Reward Guided LLM Fine-Tuning for Enhanced RTL Synthesis**](https://arxiv.org/abs/2606.04246) | DAC 2026 | 2026.06 | - | RTL Generation, Process Reward Model, RAFT, MCTS |
-| [**RTLSeek: Boosting the LLM-Based RTL Generation with Diversity-Oriented RL**](https://openreview.net/forum?id=qO7g1dToiO) | ICLR 2026 | 2025.09 | - | Diversity-Oriented |
-| [**EARL: Entropy-Aware RL Alignment of LLMs for Reliable RTL Code Generation**](https://arxiv.org/abs/2511.12033) | arXiv | 2025.11 | - | Entropy-Aware |
-| ![Star](https://img.shields.io/github/stars/kmcho2019/REvolution.svg?style=social&label=Star) <br> [**REvolution: An Evolutionary Framework for RTL Generation driven by LLMs**](https://arxiv.org/abs/2510.21407) | ASP-DAC 2026 | 2025.10 | [Github](https://github.com/kmcho2019/REvolution) | Evolutionary Algo |
-| ![Star](https://img.shields.io/github/stars/omniAI-Lab/VeriRL.svg?style=social&label=Star) <br> [**VERIRL: Boosting the LLM-based Verilog Code Generation via Reinforcement Learning**](https://arxiv.org/abs/2508.18462) | arXiv | 2025.08 | [Github](https://github.com/omniAI-Lab/VeriRL) | RL |
-| ![Star](https://img.shields.io/github/stars/NellyW8/VeriReason.svg?style=social&label=Star) <br> [**VeriReason: Reinforcement Learning with Testbench Feedback for Reasoning-Enhanced Verilog**](https://openreview.net/forum?id=bkU1bQUSQD) | ICLR 2026 | 2025.09 | [Github](https://github.com/NellyW8/VeriReason) | RL, Reasoning |
-| [**Improving LLM-Based Verilog Code Generation with Data Augmentation and RL**](https://ieeexplore.ieee.org/document/10992897) | DATE 2025 | 2025.03 | - | Data Augmentation |
-| [**Large Language Model for Verilog Generation with Code-Structure-Guided RL**](https://arxiv.org/html/2407.18271v4) | arXiv | 2024.07 | [Code](https://anonymous.4open.science/r/veriseek-6467) | Structure-Guided |
+| Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [**Pareto-Optimal RTL Code Generation via Multi-Objective Reinforcement Learning with Large Language Models**](https://arxiv.org/abs/2610.26904) |-|-|-| COLM 2026 | 2026.10 | - | RTL Generation, Multi-Objective RL, PPA, Pareto Front, Hypervolume Contribution |
+| [**StepPRM-RTL: Stepwise Process-Reward Guided LLM Fine-Tuning for Enhanced RTL Synthesis**](https://arxiv.org/abs/2606.04246) |-|-|-| DAC 2026 | 2026.06 | - | RTL Generation, Process Reward Model, RAFT, MCTS |
+| [**RTLSeek: Boosting the LLM-Based RTL Generation with Diversity-Oriented RL**](https://openreview.net/forum?id=qO7g1dToiO) |-|-|-| ICLR 2026 | 2025.09 | - | Diversity-Oriented |
+| [**EARL: Entropy-Aware RL Alignment of LLMs for Reliable RTL Code Generation**](https://arxiv.org/abs/2511.12033) |-|-|-| arXiv | 2025.11 | - | Entropy-Aware |
+| ![Star](https://img.shields.io/github/stars/kmcho2019/REvolution.svg?style=social&label=Star) <br> [**REvolution: An Evolutionary Framework for RTL Generation driven by LLMs**](https://arxiv.org/abs/2510.21407) |-|-|-| ASP-DAC 2026 | 2025.10 | [Github](https://github.com/kmcho2019/REvolution) | Evolutionary Algo |
+| ![Star](https://img.shields.io/github/stars/omniAI-Lab/VeriRL.svg?style=social&label=Star) <br> [**VERIRL: Boosting the LLM-based Verilog Code Generation via Reinforcement Learning**](https://arxiv.org/abs/2508.18462) |-|-|-| arXiv | 2025.08 | [Github](https://github.com/omniAI-Lab/VeriRL) | RL |
+| ![Star](https://img.shields.io/github/stars/NellyW8/VeriReason.svg?style=social&label=Star) <br> [**VeriReason: Reinforcement Learning with Testbench Feedback for Reasoning-Enhanced Verilog**](https://openreview.net/forum?id=bkU1bQUSQD) |-|-|-| ICLR 2026 | 2025.09 | [Github](https://github.com/NellyW8/VeriReason) | RL, Reasoning |
+| [**Improving LLM-Based Verilog Code Generation with Data Augmentation and RL**](https://ieeexplore.ieee.org/document/10992897) |-|-|-| DATE 2025 | 2025.03 | - | Data Augmentation |
+| [**Large Language Model for Verilog Generation with Code-Structure-Guided RL**](https://arxiv.org/html/2407.18271v4) |-|-|-| arXiv | 2024.07 | [Code](https://anonymous.4open.science/r/veriseek-6467) | Structure-Guided |
 
 ### 🤝 Multi-Agent Systems & Workflows
 
-| Title | Venue | Date | Code | Topic |
-|:------|:-----:|:----:|:----:|:------|
-| [**DS2Agent: Holistic Device Agents for Accelerated Embedded Board-Level Design**](https://arxiv.org/abs/2611.25774) | arXiv | 2026.11 | - | Embedded Board-Level Design, Device Agent, End-to-End Automation |
-| [**ChipOmni: A General-Purpose AI Agent for Electronic Design Automation**](https://arxiv.org/abs/2611.13020) | arXiv | 2026.11 | - | General EDA Agent, Multimodal Understanding, Verification-Driven Repair |
-| [**Agentic AI for Heterogeneous System Design Across Chip, Scale-Up, and Scale-Out Domains**](https://arxiv.org/abs/2610.23724) | arXiv | 2026.10 | - | Heterogeneous System Design, Agentic Design Space Exploration, Analytical Cost Model |
-| [**From Prompts to Silicon: Scaling LLM-Assisted Chip Design with the AI Hardware Design League**](https://arxiv.org/abs/2610.18891) | arXiv | 2026.10 | [Design Artifacts](https://github.com/prismlabarizona/AIHDL-2027/tree/master/AI_HDL_2026_Winner_Designs) | LLM-Assisted Verilog, Education, Physical Design, SKY130 Sign-Off |
-| [**LLM Agent-Based Design of RISC-V CPUs with FPGA-in-the-Loop Evaluation**](https://arxiv.org/abs/2610.39570) | arXiv | 2026.10 | [Code and Data](https://github.com/kadomoto-lab/llm-cpu-fpga-loop) | CPU Design, LLM Agent, FPGA-in-the-Loop, Human Supervision |
-| [**Learning to Formulate: Agentic Hardware-Software Co-Design of AI Infrastructure through Progressive Optimization and Verification**](https://arxiv.org/abs/2610.39380) | arXiv | 2026.10 | - | Agentic Co-Design, Optimization Formulation, Solvers, Verification, GPU Architecture |
-| [**SparseCraft: Agentic Hardware-Software Co-Optimization for Sparse Computing**](https://arxiv.org/abs/2610.05037) | A3 @ MICRO 2026 | 2026.10 | - | Sparse Accelerator, Agentic Co-Optimization, Chisel RTL, Cycle-Accurate Simulation, Bit-Exact Verification |
-| [**Can Agents Design Better Chips with a Higher Level Abstraction?**](https://arxiv.org/abs/2609.21157) | ICCAD 2026 | 2026.09 | [GitHub](https://github.com/ZijD/AHRR) | Agentic HLS, RTL Refinement, FPGA Evaluation, Higher-Level Abstraction |
-| [**HLSFactory-Agent: Large-Scale Agentic HLS Dataset Construction from Academic and Open-Source Projects**](https://arxiv.org/abs/2609.09519) | OSCAR @ ISCA 2026 | 2026.09 | [GitHub](https://github.com/sharc-lab/hlsfactory-agent) | Agentic HLS Dataset Curation, Repository Extraction, Docker Evaluation |
-| [**LLM-based Hardware Development with Hierarchical IRs and End-to-End Multi-Agent Workflow**](https://arxiv.org/abs/2608.30659) | arXiv | 2026.08 | - | Hierarchical IRs, End-to-End Hardware Development, Multi-Agent Debugging, RTL Verification |
-| [**Beacon: LLM Multi-Agent Driven Hardware Design Space Exploration for Heterogeneous Multi-Chiplet Deep Learning Accelerators**](https://arxiv.org/abs/2608.30932) | arXiv | 2026.08 | - | Multi-Chiplet Accelerator, Hardware DSE, Report-Driven Multi-Agent, RAG Memory |
-| [**Why Do Prefetchers Fail? Let Agents Answer**](https://arxiv.org/abs/2608.13027) | arXiv | 2026.08 | - | Autoresearch, Performance Anomalies, Simulator-in-the-Loop, Prefetcher Design |
-| [**ArchAgent v2: A Case Study with the Data Prefetching Championship**](https://arxiv.org/abs/2608.09874) | arXiv | 2026.08 | - | Architecture Discovery, Cascaded Evolution, Realizability Feedback, Prefetching |
-| [**LACE: Large Language Model Aided Multi-Agent Framework for Agile RISC-V Instruction Extension**](https://arxiv.org/abs/2608.02915) | arXiv | 2026.08 | [Github](https://github.com/UMN-ZhaoLab/LACE) | RISC-V Instruction Extension, Multi-Agent, RTL Editing, Formal Verification |
-| [**Rethinking Agentic Kernel Generation for Emerging Accelerators**](https://arxiv.org/abs/2608.00894) | arXiv | 2026.08 | - | Agentic Kernel Generation, Emerging Accelerators, Compiler-Mediated, Verified DSE |
-| [**Can AI Agents Really Complete RTL-to-GDS? Lessons from Benchmarking Tool-Interactive EDA Workflows**](https://arxiv.org/abs/2607.17528) | arXiv | 2026.07 | - | Agentic EDA, RTL-to-GDS, Tool-Interactive Workflows |
-| [**HORIZON: Agentic Hardware Design as Repository-Level Code Evolution**](https://arxiv.org/abs/2606.28279) | arXiv | 2026.06 | - | Agentic Hardware Design, Repository-Level, Self-Evolution |
-| [**CHIA: An Open-Source Framework for Principled, Agentic AI-Driven Hardware/Software Co-Design Research**](https://arxiv.org/abs/2606.27350) | arXiv | 2026.06 | - | HW/SW Co-Design, Agentic Framework, Chipyard, gem5 |
-| [**A3D: Agentic AI flow for autonomous Accelerator Design**](https://arxiv.org/abs/2605.15237) | arXiv | 2026.05 | - | Accelerator Design, HLS, Multi-Agent, End-to-End Automation |
-| [**Design Conductor 2.0: An agent builds a TurboQuant inference accelerator in 80 hours**](https://arxiv.org/abs/2605.05170) | arXiv | 2026.05 | - | Agentic Hardware Design, Inference Accelerator, End-to-End Workflow |
-| [**Agentic Architect: An Agentic AI Framework for Architecture Design Exploration and Optimization**](https://arxiv.org/abs/2604.25083) | arXiv | 2026.04 | - | Architecture Optimization, Agentic AI, Design Space Exploration |
-| [**VeriGraphi: A Multi-Agent Framework of Hierarchical RTL Generation for Large Hardware Designs**](https://arxiv.org/abs/2604.14550) | arXiv | 2026.04 | - | Hierarchical RTL Generation, Multi-Agent, Large Hardware Designs |
-| [**Design Conductor: An agent autonomously builds a 1.5 GHz Linux-capable RISC-V CPU**](https://arxiv.org/abs/2603.08716) | arXiv | 2026.03 | - | Agentic Hardware Design, Autonomous CPU Design, RTL-to-GDSII |
-| [**FluxEDA: A Unified Execution Infrastructure for Stateful Agentic EDA**](https://arxiv.org/abs/2603.25243) | arXiv | 2026.03 | - | Agentic EDA, Stateful Execution, Tool Integration |
-| [**Exploring the Agentic Frontier of Verilog Code Generation**](https://arxiv.org/abs/2603.19347) | arXiv | 2026.03 | - | Agentic Verilog Generation, Tool-Using Agents, Empirical Evaluation |
-| [**SiliconMind-V1: Multi-Agent Distillation and Debug-Reasoning Workflows for Verilog Code Generation**](https://arxiv.org/abs/2603.08719) | arXiv | 2026.02 | - | Multi-Agent, Distillation, Debug-Reasoning |
-| [**ArchAgent: Agentic AI-driven Computer Architecture Discovery**](https://arxiv.org/abs/2602.22425) | arXiv | 2026.02 | - | Agentic AI, Architecture Discovery, Cache Replacement |
-| [**Veri-Sure: A Contract-Aware Multi-Agent Framework with Temporal Tracing and Formal Verification for Correct RTL Code Generation**](https://arxiv.org/abs/2601.19747) | arXiv | 2026.01 | - | Multi-Agent, Formal Verification, Contract-Aware |
-| [**Architect in the Loop Agentic Hardware Design and Verification**](https://arxiv.org/pdf/2512.00016) | arXiv | 2025.12 | [Github](https://github.com/mmubarek/eda) | Agentic Design, Processor Design, Verification |
-| [**David vs. Goliath: Can Small Models Win Big with Agentic AI in Hardware Design?**](https://arxiv.org/abs/2512.05073) | arXiv | 2025.12 | - | Agentic AI, Small Models |
-| [**ASIC-Agent: An Autonomous Multi-Agent System for ASIC Design with Benchmark Evaluation**](https://arxiv.org/abs/2508.15940) | ICLAD 2025 | 2025.08 | - | ASIC Design, Multi-Agent, OpenLane, Caravel |
-| [**CRADLE: Conversational RTL Design Space Exploration with LLM-based Multi-Agent Systems**](https://arxiv.org/abs/2508.08709) | arXiv | 2025.08 | - | DSE, Multi-Agent |
-| [**VFlow: Discovering Optimal Agentic Workflows for Verilog Generation**](https://arxiv.org/abs/2504.03723) | arXiv | 2025.04 | - | Agentic Workflow |
+| Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [**DS2Agent: Holistic Device Agents for Accelerated Embedded Board-Level Design**](https://arxiv.org/abs/2611.25774) |Hongbin Yang|-|Guangdong University of Finance & Economics; Shandong University| arXiv | 2026.11 | - | Embedded Board-Level Design, Device Agent, End-to-End Automation |
+| [**ChipOmni: A General-Purpose AI Agent for Electronic Design Automation**](https://arxiv.org/abs/2611.13020) |Pengkun Wang|Pengkun Wang; Yang Wang|University of Science and Technology of China; Suzhou Institute for Advanced Research; Stanford University| arXiv | 2026.11 | - | General EDA Agent, Multimodal Understanding, Verification-Driven Repair |
+| [**Agentic AI for Heterogeneous System Design Across Chip, Scale-Up, and Scale-Out Domains**](https://arxiv.org/abs/2610.23724) |-|-|-| arXiv | 2026.10 | - | Heterogeneous System Design, Agentic Design Space Exploration, Analytical Cost Model |
+| [**From Prompts to Silicon: Scaling LLM-Assisted Chip Design with the AI Hardware Design League**](https://arxiv.org/abs/2610.18891) |-|-|-| arXiv | 2026.10 | [Design Artifacts](https://github.com/prismlabarizona/AIHDL-2027/tree/master/AI_HDL_2026_Winner_Designs) | LLM-Assisted Verilog, Education, Physical Design, SKY130 Sign-Off |
+| [**LLM Agent-Based Design of RISC-V CPUs with FPGA-in-the-Loop Evaluation**](https://arxiv.org/abs/2610.39570) |-|-|-| arXiv | 2026.10 | [Code and Data](https://github.com/kadomoto-lab/llm-cpu-fpga-loop) | CPU Design, LLM Agent, FPGA-in-the-Loop, Human Supervision |
+| [**Learning to Formulate: Agentic Hardware-Software Co-Design of AI Infrastructure through Progressive Optimization and Verification**](https://arxiv.org/abs/2610.39380) |-|-|-| arXiv | 2026.10 | - | Agentic Co-Design, Optimization Formulation, Solvers, Verification, GPU Architecture |
+| [**SparseCraft: Agentic Hardware-Software Co-Optimization for Sparse Computing**](https://arxiv.org/abs/2610.05037) |-|-|-| A3 @ MICRO 2026 | 2026.10 | - | Sparse Accelerator, Agentic Co-Optimization, Chisel RTL, Cycle-Accurate Simulation, Bit-Exact Verification |
+| [**Can Agents Design Better Chips with a Higher Level Abstraction?**](https://arxiv.org/abs/2609.21157) |-|-|-| ICCAD 2026 | 2026.09 | [GitHub](https://github.com/ZijD/AHRR) | Agentic HLS, RTL Refinement, FPGA Evaluation, Higher-Level Abstraction |
+| [**HLSFactory-Agent: Large-Scale Agentic HLS Dataset Construction from Academic and Open-Source Projects**](https://arxiv.org/abs/2609.09519) |-|-|-| OSCAR @ ISCA 2026 | 2026.09 | [GitHub](https://github.com/sharc-lab/hlsfactory-agent) | Agentic HLS Dataset Curation, Repository Extraction, Docker Evaluation |
+| [**LLM-based Hardware Development with Hierarchical IRs and End-to-End Multi-Agent Workflow**](https://arxiv.org/abs/2608.30659) |-|-|-| arXiv | 2026.08 | - | Hierarchical IRs, End-to-End Hardware Development, Multi-Agent Debugging, RTL Verification |
+| [**Beacon: LLM Multi-Agent Driven Hardware Design Space Exploration for Heterogeneous Multi-Chiplet Deep Learning Accelerators**](https://arxiv.org/abs/2608.30932) |-|-|-| arXiv | 2026.08 | - | Multi-Chiplet Accelerator, Hardware DSE, Report-Driven Multi-Agent, RAG Memory |
+| [**Why Do Prefetchers Fail? Let Agents Answer**](https://arxiv.org/abs/2608.13027) |-|-|-| arXiv | 2026.08 | - | Autoresearch, Performance Anomalies, Simulator-in-the-Loop, Prefetcher Design |
+| [**ArchAgent v2: A Case Study with the Data Prefetching Championship**](https://arxiv.org/abs/2608.09874) |-|-|-| arXiv | 2026.08 | - | Architecture Discovery, Cascaded Evolution, Realizability Feedback, Prefetching |
+| [**LACE: Large Language Model Aided Multi-Agent Framework for Agile RISC-V Instruction Extension**](https://arxiv.org/abs/2608.02915) |-|-|-| arXiv | 2026.08 | [Github](https://github.com/UMN-ZhaoLab/LACE) | RISC-V Instruction Extension, Multi-Agent, RTL Editing, Formal Verification |
+| [**Rethinking Agentic Kernel Generation for Emerging Accelerators**](https://arxiv.org/abs/2608.00894) |-|-|-| arXiv | 2026.08 | - | Agentic Kernel Generation, Emerging Accelerators, Compiler-Mediated, Verified DSE |
+| [**Can AI Agents Really Complete RTL-to-GDS? Lessons from Benchmarking Tool-Interactive EDA Workflows**](https://arxiv.org/abs/2607.17528) |-|-|-| arXiv | 2026.07 | - | Agentic EDA, RTL-to-GDS, Tool-Interactive Workflows |
+| [**HORIZON: Agentic Hardware Design as Repository-Level Code Evolution**](https://arxiv.org/abs/2606.28279) |-|-|-| arXiv | 2026.06 | - | Agentic Hardware Design, Repository-Level, Self-Evolution |
+| [**CHIA: An Open-Source Framework for Principled, Agentic AI-Driven Hardware/Software Co-Design Research**](https://arxiv.org/abs/2606.27350) |-|-|-| arXiv | 2026.06 | - | HW/SW Co-Design, Agentic Framework, Chipyard, gem5 |
+| [**A3D: Agentic AI flow for autonomous Accelerator Design**](https://arxiv.org/abs/2605.15237) |-|-|-| arXiv | 2026.05 | - | Accelerator Design, HLS, Multi-Agent, End-to-End Automation |
+| [**Design Conductor 2.0: An agent builds a TurboQuant inference accelerator in 80 hours**](https://arxiv.org/abs/2605.05170) |-|-|-| arXiv | 2026.05 | - | Agentic Hardware Design, Inference Accelerator, End-to-End Workflow |
+| [**Agentic Architect: An Agentic AI Framework for Architecture Design Exploration and Optimization**](https://arxiv.org/abs/2604.25083) |-|-|-| arXiv | 2026.04 | - | Architecture Optimization, Agentic AI, Design Space Exploration |
+| [**VeriGraphi: A Multi-Agent Framework of Hierarchical RTL Generation for Large Hardware Designs**](https://arxiv.org/abs/2604.14550) |-|-|-| arXiv | 2026.04 | - | Hierarchical RTL Generation, Multi-Agent, Large Hardware Designs |
+| [**Design Conductor: An agent autonomously builds a 1.5 GHz Linux-capable RISC-V CPU**](https://arxiv.org/abs/2603.08716) |-|-|-| arXiv | 2026.03 | - | Agentic Hardware Design, Autonomous CPU Design, RTL-to-GDSII |
+| [**FluxEDA: A Unified Execution Infrastructure for Stateful Agentic EDA**](https://arxiv.org/abs/2603.25243) |-|-|-| arXiv | 2026.03 | - | Agentic EDA, Stateful Execution, Tool Integration |
+| [**Exploring the Agentic Frontier of Verilog Code Generation**](https://arxiv.org/abs/2603.19347) |-|-|-| arXiv | 2026.03 | - | Agentic Verilog Generation, Tool-Using Agents, Empirical Evaluation |
+| [**SiliconMind-V1: Multi-Agent Distillation and Debug-Reasoning Workflows for Verilog Code Generation**](https://arxiv.org/abs/2603.08719) |-|-|-| arXiv | 2026.02 | - | Multi-Agent, Distillation, Debug-Reasoning |
+| [**ArchAgent: Agentic AI-driven Computer Architecture Discovery**](https://arxiv.org/abs/2602.22425) |-|-|-| arXiv | 2026.02 | - | Agentic AI, Architecture Discovery, Cache Replacement |
+| [**Veri-Sure: A Contract-Aware Multi-Agent Framework with Temporal Tracing and Formal Verification for Correct RTL Code Generation**](https://arxiv.org/abs/2601.19747) |-|-|-| arXiv | 2026.01 | - | Multi-Agent, Formal Verification, Contract-Aware |
+| [**Architect in the Loop Agentic Hardware Design and Verification**](https://arxiv.org/pdf/2512.00016) |-|-|-| arXiv | 2025.12 | [Github](https://github.com/mmubarek/eda) | Agentic Design, Processor Design, Verification |
+| [**David vs. Goliath: Can Small Models Win Big with Agentic AI in Hardware Design?**](https://arxiv.org/abs/2512.05073) |-|-|-| arXiv | 2025.12 | - | Agentic AI, Small Models |
+| [**ASIC-Agent: An Autonomous Multi-Agent System for ASIC Design with Benchmark Evaluation**](https://arxiv.org/abs/2508.15940) |-|-|-| ICLAD 2025 | 2025.08 | - | ASIC Design, Multi-Agent, OpenLane, Caravel |
+| [**CRADLE: Conversational RTL Design Space Exploration with LLM-based Multi-Agent Systems**](https://arxiv.org/abs/2508.08709) |-|-|-| arXiv | 2025.08 | - | DSE, Multi-Agent |
+| [**VFlow: Discovering Optimal Agentic Workflows for Verilog Generation**](https://arxiv.org/abs/2504.03723) |-|-|-| arXiv | 2025.04 | - | Agentic Workflow |
 
 ### 🧠 Reasoning & Graph-Based
 
-| Title | Venue | Date | Code | Topic |
-|:------|:-----:|:----:|:----:|:------|
-| [**Wrong Code, Right Structure: Learning Netlist Representations from Imperfect LLM-Generated RTL**](https://arxiv.org/abs/2603.09161) | arXiv | 2026.03 | - | Netlist Representation Learning, Data Augmentation |
-| [**ChipMind: Retrieval-Augmented Reasoning for Long-Context Circuit Design Specifications**](https://arxiv.org/abs/2512.05371) | AAAI 2026 | 2025.12 | - | RAG, Knowledge Graph, Reasoning |
-| [**RTL++: Graph-enhanced LLM for RTL Code Generation**](https://arxiv.org/abs/2505.13479) | LAD '25 | 2025.05 | - | Graph-enhanced |
-| [**Abstractions-of-Thought: Intermediate Representations for LLM Reasoning in Hardware Design**](https://arxiv.org/abs/2505.15873) | arXiv | 2025.05 | - | IR, Reasoning |
-| [**CIRCUIT: A Benchmark for Circuit Interpretation and Reasoning Capabilities of LLMs**](https://arxiv.org/pdf/2502.07980) | arXiv | 2025.02 | - | Reasoning |
-| ![Star](https://img.shields.io/github/stars/BUAA-Clab/ReasoningV.svg?style=social&label=Star) <br> [**ReasoningV: Efficient Verilog Code Generation with Adaptive Hybrid Reasoning Model**](https://arxiv.org/abs/2504.14560) | arXiv | 2025.04 | [Github](https://github.com/BUAA-Clab/ReasoningV) | Hybrid Reasoning |
+| Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [**Wrong Code, Right Structure: Learning Netlist Representations from Imperfect LLM-Generated RTL**](https://arxiv.org/abs/2603.09161) |-|-|-| arXiv | 2026.03 | - | Netlist Representation Learning, Data Augmentation |
+| [**ChipMind: Retrieval-Augmented Reasoning for Long-Context Circuit Design Specifications**](https://arxiv.org/abs/2512.05371) |-|-|-| AAAI 2026 | 2025.12 | - | RAG, Knowledge Graph, Reasoning |
+| [**RTL++: Graph-enhanced LLM for RTL Code Generation**](https://arxiv.org/abs/2505.13479) |-|-|-| LAD '25 | 2025.05 | - | Graph-enhanced |
+| [**Abstractions-of-Thought: Intermediate Representations for LLM Reasoning in Hardware Design**](https://arxiv.org/abs/2505.15873) |-|-|-| arXiv | 2025.05 | - | IR, Reasoning |
+| [**CIRCUIT: A Benchmark for Circuit Interpretation and Reasoning Capabilities of LLMs**](https://arxiv.org/pdf/2502.07980) |-|-|-| arXiv | 2025.02 | - | Reasoning |
+| ![Star](https://img.shields.io/github/stars/BUAA-Clab/ReasoningV.svg?style=social&label=Star) <br> [**ReasoningV: Efficient Verilog Code Generation with Adaptive Hybrid Reasoning Model**](https://arxiv.org/abs/2504.14560) |-|-|-| arXiv | 2025.04 | [Github](https://github.com/BUAA-Clab/ReasoningV) | Hybrid Reasoning |
 
 ---
 
@@ -829,119 +829,119 @@ flowchart TB
 
 ### 📐 Topology & Schematic Generation
 
-| Title | Venue | Date | Code | Topic |
-|:------|:-----:|:----:|:----:|:------|
-| [**AMSchem: Automated Schematic Visualization of AMS Circuits via Verifiable Agentic Generation**](https://arxiv.org/abs/2611.12333) | arXiv | 2026.11 | - | AMS Schematic, Netlist Visualization, Verifier-Guided Generation |
-| [**Spicing up Genetic Netlist Generation with LLMs**](https://arxiv.org/abs/2608.23317) | MLCAD 2026 | 2026.08 | - | LLM-SPICEMixer, Analog Topology, Genetic Evolution, SPICE-Grounded Evaluation |
-| [**CircuitFormer: A Circuit Language Model for Analog Topology Design from Natural Language Prompt**](https://arxiv.org/abs/2605.05773) | arXiv | 2026.05 | - | Analog Topology, Circuit Tokenizer, NL2Netlist |
-| [**EEschematic: Multimodal-LLM Based AI Agent for Schematic Generation of Analog Circuit**](https://arxiv.org/abs/2510.17002) | arXiv | 2025.10 | [Github](https://github.com/eelab-dev/EEschematic) | MLLM, Schematic |
-| [**DiffCkt: A Diffusion Model-Based Hybrid Neural Network Framework for Automatic Transistor-Level Generation**](https://arxiv.org/pdf/2507.00444) | arXiv | 2025.07 | - | Diffusion Model |
-| [**AutoCircuit-RL: Reinforcement Learning-Driven LLM for Automated Circuit Topology Generation**](https://arxiv.org/html/2506.03122v1) | ICML 2025 | 2025.06 | - | Analog Topology, RL, Instruction Tuning |
-| [**CIRCUITSYNTH-RL: LLM-Based Circuit Topology Synthesis with RL Refinement**](https://research.ibm.com/publications/circuitsynth-rl-llm-based-circuit-topology-synthesis-with-rl-refinement) | DAC 2025 | 2025.06 | - | Analog Topology, RL, Topology Synthesis |
-| [**SpiceMixer: Netlist-Level Circuit Evolution**](https://arxiv.org/pdf/2506.01497) | arXiv | 2025.06 | - | Netlist Evolution |
-| [**Schemato -- An LLM for Netlist-to-Schematic Conversion**](https://arxiv.org/pdf/2411.13899) | arXiv | 2024.11 | - | Netlist-to-Schematic |
-| [**LaMAGIC: Language-Model-based Topology Generation for Analog Integrated Circuits**](https://arxiv.org/pdf/2407.18269) | arXiv | 2024.07 | - | Topology Generation |
+| Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [**AMSchem: Automated Schematic Visualization of AMS Circuits via Verifiable Agentic Generation**](https://arxiv.org/abs/2611.12333) |Yichen Shi|Ting Jung Lin; Lei He|Shanghai Jiao Tong University; Eastern Institute of Technology; Ningbo Institute of Digital Technology| arXiv | 2026.11 | - | AMS Schematic, Netlist Visualization, Verifier-Guided Generation |
+| [**Spicing up Genetic Netlist Generation with LLMs**](https://arxiv.org/abs/2608.23317) |-|-|-| MLCAD 2026 | 2026.08 | - | LLM-SPICEMixer, Analog Topology, Genetic Evolution, SPICE-Grounded Evaluation |
+| [**CircuitFormer: A Circuit Language Model for Analog Topology Design from Natural Language Prompt**](https://arxiv.org/abs/2605.05773) |-|-|-| arXiv | 2026.05 | - | Analog Topology, Circuit Tokenizer, NL2Netlist |
+| [**EEschematic: Multimodal-LLM Based AI Agent for Schematic Generation of Analog Circuit**](https://arxiv.org/abs/2510.17002) |-|-|-| arXiv | 2025.10 | [Github](https://github.com/eelab-dev/EEschematic) | MLLM, Schematic |
+| [**DiffCkt: A Diffusion Model-Based Hybrid Neural Network Framework for Automatic Transistor-Level Generation**](https://arxiv.org/pdf/2507.00444) |-|-|-| arXiv | 2025.07 | - | Diffusion Model |
+| [**AutoCircuit-RL: Reinforcement Learning-Driven LLM for Automated Circuit Topology Generation**](https://arxiv.org/html/2506.03122v1) |-|-|-| ICML 2025 | 2025.06 | - | Analog Topology, RL, Instruction Tuning |
+| [**CIRCUITSYNTH-RL: LLM-Based Circuit Topology Synthesis with RL Refinement**](https://research.ibm.com/publications/circuitsynth-rl-llm-based-circuit-topology-synthesis-with-rl-refinement) |-|-|-| DAC 2025 | 2025.06 | - | Analog Topology, RL, Topology Synthesis |
+| [**SpiceMixer: Netlist-Level Circuit Evolution**](https://arxiv.org/pdf/2506.01497) |-|-|-| arXiv | 2025.06 | - | Netlist Evolution |
+| [**Schemato -- An LLM for Netlist-to-Schematic Conversion**](https://arxiv.org/pdf/2411.13899) |-|-|-| arXiv | 2024.11 | - | Netlist-to-Schematic |
+| [**LaMAGIC: Language-Model-based Topology Generation for Analog Integrated Circuits**](https://arxiv.org/pdf/2407.18269) |-|-|-| arXiv | 2024.07 | - | Topology Generation |
 
 ### 📏 Sizing & Optimization
 
-| Title | Venue | Date | Code | Topic |
-|:------|:-----:|:----:|:----:|:------|
-| [**PVTSizing 2.0: A Fast and Reliable Analog Circuit Sizing Operator for Agentic EDA Workflows**](https://arxiv.org/abs/2611.22328) | arXiv | 2026.11 | - | Analog Sizing, PVT Corners, Human-Agent Workflow |
-| [**LAMP: LLM-Driven Analog Placement through Adaptive Tool Composition**](https://arxiv.org/abs/2610.39882) | arXiv | 2026.10 | - | Analog Placement, Tool Composition, Layout Hierarchy, Multimodal Feedback |
-| [**RFChipAgent: Multi-Agentic AI Flow for Analog/RF Chip Design**](https://arxiv.org/abs/2610.10858) | arXiv | 2026.10 | - | Analog/RF Design, Multi-Agent, Multimodal RAG, Simulator-in-the-Loop, Hybrid Sizing |
-| [**AgenticSizing: A Large Language Model-based Multi-Agent Framework for Analog Circuit Sizing**](https://arxiv.org/abs/2609.25873) | arXiv | 2026.09 | [GitHub](https://github.com/aprilaihub/agentic-analog-sizing) | Analog Sizing, Multi-Agent, Topology Understanding, Knowledge Reuse, Simulation-Driven Optimization |
-| [**RFAmpDesigner: A Self-Evolving Multi-Agent LLM Framework for Automated Radio Frequency Amplifier Design**](https://arxiv.org/abs/2605.10093) | arXiv | 2026.05 | - | RF Amplifier Sizing, Multi-Agent, RAG Memory, Automated Optimization |
-| [**Self-Calibrating LLM-Based Analog Circuit Sizing with Interpretable Design Equations**](https://arxiv.org/abs/2604.07387) | arXiv | 2026.04 | - | Analog Sizing, Self-Calibration, Interpretable Design Equations |
-| [**VLM-CAD: VLM-Optimized Collaborative Agent Design Workflow for Analog Circuit Sizing**](https://arxiv.org/abs/2601.07315) | arXiv | 2026.01 | - | VLM, Collaborative Agent, Bayesian Optimization |
-| [**HeaRT: A Hierarchical Circuit Reasoning Tree-Based Agentic Framework for AMS Design Optimization**](https://arxiv.org/abs/2511.19669) | arXiv | 2025.11 | - | Reasoning, Optimization |
-| ![Star](https://img.shields.io/github/stars/eelab-dev/EEsizer.svg?style=social&label=Star) <br> [**EEsizer: LLM-Based AI Agent for Sizing of Analog and Mixed Signal Circuit**](https://arxiv.org/pdf/2509.25510) | arXiv | 2025.09 | [Github](https://github.com/eelab-dev/EEsizer) | Transistor Sizing |
-| [**TopoSizing: An LLM-aided Framework of Topology-based Understanding and Sizing for AMS Circuits**](https://arxiv.org/pdf/2509.14169) | arXiv | 2025.09 | - | Topology-based |
-| [**White-Box Reasoning: Synergizing LLM Strategy and gm/Id Data for Automated Analog Circuit Design**](https://arxiv.org/abs/2508.13172) | arXiv | 2025.08 | - | gm/Id, White-Box |
-| [**RoSE-Opt: Robust and Efficient Analog Circuit Parameter Optimization with Knowledge-infused RL**](https://arxiv.org/pdf/2407.19150) | arXiv | 2024.07 | - | RL, Optimization |
-| [**LLM-Enhanced Bayesian Optimization for Efficient Analog Layout Constraint Generation**](https://arxiv.org/pdf/2406.05250) | arXiv | 2024.06 | - | Bayesian Opt |
-| [**Learning-driven Physically-aware Large-scale Circuit Gate Sizing**](https://arxiv.org/pdf/2403.08193) | arXiv | 2024.03 | - | Gate Sizing |
+| Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [**PVTSizing 2.0: A Fast and Reliable Analog Circuit Sizing Operator for Agentic EDA Workflows**](https://arxiv.org/abs/2611.22328) |Zichen Kong|Xiyuan Tang; Yuan Wang|Peking University| arXiv | 2026.11 | - | Analog Sizing, PVT Corners, Human-Agent Workflow |
+| [**LAMP: LLM-Driven Analog Placement through Adaptive Tool Composition**](https://arxiv.org/abs/2610.39882) |-|-|-| arXiv | 2026.10 | - | Analog Placement, Tool Composition, Layout Hierarchy, Multimodal Feedback |
+| [**RFChipAgent: Multi-Agentic AI Flow for Analog/RF Chip Design**](https://arxiv.org/abs/2610.10858) |-|-|-| arXiv | 2026.10 | - | Analog/RF Design, Multi-Agent, Multimodal RAG, Simulator-in-the-Loop, Hybrid Sizing |
+| [**AgenticSizing: A Large Language Model-based Multi-Agent Framework for Analog Circuit Sizing**](https://arxiv.org/abs/2609.25873) |-|-|-| arXiv | 2026.09 | [GitHub](https://github.com/aprilaihub/agentic-analog-sizing) | Analog Sizing, Multi-Agent, Topology Understanding, Knowledge Reuse, Simulation-Driven Optimization |
+| [**RFAmpDesigner: A Self-Evolving Multi-Agent LLM Framework for Automated Radio Frequency Amplifier Design**](https://arxiv.org/abs/2605.10093) |-|-|-| arXiv | 2026.05 | - | RF Amplifier Sizing, Multi-Agent, RAG Memory, Automated Optimization |
+| [**Self-Calibrating LLM-Based Analog Circuit Sizing with Interpretable Design Equations**](https://arxiv.org/abs/2604.07387) |-|-|-| arXiv | 2026.04 | - | Analog Sizing, Self-Calibration, Interpretable Design Equations |
+| [**VLM-CAD: VLM-Optimized Collaborative Agent Design Workflow for Analog Circuit Sizing**](https://arxiv.org/abs/2601.07315) |-|-|-| arXiv | 2026.01 | - | VLM, Collaborative Agent, Bayesian Optimization |
+| [**HeaRT: A Hierarchical Circuit Reasoning Tree-Based Agentic Framework for AMS Design Optimization**](https://arxiv.org/abs/2511.19669) |-|-|-| arXiv | 2025.11 | - | Reasoning, Optimization |
+| ![Star](https://img.shields.io/github/stars/eelab-dev/EEsizer.svg?style=social&label=Star) <br> [**EEsizer: LLM-Based AI Agent for Sizing of Analog and Mixed Signal Circuit**](https://arxiv.org/pdf/2509.25510) |-|-|-| arXiv | 2025.09 | [Github](https://github.com/eelab-dev/EEsizer) | Transistor Sizing |
+| [**TopoSizing: An LLM-aided Framework of Topology-based Understanding and Sizing for AMS Circuits**](https://arxiv.org/pdf/2509.14169) |-|-|-| arXiv | 2025.09 | - | Topology-based |
+| [**White-Box Reasoning: Synergizing LLM Strategy and gm/Id Data for Automated Analog Circuit Design**](https://arxiv.org/abs/2508.13172) |-|-|-| arXiv | 2025.08 | - | gm/Id, White-Box |
+| [**RoSE-Opt: Robust and Efficient Analog Circuit Parameter Optimization with Knowledge-infused RL**](https://arxiv.org/pdf/2407.19150) |-|-|-| arXiv | 2024.07 | - | RL, Optimization |
+| [**LLM-Enhanced Bayesian Optimization for Efficient Analog Layout Constraint Generation**](https://arxiv.org/pdf/2406.05250) |-|-|-| arXiv | 2024.06 | - | Bayesian Opt |
+| [**Learning-driven Physically-aware Large-scale Circuit Gate Sizing**](https://arxiv.org/pdf/2403.08193) |-|-|-| arXiv | 2024.03 | - | Gate Sizing |
 
 ### 🔄 Workflows & Multi-Agent
 
-| Title | Venue | Date | Code | Topic |
-|:------|:-----:|:----:|:----:|:------|
-| [**CASCoDe: A Closed-Loop Agentic Framework for Analog Sizing and Layout Co-Design**](https://arxiv.org/abs/2611.11710) | arXiv | 2026.11 | - | Analog Sizing, Layout Co-Design, Hierarchical Action Space |
-| [**Who Plans, Who Edits? Verified, Cost-Aware Division of Labor for LLM-Driven Analog Layout Repair**](https://arxiv.org/abs/2610.24234) | arXiv | 2026.10 | - | Analog Layout Repair, Model Routing, DRC, LVS, Post-Layout Verification |
-| [**AnalogAgent: Self-Improving Analog Circuit Design Automation with LLM Agents**](https://arxiv.org/abs/2603.23910) | arXiv | 2026.03 | - | Multi-Agent, Self-Evolving Memory, Cross-Task Transfer, Analog Design Automation |
-| [**Towards Reliable AI-Assisted Analog Design: Template-Constrained LLM Agents for SAR ADC Generation**](https://arxiv.org/abs/2607.14165) | arXiv | 2026.07 | - | SAR ADC, Template-Constrained Agents, Analog Generation |
-| [**SABLE: An NDA-Safe Closed-Loop LLM Framework for Analog Circuit Optimization in Industrial EDA Flows**](https://arxiv.org/abs/2607.03701) | ACM TODAES | 2026.07 | - | Analog Optimization, Closed-Loop Agent, NDA-Safe EDA |
-| [**PANDA: An LLM-Enhanced Performance-Driven Analog Design Framework Bridging Design Intent and Layout Generation**](https://arxiv.org/abs/2606.15052) | DAC 2025 | 2026.06 | [Github](https://github.com/PKU-IDEA/PANDA) | End-to-End Analog Design, Topology, Sizing, Layout |
-| [**AnalogMaster: Large Language Model-based Automated Analog IC Design Framework from Image to Layout**](https://arxiv.org/abs/2604.20916) | arXiv | 2026.04 | - | End-to-End Analog Design, Image-to-Netlist, Layout Automation |
-| [**VLM-CAD: VLM-Optimized Collaborative Agent Design Workflow for Analog Circuit Sizing**](https://arxiv.org/abs/2601.07315) | arXiv | 2026.01 | - | VLM, Collaborative Agent, Workflow |
-| [**AnalogSAGE: Self-evolving Analog Design Multi-Agents with Stratified Memory and Grounded Experience**](https://arxiv.org/abs/2512.22435) | arXiv | 2025.12 | - | Multi-Agent, Self-evolving, Stratified Memory |
-| [**AnaFlow: Agentic LLM-based Workflow for Reasoning-Driven Explainable and Sample-Efficient Analog Circuit Sizing**](https://arxiv.org/pdf/2511.03697) | arXiv | 2025.11 | - | Workflow |
-| ![Star](https://img.shields.io/github/stars/laiyao1/AnalogCoderPro.svg?style=social&label=Star) <br> [**AnalogCoder-Pro: Unifying Analog Circuit Generation and Optimization via Multi-modal LLMs**](https://arxiv.org/abs/2508.02518) | arXiv | 2025.08 | [Github](https://github.com/laiyao1/AnalogCoderPro) | MLLM, Unifying |
-| [**A Large Language Model-based Multi-Agent Framework for Analog Circuits' Sizing Relationships Extraction**](https://arxiv.org/pdf/2506.18424) | arXiv | 2025.06 | - | Sizing Relationships |
-| [**Towards Optimal Circuit Generation: Multi-Agent Collaboration Meets Collective Intelligence**](https://arxiv.org/abs/2504.14625) | arXiv | 2025.04 | - | Multi-Agent |
+| Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [**CASCoDe: A Closed-Loop Agentic Framework for Analog Sizing and Layout Co-Design**](https://arxiv.org/abs/2611.11710) |Ziming Wei|-|The University of Texas at Austin| arXiv | 2026.11 | - | Analog Sizing, Layout Co-Design, Hierarchical Action Space |
+| [**Who Plans, Who Edits? Verified, Cost-Aware Division of Labor for LLM-Driven Analog Layout Repair**](https://arxiv.org/abs/2610.24234) |-|-|-| arXiv | 2026.10 | - | Analog Layout Repair, Model Routing, DRC, LVS, Post-Layout Verification |
+| [**AnalogAgent: Self-Improving Analog Circuit Design Automation with LLM Agents**](https://arxiv.org/abs/2603.23910) |-|-|-| arXiv | 2026.03 | - | Multi-Agent, Self-Evolving Memory, Cross-Task Transfer, Analog Design Automation |
+| [**Towards Reliable AI-Assisted Analog Design: Template-Constrained LLM Agents for SAR ADC Generation**](https://arxiv.org/abs/2607.14165) |-|-|-| arXiv | 2026.07 | - | SAR ADC, Template-Constrained Agents, Analog Generation |
+| [**SABLE: An NDA-Safe Closed-Loop LLM Framework for Analog Circuit Optimization in Industrial EDA Flows**](https://arxiv.org/abs/2607.03701) |-|-|-| ACM TODAES | 2026.07 | - | Analog Optimization, Closed-Loop Agent, NDA-Safe EDA |
+| [**PANDA: An LLM-Enhanced Performance-Driven Analog Design Framework Bridging Design Intent and Layout Generation**](https://arxiv.org/abs/2606.15052) |-|-|-| DAC 2025 | 2026.06 | [Github](https://github.com/PKU-IDEA/PANDA) | End-to-End Analog Design, Topology, Sizing, Layout |
+| [**AnalogMaster: Large Language Model-based Automated Analog IC Design Framework from Image to Layout**](https://arxiv.org/abs/2604.20916) |-|-|-| arXiv | 2026.04 | - | End-to-End Analog Design, Image-to-Netlist, Layout Automation |
+| [**VLM-CAD: VLM-Optimized Collaborative Agent Design Workflow for Analog Circuit Sizing**](https://arxiv.org/abs/2601.07315) |-|-|-| arXiv | 2026.01 | - | VLM, Collaborative Agent, Workflow |
+| [**AnalogSAGE: Self-evolving Analog Design Multi-Agents with Stratified Memory and Grounded Experience**](https://arxiv.org/abs/2512.22435) |-|-|-| arXiv | 2025.12 | - | Multi-Agent, Self-evolving, Stratified Memory |
+| [**AnaFlow: Agentic LLM-based Workflow for Reasoning-Driven Explainable and Sample-Efficient Analog Circuit Sizing**](https://arxiv.org/pdf/2511.03697) |-|-|-| arXiv | 2025.11 | - | Workflow |
+| ![Star](https://img.shields.io/github/stars/laiyao1/AnalogCoderPro.svg?style=social&label=Star) <br> [**AnalogCoder-Pro: Unifying Analog Circuit Generation and Optimization via Multi-modal LLMs**](https://arxiv.org/abs/2508.02518) |-|-|-| arXiv | 2025.08 | [Github](https://github.com/laiyao1/AnalogCoderPro) | MLLM, Unifying |
+| [**A Large Language Model-based Multi-Agent Framework for Analog Circuits' Sizing Relationships Extraction**](https://arxiv.org/pdf/2506.18424) |-|-|-| arXiv | 2025.06 | - | Sizing Relationships |
+| [**Towards Optimal Circuit Generation: Multi-Agent Collaboration Meets Collective Intelligence**](https://arxiv.org/abs/2504.14625) |-|-|-| arXiv | 2025.04 | - | Multi-Agent |
 
 ### 🔬 Specialized Applications
 
-| Title | Venue | Date | Code | Topic |
-|:------|:-----:|:----:|:----:|:------|
-| [**Causal AI For AMS Circuit Design: Interpretable Parameter Effects Analysis**](https://arxiv.org/abs/2603.24618) | arXiv | 2026.03 | - | AMS, Causal Inference, Interpretability, SPICE |
-| [**AnalogTester: A Large Language Model-Based Framework for Automatic Testbench Generation**](https://arxiv.org/abs/2507.09965) | arXiv | 2025.07 | - | Testbench Generation |
-| [**LIMCA: LLM for Automating Analog In-Memory Computing Architecture Design Exploration**](https://arxiv.org/abs/2503.13301) | arXiv | 2025.03 | - | In-Memory Computing |
-| [**FALCON: An ML Framework for Fully Automated Layout-Constrained Analog Circuit Design**](https://arxiv.org/pdf/2505.21923) | arXiv | 2025.05 | - | Layout-Constrained |
-| [**DocEDA: Automated Extraction and Design of Analog Circuits from Documents with Large Language Model**](https://arxiv.org/pdf/2412.05301) | arXiv | 2024.12 | - | Document Extraction |
-| [**AICircuit: A Multi-Level Dataset and Benchmark for AI-Driven Analog Integrated Circuit Design**](https://arxiv.org/pdf/2407.18272) | arXiv | 2024.07 | - | Dataset, Benchmark |
-| [**DE-HNN: An effective neural model for Circuit Netlist representation**](https://arxiv.org/pdf/2404.00477) | arXiv | 2024.04 | - | Netlist Representation |
-| [**Towards Understanding Fine-Tuning Mechanisms of LLMs via Circuit Analysis**](https://arxiv.org/pdf/2502.11812) | arXiv | 2025.02 | - | Circuit Analysis |
+| Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [**Causal AI For AMS Circuit Design: Interpretable Parameter Effects Analysis**](https://arxiv.org/abs/2603.24618) |-|-|-| arXiv | 2026.03 | - | AMS, Causal Inference, Interpretability, SPICE |
+| [**AnalogTester: A Large Language Model-Based Framework for Automatic Testbench Generation**](https://arxiv.org/abs/2507.09965) |-|-|-| arXiv | 2025.07 | - | Testbench Generation |
+| [**LIMCA: LLM for Automating Analog In-Memory Computing Architecture Design Exploration**](https://arxiv.org/abs/2503.13301) |-|-|-| arXiv | 2025.03 | - | In-Memory Computing |
+| [**FALCON: An ML Framework for Fully Automated Layout-Constrained Analog Circuit Design**](https://arxiv.org/pdf/2505.21923) |-|-|-| arXiv | 2025.05 | - | Layout-Constrained |
+| [**DocEDA: Automated Extraction and Design of Analog Circuits from Documents with Large Language Model**](https://arxiv.org/pdf/2412.05301) |-|-|-| arXiv | 2024.12 | - | Document Extraction |
+| [**AICircuit: A Multi-Level Dataset and Benchmark for AI-Driven Analog Integrated Circuit Design**](https://arxiv.org/pdf/2407.18272) |-|-|-| arXiv | 2024.07 | - | Dataset, Benchmark |
+| [**DE-HNN: An effective neural model for Circuit Netlist representation**](https://arxiv.org/pdf/2404.00477) |-|-|-| arXiv | 2024.04 | - | Netlist Representation |
+| [**Towards Understanding Fine-Tuning Mechanisms of LLMs via Circuit Analysis**](https://arxiv.org/pdf/2502.11812) |-|-|-| arXiv | 2025.02 | - | Circuit Analysis |
 
 ---
 
 ## 📊 Datasets & Benchmarks
 
-| Title | Venue | Date | Code | Topic |
-|:------|:-----:|:----:|:----:|:------|
-| [**OpenLayout: An Open and Agentic-Driven Platform for Holistic VLSI Physical Design and Benchmarking**](https://arxiv.org/abs/2611.18517) | arXiv | 2026.11 | - | VLSI Physical Design, Open Platform, Benchmarking |
-| [**ICLayout-Bench: Benchmarking LLM Agents for Custom Circuit Layout Design**](https://arxiv.org/abs/2611.12982) | arXiv | 2026.11 | - | Custom Layout, Physical Verification, Post-Layout Simulation, 13 PDKs |
-| [**AnalogLayoutWorld: An Open Benchmark for Agentic Analog Layout Design**](https://arxiv.org/abs/2611.16991) | arXiv | 2026.11 | - | Analog Layout, Agent Benchmark, Physical Verification |
-| [**Evaluating AI Agents for Industrial-Level Chip Floorplanning: A Framework and Empirical Study**](https://arxiv.org/abs/2611.12048) | arXiv | 2026.11 | - | Chip Floorplanning, Agent Evaluation, Physical Design |
-| [**Benchmarking AI Agents for Hardware Design Automation via MCP Tool Calling**](https://aclanthology.org/2026.emnlp-industry.120/) | EMNLP Industry 2026 | 2026.10 | - | Hardware Design Agents, MCP, Tool-Calling Benchmark, Stateful Workflow Replica |
-| [**How LLMs Fail and Generalize in RTL Coding for Hardware Design?**](https://aclanthology.org/2026.emnlp-industry.29/) | EMNLP Industry 2026 | 2026.10 | - | RTL Error Taxonomy, VerilogEval, Functional Failures, Model Generalization |
-| [**VHDL-REPOBENCH: A Repository-Level Benchmark for Evaluating Large Language Models on VHDL Design Generation**](https://arxiv.org/abs/2610.05380) | IEEE LAD 2026 | 2026.10 | - | VHDL Benchmark, Repository-Level, Cross-File Reasoning, Functional Verification |
-| [**An Executable Benchmark for LLM-Based HLS Repair: Design Complexity and Repair Underconstraint**](https://arxiv.org/abs/2610.03971) | arXiv | 2026.10 | - | HLS Repair, Executable Benchmark, Functional Oracles, Repair Underconstraint |
-| [**GRADE-RTL: Evaluating LLM-Generated RTL Beyond Compilation**](https://arxiv.org/abs/2609.25335) | arXiv | 2026.09 | [GitHub](https://github.com/hsc-research/GRADE-RTL) | RTL Evaluation, Functional Equivalence, Module Completeness, FPGA/ASIC QoR |
-| [**VeriBugBench: An Empirically Grounded Framework for Constructing Verilog RTL Debugging Benchmarks**](https://arxiv.org/abs/2609.18022) | arXiv | 2026.09 | [GitHub](https://github.com/wndif/VeriBugBench) | RTL Debugging Benchmark, Empirical Mutations, LLM Testbench Enhancement, Execution-Based Filtering |
-| [**Benchmarking Agentic HLS Design Tasks With HLS-Eval**](https://arxiv.org/abs/2609.09526) | Architecture 2.0 @ ISCA 2026 | 2026.09 | [GitHub](https://github.com/sharc-lab/HLS-Eval) | Agentic HLS Evaluation, Compiler Self-Verification, Trajectory Analysis |
-| [**GateTruth: Auditing the Rigor of RTL Design Benchmarks via Mutation Testing**](https://arxiv.org/abs/2608.12635) | arXiv | 2026.08 | - | RTL Benchmark Audit, Mutation Testing, Testbench Rigor, Correctness Gates |
-| [**Benchmarking LLMs for Verilog Design Flows**](https://arxiv.org/abs/2607.22759) | arXiv | 2026.07 | [Github](https://github.com/Ganglet/Benchmarking-Generative-AI-in-EDA-Workflows) | Verilog Benchmark, End-to-End Validation, Semantic-Aware Refinement |
-| [**WaveformQA: Benchmarking LLM Temporal Reasoning on Digital Waveforms**](https://arxiv.org/abs/2607.20638) | arXiv | 2026.07 | [Github](https://github.com/tenstorrent/waveformqa) | Waveform Reasoning, Temporal QA, Verification Benchmark |
-| [**ChipVerilog: A Large-Scale OpenCores-Derived Benchmark for LLM-Based Verilog RTL Generation**](https://arxiv.org/abs/2607.13079) | arXiv | 2026.07 | - | Verilog Benchmark, OpenCores, Hierarchical RTL |
-| [**MultModLM: A Multi-Modal Benchmark for Large-Language Model Based Hardware Schematic Generation**](https://arxiv.org/abs/2606.27666) | arXiv | 2026.06 | - | Multi-modal, Schematic Generation, RTL-to-Schematic, Benchmark |
-| [**PDAgent-Bench: Characterizing, Grounding, and Architecting LLM Agents for VLSI Physical Design**](https://arxiv.org/abs/2606.17253) | arXiv | 2026.06 | - | Physical Design, Agent Benchmark, VLSI |
-| [**VHDLSuite: Unified Pipeline for LLM VHDL Generation with Data Synthesis and Evaluation**](https://arxiv.org/abs/2606.13735) | arXiv | 2026.06 | - | VHDL Benchmark, Data Synthesis, Multi-Language HDL |
-| [**AssertLLM2: A Comprehensive LLM Benchmark for Assertion Generation from Design Specifications**](https://arxiv.org/abs/2605.27472) | arXiv | 2026.05 | - | SVA Generation, Assertion Benchmark, Formal Verification |
-| [**Bridging the Last Mile of Circuit Design: PostEDA-Bench, a Hierarchical Benchmark for PPA Convergence and DRC Fixing**](https://arxiv.org/abs/2605.06936) | arXiv | 2026.05 | - | Post-EDA Benchmark, PPA Convergence, DRC Fixing, Agent Evaluation |
-| [**AMSnet-q: Unsupervised Circuit Identification and Performance Labeling for AMS Circuits**](https://arxiv.org/abs/2605.01404) | arXiv | 2026.05 | - | AMS Dataset Construction, Unsupervised Labeling, Performance Annotation |
-| [**RuC: HDL-Agnostic Rule Completion Benchmark Generation**](https://arxiv.org/abs/2604.27780) | arXiv | 2026.04 | - | RTL Benchmark Generation, Code Completion, Grammar-driven Evaluation |
-| [**HWE-Bench: Can Language Models Perform Board-level Schematic Designs?**](https://arxiv.org/abs/2603.18102) | arXiv | 2026.03 | - | Board-level Schematic Design, Benchmark, EDA Evaluation |
-| [**Synthesis-in-the-Loop Evaluation of LLMs for RTL Generation: Quality, Reliability, and Failure Modes**](https://arxiv.org/abs/2603.11287) | arXiv | 2026.03 | - | RTL Evaluation, Synthesis-in-the-Loop, HQI |
-| [**CktEvo: Repository-Level RTL Code Benchmark for Design Evolution**](https://arxiv.org/abs/2603.08718) | arXiv | 2026.02 | - | Repo-level RTL, Benchmark, PPA Evolution |
-| [**VeriInteresting: An Empirical Study of Model Prompt Interactions in Verilog Code Generation**](https://arxiv.org/abs/2603.08715) | arXiv | 2026.02 | - | Empirical Study, Prompt Engineering, Verilog Generation |
-| [**ChipBench: A Next-Step Benchmark for Evaluating LLM Performance in AI-Aided Chip Design**](https://arxiv.org/abs/2601.21448) | arXiv | 2026.01 | - | Verilog Generation, Debugging, Reference Model |
-| [**Bench4HLS: End-to-End Evaluation of LLMs in High-Level Synthesis Code Generation**](https://arxiv.org/abs/2601.19941) | DATE 2026 | 2026.01 | - | HLS, Benchmark, PPA Analysis |
-| [**A New Benchmark for the Appropriate Evaluation of RTL Code Optimization**](https://arxiv.org/abs/2601.01765) | arXiv | 2026.01 | - | RTL-OPT, PPA Optimization, RTL Benchmark |
-| ![Star](https://img.shields.io/github/stars/HPAI-BSC/TuRTLe.svg?style=social&label=Star) [**TuRTLe: A Unified Evaluation of LLMs for RTL Generation**](https://arxiv.org/abs/2504.01986) | MLCAD 2025 | 2025.04 | [Github](https://github.com/HPAI-BSC/TuRTLe) | RTL Evaluation, Unified Benchmark |
-| [**NotSoTiny: A Large, Living Benchmark for RTL Code Generation**](https://arxiv.org/abs/2512.20823) | arXiv | 2025.12 | [Github](https://github.com/HPAI-BSC/TuRTLe) | RTL Benchmark, Tiny Tapeout |
-| [**VERIBENCH: End-to-End Formal Verification Benchmark for AI Code Generation in Lean 4**](https://openreview.net/pdf/f24bd52a5b9139e4311109bdeee80b27c311d838.pdf) | ICLR 2026 | 2025 | - | Formal Verification |
-| [**Pluto: A Benchmark for Evaluating Efficiency of LLM-generated Hardware Code**](https://openreview.net/forum?id=2LmXLuCDsY) | ICLR 2026 | 2025.09 | - | Efficiency Benchmark |
-| [**Refining Specs For LLM-Based RTL Agile Design**](https://openreview.net/forum?id=1FADg2UNPn) | ICLR 2026 | 2025.09 | - | Spec Refining |
-| ![Star](https://img.shields.io/github/stars/scale-lab/MetRex.svg?style=social&label=Star) <br> [**MetRex: A Benchmark for Verilog Code Metric Reasoning Using LLMs**](https://arxiv.org/abs/2411.03471) | ASP-DAC 2025 | 2025.01 | [Github](https://github.com/scale-lab/MetRex) | Metric Reasoning |
-| [**Natural language is not enough: Benchmarking multi-modal generative AI for Verilog generation**](https://arxiv.org/pdf/2407.08473) | ICCAD 2024 | 2024.07 | [Github](https://github.com/aichipdesign/chipgptv) | Multi-modal, Verilog Benchmark |
-| ![Star](https://img.shields.io/github/stars/hkust-zhiyao/RTLLM.svg?style=social&label=Star) <br> [**RTLLM: An Open-Source Benchmark for Design RTL Generation with Large Language Model**](https://arxiv.org/abs/2402.03375) | ASP-DAC 2024 | 2024.01 | [Github](https://github.com/hkust-zhiyao/RTLLM) | RTL Benchmark |
-| ![Star](https://img.shields.io/github/stars/NVlabs/verilog-eval.svg?style=social&label=Star) <br> [**VerilogEval: Evaluating Large Language Models for Verilog Code Generation**](https://arxiv.org/abs/2308.05345) | ICCAD 2023 | 2023.10 | [Github](https://github.com/NVlabs/verilog-eval) | Verilog Benchmark |
-| [**ReasoningV-5K Dataset**](https://huggingface.co/datasets/GipAI/ReaoningV) | HuggingFace | 2025.04 | [Dataset](https://huggingface.co/datasets/GipAI/ReaoningV) | Reasoning Dataset |
-| [**PyraNet-Verilog Dataset**](https://huggingface.co/datasets/bnadimi/PyraNet-Verilog) | HuggingFace | 2024.07 | [Dataset](https://huggingface.co/datasets/bnadimi/PyraNet-Verilog) | Verilog Dataset |
-| [**Verilog_GitHub Dataset**](https://huggingface.co/datasets/shailja/Verilog_GitHub) | HuggingFace | 2023.07 | [Dataset](https://huggingface.co/datasets/shailja/Verilog_GitHub) | Verilog Dataset |
-| [**VHDL GitHub Deduplicated**](https://huggingface.co/datasets/rtl-llm/vhdl_github_deduplicated) | HuggingFace | 2025 | [Dataset](https://huggingface.co/datasets/rtl-llm/vhdl_github_deduplicated) | VHDL Dataset |
-| [**Chisel-Verilog Pairs**](https://huggingface.co/datasets/rtl-llm/chisel-verilog-pairs) | HuggingFace | 2025 | [Dataset](https://huggingface.co/datasets/rtl-llm/chisel-verilog-pairs) | Chisel Dataset |
-| [**PyMTL-Verilog Pairs**](https://huggingface.co/datasets/rtl-llm/PyMTL_Verilog_pairs) | HuggingFace | 2025.05 | [Dataset](https://huggingface.co/datasets/rtl-llm/PyMTL_Verilog_pairs) | PyMTL Dataset |
+| Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [**OpenLayout: An Open and Agentic-Driven Platform for Holistic VLSI Physical Design and Benchmarking**](https://arxiv.org/abs/2611.18517) |Qiufeng Li|Qiufeng Li; Weidong Cao|The George Washington University; Brown University; University of California, Riverside| arXiv | 2026.11 | - | VLSI Physical Design, Open Platform, Benchmarking |
+| [**ICLayout-Bench: Benchmarking LLM Agents for Custom Circuit Layout Design**](https://arxiv.org/abs/2611.12982) |Zhangmai Li|Tianrui Ma|Institute of Computing Technology, CAS; University of Chinese Academy of Sciences; University of Science and Technology of China| arXiv | 2026.11 | - | Custom Layout, Physical Verification, Post-Layout Simulation, 13 PDKs |
+| [**AnalogLayoutWorld: An Open Benchmark for Agentic Analog Layout Design**](https://arxiv.org/abs/2611.16991) |NovaSilicon Team|-|Nova-Silicon| arXiv | 2026.11 | - | Analog Layout, Agent Benchmark, Physical Verification |
+| [**Evaluating AI Agents for Industrial-Level Chip Floorplanning: A Framework and Empirical Study**](https://arxiv.org/abs/2611.12048) |Nova-Silicon Team|-|Nova-Silicon| arXiv | 2026.11 | - | Chip Floorplanning, Agent Evaluation, Physical Design |
+| [**Benchmarking AI Agents for Hardware Design Automation via MCP Tool Calling**](https://aclanthology.org/2026.emnlp-industry.120/) |-|-|-| EMNLP Industry 2026 | 2026.10 | - | Hardware Design Agents, MCP, Tool-Calling Benchmark, Stateful Workflow Replica |
+| [**How LLMs Fail and Generalize in RTL Coding for Hardware Design?**](https://aclanthology.org/2026.emnlp-industry.29/) |-|-|-| EMNLP Industry 2026 | 2026.10 | - | RTL Error Taxonomy, VerilogEval, Functional Failures, Model Generalization |
+| [**VHDL-REPOBENCH: A Repository-Level Benchmark for Evaluating Large Language Models on VHDL Design Generation**](https://arxiv.org/abs/2610.05380) |-|-|-| IEEE LAD 2026 | 2026.10 | - | VHDL Benchmark, Repository-Level, Cross-File Reasoning, Functional Verification |
+| [**An Executable Benchmark for LLM-Based HLS Repair: Design Complexity and Repair Underconstraint**](https://arxiv.org/abs/2610.03971) |-|-|-| arXiv | 2026.10 | - | HLS Repair, Executable Benchmark, Functional Oracles, Repair Underconstraint |
+| [**GRADE-RTL: Evaluating LLM-Generated RTL Beyond Compilation**](https://arxiv.org/abs/2609.25335) |-|-|-| arXiv | 2026.09 | [GitHub](https://github.com/hsc-research/GRADE-RTL) | RTL Evaluation, Functional Equivalence, Module Completeness, FPGA/ASIC QoR |
+| [**VeriBugBench: An Empirically Grounded Framework for Constructing Verilog RTL Debugging Benchmarks**](https://arxiv.org/abs/2609.18022) |-|-|-| arXiv | 2026.09 | [GitHub](https://github.com/wndif/VeriBugBench) | RTL Debugging Benchmark, Empirical Mutations, LLM Testbench Enhancement, Execution-Based Filtering |
+| [**Benchmarking Agentic HLS Design Tasks With HLS-Eval**](https://arxiv.org/abs/2609.09526) |-|-|-| Architecture 2.0 @ ISCA 2026 | 2026.09 | [GitHub](https://github.com/sharc-lab/HLS-Eval) | Agentic HLS Evaluation, Compiler Self-Verification, Trajectory Analysis |
+| [**GateTruth: Auditing the Rigor of RTL Design Benchmarks via Mutation Testing**](https://arxiv.org/abs/2608.12635) |-|-|-| arXiv | 2026.08 | - | RTL Benchmark Audit, Mutation Testing, Testbench Rigor, Correctness Gates |
+| [**Benchmarking LLMs for Verilog Design Flows**](https://arxiv.org/abs/2607.22759) |-|-|-| arXiv | 2026.07 | [Github](https://github.com/Ganglet/Benchmarking-Generative-AI-in-EDA-Workflows) | Verilog Benchmark, End-to-End Validation, Semantic-Aware Refinement |
+| [**WaveformQA: Benchmarking LLM Temporal Reasoning on Digital Waveforms**](https://arxiv.org/abs/2607.20638) |-|-|-| arXiv | 2026.07 | [Github](https://github.com/tenstorrent/waveformqa) | Waveform Reasoning, Temporal QA, Verification Benchmark |
+| [**ChipVerilog: A Large-Scale OpenCores-Derived Benchmark for LLM-Based Verilog RTL Generation**](https://arxiv.org/abs/2607.13079) |-|-|-| arXiv | 2026.07 | - | Verilog Benchmark, OpenCores, Hierarchical RTL |
+| [**MultModLM: A Multi-Modal Benchmark for Large-Language Model Based Hardware Schematic Generation**](https://arxiv.org/abs/2606.27666) |-|-|-| arXiv | 2026.06 | - | Multi-modal, Schematic Generation, RTL-to-Schematic, Benchmark |
+| [**PDAgent-Bench: Characterizing, Grounding, and Architecting LLM Agents for VLSI Physical Design**](https://arxiv.org/abs/2606.17253) |-|-|-| arXiv | 2026.06 | - | Physical Design, Agent Benchmark, VLSI |
+| [**VHDLSuite: Unified Pipeline for LLM VHDL Generation with Data Synthesis and Evaluation**](https://arxiv.org/abs/2606.13735) |-|-|-| arXiv | 2026.06 | - | VHDL Benchmark, Data Synthesis, Multi-Language HDL |
+| [**AssertLLM2: A Comprehensive LLM Benchmark for Assertion Generation from Design Specifications**](https://arxiv.org/abs/2605.27472) |-|-|-| arXiv | 2026.05 | - | SVA Generation, Assertion Benchmark, Formal Verification |
+| [**Bridging the Last Mile of Circuit Design: PostEDA-Bench, a Hierarchical Benchmark for PPA Convergence and DRC Fixing**](https://arxiv.org/abs/2605.06936) |-|-|-| arXiv | 2026.05 | - | Post-EDA Benchmark, PPA Convergence, DRC Fixing, Agent Evaluation |
+| [**AMSnet-q: Unsupervised Circuit Identification and Performance Labeling for AMS Circuits**](https://arxiv.org/abs/2605.01404) |-|-|-| arXiv | 2026.05 | - | AMS Dataset Construction, Unsupervised Labeling, Performance Annotation |
+| [**RuC: HDL-Agnostic Rule Completion Benchmark Generation**](https://arxiv.org/abs/2604.27780) |-|-|-| arXiv | 2026.04 | - | RTL Benchmark Generation, Code Completion, Grammar-driven Evaluation |
+| [**HWE-Bench: Can Language Models Perform Board-level Schematic Designs?**](https://arxiv.org/abs/2603.18102) |-|-|-| arXiv | 2026.03 | - | Board-level Schematic Design, Benchmark, EDA Evaluation |
+| [**Synthesis-in-the-Loop Evaluation of LLMs for RTL Generation: Quality, Reliability, and Failure Modes**](https://arxiv.org/abs/2603.11287) |-|-|-| arXiv | 2026.03 | - | RTL Evaluation, Synthesis-in-the-Loop, HQI |
+| [**CktEvo: Repository-Level RTL Code Benchmark for Design Evolution**](https://arxiv.org/abs/2603.08718) |-|-|-| arXiv | 2026.02 | - | Repo-level RTL, Benchmark, PPA Evolution |
+| [**VeriInteresting: An Empirical Study of Model Prompt Interactions in Verilog Code Generation**](https://arxiv.org/abs/2603.08715) |-|-|-| arXiv | 2026.02 | - | Empirical Study, Prompt Engineering, Verilog Generation |
+| [**ChipBench: A Next-Step Benchmark for Evaluating LLM Performance in AI-Aided Chip Design**](https://arxiv.org/abs/2601.21448) |-|-|-| arXiv | 2026.01 | - | Verilog Generation, Debugging, Reference Model |
+| [**Bench4HLS: End-to-End Evaluation of LLMs in High-Level Synthesis Code Generation**](https://arxiv.org/abs/2601.19941) |-|-|-| DATE 2026 | 2026.01 | - | HLS, Benchmark, PPA Analysis |
+| [**A New Benchmark for the Appropriate Evaluation of RTL Code Optimization**](https://arxiv.org/abs/2601.01765) |-|-|-| arXiv | 2026.01 | - | RTL-OPT, PPA Optimization, RTL Benchmark |
+| ![Star](https://img.shields.io/github/stars/HPAI-BSC/TuRTLe.svg?style=social&label=Star) [**TuRTLe: A Unified Evaluation of LLMs for RTL Generation**](https://arxiv.org/abs/2504.01986) |-|-|-| MLCAD 2025 | 2025.04 | [Github](https://github.com/HPAI-BSC/TuRTLe) | RTL Evaluation, Unified Benchmark |
+| [**NotSoTiny: A Large, Living Benchmark for RTL Code Generation**](https://arxiv.org/abs/2512.20823) |-|-|-| arXiv | 2025.12 | [Github](https://github.com/HPAI-BSC/TuRTLe) | RTL Benchmark, Tiny Tapeout |
+| [**VERIBENCH: End-to-End Formal Verification Benchmark for AI Code Generation in Lean 4**](https://openreview.net/pdf/f24bd52a5b9139e4311109bdeee80b27c311d838.pdf) |-|-|-| ICLR 2026 | 2025 | - | Formal Verification |
+| [**Pluto: A Benchmark for Evaluating Efficiency of LLM-generated Hardware Code**](https://openreview.net/forum?id=2LmXLuCDsY) |-|-|-| ICLR 2026 | 2025.09 | - | Efficiency Benchmark |
+| [**Refining Specs For LLM-Based RTL Agile Design**](https://openreview.net/forum?id=1FADg2UNPn) |-|-|-| ICLR 2026 | 2025.09 | - | Spec Refining |
+| ![Star](https://img.shields.io/github/stars/scale-lab/MetRex.svg?style=social&label=Star) <br> [**MetRex: A Benchmark for Verilog Code Metric Reasoning Using LLMs**](https://arxiv.org/abs/2411.03471) |-|-|-| ASP-DAC 2025 | 2025.01 | [Github](https://github.com/scale-lab/MetRex) | Metric Reasoning |
+| [**Natural language is not enough: Benchmarking multi-modal generative AI for Verilog generation**](https://arxiv.org/pdf/2407.08473) |-|-|-| ICCAD 2024 | 2024.07 | [Github](https://github.com/aichipdesign/chipgptv) | Multi-modal, Verilog Benchmark |
+| ![Star](https://img.shields.io/github/stars/hkust-zhiyao/RTLLM.svg?style=social&label=Star) <br> [**RTLLM: An Open-Source Benchmark for Design RTL Generation with Large Language Model**](https://arxiv.org/abs/2402.03375) |-|-|-| ASP-DAC 2024 | 2024.01 | [Github](https://github.com/hkust-zhiyao/RTLLM) | RTL Benchmark |
+| ![Star](https://img.shields.io/github/stars/NVlabs/verilog-eval.svg?style=social&label=Star) <br> [**VerilogEval: Evaluating Large Language Models for Verilog Code Generation**](https://arxiv.org/abs/2308.05345) |-|-|-| ICCAD 2023 | 2023.10 | [Github](https://github.com/NVlabs/verilog-eval) | Verilog Benchmark |
+| [**ReasoningV-5K Dataset**](https://huggingface.co/datasets/GipAI/ReaoningV) |-|-|-| HuggingFace | 2025.04 | [Dataset](https://huggingface.co/datasets/GipAI/ReaoningV) | Reasoning Dataset |
+| [**PyraNet-Verilog Dataset**](https://huggingface.co/datasets/bnadimi/PyraNet-Verilog) |-|-|-| HuggingFace | 2024.07 | [Dataset](https://huggingface.co/datasets/bnadimi/PyraNet-Verilog) | Verilog Dataset |
+| [**Verilog_GitHub Dataset**](https://huggingface.co/datasets/shailja/Verilog_GitHub) |-|-|-| HuggingFace | 2023.07 | [Dataset](https://huggingface.co/datasets/shailja/Verilog_GitHub) | Verilog Dataset |
+| [**VHDL GitHub Deduplicated**](https://huggingface.co/datasets/rtl-llm/vhdl_github_deduplicated) |-|-|-| HuggingFace | 2025 | [Dataset](https://huggingface.co/datasets/rtl-llm/vhdl_github_deduplicated) | VHDL Dataset |
+| [**Chisel-Verilog Pairs**](https://huggingface.co/datasets/rtl-llm/chisel-verilog-pairs) |-|-|-| HuggingFace | 2025 | [Dataset](https://huggingface.co/datasets/rtl-llm/chisel-verilog-pairs) | Chisel Dataset |
+| [**PyMTL-Verilog Pairs**](https://huggingface.co/datasets/rtl-llm/PyMTL_Verilog_pairs) |-|-|-| HuggingFace | 2025.05 | [Dataset](https://huggingface.co/datasets/rtl-llm/PyMTL_Verilog_pairs) | PyMTL Dataset |
 
 ---
 

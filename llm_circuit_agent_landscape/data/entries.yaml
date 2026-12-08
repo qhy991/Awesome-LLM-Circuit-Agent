@@ -2635,6 +2635,10 @@
   category: "Datasets"
   subcategory: "Analog Layout, Agent Benchmark"
   venue: "arXiv"
+  first_author: "NovaSilicon Team"
+  corresponding_author: "-"
+  affiliation: "Nova-Silicon"
+
   method_tags: ["analog_layout", "agent_benchmark", "physical_verification"]
   url: "https://arxiv.org/abs/2611.16991"
   source: "awesome_llm_circuit_agent"
@@ -2649,6 +2653,10 @@
   category: "Datasets"
   subcategory: "Chip Floorplanning, Agent Evaluation"
   venue: "arXiv"
+  first_author: "Nova-Silicon Team"
+  corresponding_author: "-"
+  affiliation: "Nova-Silicon"
+
   method_tags: ["chip_floorplanning", "agent_evaluation", "physical_design"]
   url: "https://arxiv.org/abs/2611.12048"
   source: "awesome_llm_circuit_agent"
@@ -3301,6 +3309,9 @@
   category: "Digital-CodeGen"
   subcategory: "Exact RTL recovery"
   venue: "arXiv"
+  first_author: "Wuqian Tang"
+  corresponding_author: "Wuqian Tang"
+  affiliation: "National Tsing Hua University; The Chinese University of Hong Kong"
   method_tags: ["rtl_recovery", "tool_grounded_reasoning", "sequential_equivalence"]
   url: "https://arxiv.org/abs/2611.10798"
   source: "awesome_llm_circuit_agent"
@@ -3315,6 +3326,10 @@
   category: "Digital-Verification"
   subcategory: "Agentic UVM verification"
   venue: "arXiv"
+  first_author: "Vikash Kumar"
+  corresponding_author: "Vikash Kumar"
+  affiliation: "Arm"
+
   method_tags: ["agentic_verification", "inference_time_scaling", "protocol_complexity"]
   url: "https://arxiv.org/abs/2611.23905"
   source: "awesome_llm_circuit_agent"
@@ -3329,6 +3344,10 @@
   category: "Digital-Verification"
   subcategory: "UVM synthesis, compiler feedback"
   venue: "arXiv"
+  first_author: "Vikash Kumar"
+  corresponding_author: "Vikash Kumar"
+  affiliation: "Arm"
+
   method_tags: ["uvm_synthesis", "compiler_feedback", "coverage_closure"]
   url: "https://arxiv.org/abs/2611.16202"
   source: "awesome_llm_circuit_agent"
@@ -3343,6 +3362,9 @@
   category: "Digital-Verification"
   subcategory: "Formal verification, specifications"
   venue: "arXiv"
+  first_author: "Wenji Fang"
+  corresponding_author: "Zhiyao Xie"
+  affiliation: "Hong Kong University of Science and Technology"
   method_tags: ["agentic_formal_verification", "specification", "proof_construction"]
   url: "https://arxiv.org/abs/2611.13705"
   source: "awesome_llm_circuit_agent"
@@ -3357,6 +3379,9 @@
   category: "Digital-Optimization"
   subcategory: "Self-improving RTL agents"
   venue: "arXiv"
+  first_author: "Wenji Fang"
+  corresponding_author: "Zhiyao Xie"
+  affiliation: "Hong Kong University of Science and Technology"
   method_tags: ["rtl_optimization", "autonomous_benchmarking", "self_improving_skills"]
   url: "https://arxiv.org/abs/2611.13713"
   source: "awesome_llm_circuit_agent"
@@ -3371,6 +3396,9 @@
   category: "Digital-MultiAgent"
   subcategory: "General EDA agent"
   venue: "arXiv"
+  first_author: "Pengkun Wang"
+  corresponding_author: "Pengkun Wang; Yang Wang"
+  affiliation: "University of Science and Technology of China; Suzhou Institute for Advanced Research; Stanford University"
   method_tags: ["eda_agent", "multimodal_understanding", "verification_driven_repair"]
   url: "https://arxiv.org/abs/2611.13020"
   source: "awesome_llm_circuit_agent"
@@ -3385,6 +3413,9 @@
   category: "Analog-Sizing"
   subcategory: "PVT-aware analog sizing"
   venue: "arXiv"
+  first_author: "Zichen Kong"
+  corresponding_author: "Xiyuan Tang; Yuan Wang"
+  affiliation: "Peking University"
   method_tags: ["analog_sizing", "pvt_corners", "human_agent_workflow"]
   url: "https://arxiv.org/abs/2611.22328"
   source: "awesome_llm_circuit_agent"
@@ -3399,6 +3430,9 @@
   category: "Digital-Verification"
   subcategory: "RTL bug repair"
   venue: "arXiv"
+  first_author: "Tanvir Hossain"
+  corresponding_author: "-"
+  affiliation: "University of Kansas; University of Florida"
   method_tags: ["rtl_bug_repair", "structured_context", "verification_feedback"]
   url: "https://arxiv.org/abs/2611.33748"
   source: "awesome_llm_circuit_agent"
@@ -3413,6 +3447,9 @@
   category: "Digital-Verification"
   subcategory: "Threat-aware RTL asset identification"
   venue: "arXiv"
+  first_author: "Md Ajoad Hasan"
+  corresponding_author: "-"
+  affiliation: "Auburn University; University of Florida"
   method_tags: ["hardware_security", "asset_identification", "quantitative_rtl_analysis"]
   url: "https://arxiv.org/abs/2611.33453"
   source: "awesome_llm_circuit_agent"
@@ -3427,6 +3464,9 @@
   category: "Digital-Verification"
   subcategory: "Post-quantum hardware verification gaps"
   venue: "arXiv"
+  first_author: "Jungmin Park"
+  corresponding_author: "-"
+  affiliation: "Lucid Motors; EYL Inc."
   method_tags: ["post_quantum_cryptography", "fpga", "verification_gaps"]
   url: "https://arxiv.org/abs/2611.25339"
   source: "awesome_llm_circuit_agent"
@@ -3441,6 +3481,9 @@
   category: "Digital-MultiAgent"
   subcategory: "Embedded board-level design"
   venue: "arXiv"
+  first_author: "Hongbin Yang"
+  corresponding_author: "-"
+  affiliation: "Guangdong University of Finance & Economics; Shandong University"
   method_tags: ["embedded_board_design", "device_agent", "end_to_end_automation"]
   url: "https://arxiv.org/abs/2611.25774"
   source: "awesome_llm_circuit_agent"
@@ -3455,6 +3498,9 @@
   category: "Analog-Topology"
   subcategory: "Verifiable AMS schematic generation"
   venue: "arXiv"
+  first_author: "Yichen Shi"
+  corresponding_author: "Ting Jung Lin; Lei He"
+  affiliation: "Shanghai Jiao Tong University; Eastern Institute of Technology; Ningbo Institute of Digital Technology"
   method_tags: ["ams_schematic", "netlist_visualization", "verifier_guided_generation"]
   url: "https://arxiv.org/abs/2611.12333"
   source: "awesome_llm_circuit_agent"
@@ -3469,6 +3515,9 @@
   category: "Analog-Workflow"
   subcategory: "Analog sizing-layout co-design"
   venue: "arXiv"
+  first_author: "Ziming Wei"
+  corresponding_author: "-"
+  affiliation: "The University of Texas at Austin"
   method_tags: ["analog_sizing", "layout_codesign", "hierarchical_action_space"]
   url: "https://arxiv.org/abs/2611.11710"
   source: "awesome_llm_circuit_agent"
@@ -3483,6 +3532,9 @@
   category: "Datasets"
   subcategory: "VLSI physical design platform"
   venue: "arXiv"
+  first_author: "Qiufeng Li"
+  corresponding_author: "Qiufeng Li; Weidong Cao"
+  affiliation: "The George Washington University; Brown University; University of California, Riverside"
   method_tags: ["vlsi_physical_design", "open_platform", "benchmarking"]
   url: "https://arxiv.org/abs/2611.18517"
   source: "awesome_llm_circuit_agent"
@@ -3497,6 +3549,9 @@
   category: "Datasets"
   subcategory: "Custom layout benchmark"
   venue: "arXiv"
+  first_author: "Zhangmai Li"
+  corresponding_author: "Tianrui Ma"
+  affiliation: "Institute of Computing Technology, CAS; University of Chinese Academy of Sciences; University of Science and Technology of China"
   method_tags: ["custom_layout", "physical_verification", "post_layout_simulation"]
   url: "https://arxiv.org/abs/2611.12982"
   source: "awesome_llm_circuit_agent"

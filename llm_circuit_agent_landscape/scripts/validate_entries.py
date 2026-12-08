@@ -24,7 +24,8 @@ REQUIRED_FIELDS = {
 }
 OPTIONAL_FIELDS = {
     "subcategory", "backends", "method_tags", "affiliation_short",
-    "display_priority", "affiliation", "url", "venue", "notes", "highlight",
+    "display_priority", "affiliation", "first_author", "corresponding_author",
+    "url", "venue", "notes", "highlight",
     "timeline_date", "timeline_label",
 }
 DATE_RE = re.compile(r"^\d{4}-\d{2}$")
