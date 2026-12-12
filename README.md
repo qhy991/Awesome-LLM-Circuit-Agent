@@ -335,6 +335,9 @@ timeline
              : CASCoDe
              : OpenLayout
              : ICLayout-Bench
+             : IC-Atlas
+    2026-12 : OptiLean
+             : VeriPower
 ```
 
 <!-- LANDSCAPE-TIMELINE-FULL:END -->
@@ -419,6 +422,7 @@ flowchart TB
         mechmem_rtl["MechMem-RTL<br/><i>RTL Repair, Mechanism Memory</i>"]
         notb["NoTB<br/><i>Cross-Model Formal Consensus</i>"]
         open_source_llm_driven_formal_verificati["Open-Source LLM-Driven Formal Verification<br/><i>Formal Verification, RTL Repair</i>"]
+        optilean["OptiLean<br/><i>Lean-gated hardware optimization</i>"]
         qimeng_codev_sva["QiMeng-CodeV-SVA<br/><i>Assertion Generation, NL2SVA</i>"]
         reforge["REFORGE<br/><i>RTL bug repair</i>"]
         rtl2lean["Rtl2lean<br/><i>Formal Verification, RTL-to-Lean</i>"]
@@ -503,6 +507,7 @@ flowchart TB
         sparsecraft["SparseCraft<br/><i>Agentic Sparse Hardware-Software Co-Optimization</i>"]
         veri_sure["Veri-Sure<br/><i>Multi-Agent, Formal Verification</i>"]
         verigraphi["VeriGraphi<br/><i>Hierarchical RTL Generation, Multi-Agent</i>"]
+        veripower["VeriPower<br/><i>Spiral chip design and verification</i>"]
         why_do_prefetchers_fail["Why Do Prefetchers Fail? Let Agents Answer<br/><i>Autoresearch, Prefetcher Design</i>"]
     end
     subgraph digital_reasoning["Digital · Reasoning & Graph"]
@@ -603,6 +608,7 @@ flowchart TB
         hls_eval_agentic["HLS-Eval Agentic<br/><i>Agentic HLS Evaluation</i>"]
         hwe_bench["HWE-Bench<br/><i>Board-level Schematic Design, Benchmark</i>"]
         hardware_mcp_benchmark["Hardware MCP Agent Benchmark<br/><i>Hardware Tool-Calling Agent Evaluation</i>"]
+        ic_atlas["IC-Atlas<br/><i>Specification-to-layout benchmark</i>"]
         iclayout_bench["ICLayout-Bench<br/><i>Custom layout benchmark</i>"]
         multmodlm["MultModLM<br/><i>Multi-modal, Schematic Generation</i>"]
         openlayout["OpenLayout<br/><i>VLSI physical design platform</i>"]
@@ -694,6 +700,8 @@ flowchart TB
 | [**REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback**](https://arxiv.org/abs/2611.33748) |Tanvir Hossain|-|University of Kansas; University of Florida| arXiv | 2026.11 | - | RTL Bug Repair, Structured Context, Verification Feedback |
 | [**SecID: An LLM-Guided Framework for Threat-Aware Secondary Asset Identification with Quantitative RTL Analysis**](https://arxiv.org/abs/2611.33453) |Md Ajoad Hasan|-|Auburn University; University of Florida| arXiv | 2026.11 | - | Hardware Security, Asset Identification, Quantitative RTL Analysis |
 | [**From FIPS to FPGA with LLM Agents: Measuring What Tests and Reviews Miss in Post-Quantum Cryptographic Hardware**](https://arxiv.org/abs/2611.25339) |Jungmin Park|-|Lucid Motors; EYL Inc.| arXiv | 2026.11 | - | Post-Quantum Cryptography, FPGA, Hardware Verification Gaps |
+| [**OptiLean: Trusted and Scalable Agentic Hardware Optimization under Formal Specifications**](https://arxiv.org/abs/2612.16515) |Felix Arnold|-|Huawei Switzerland| arXiv | 2026.12 | - | Agentic Hardware Optimization, Lean Verification, Trusted Admission |
+| [**VeriPower: A Spiral Approach to Agentic Chip Design and Verification**](https://arxiv.org/abs/2612.01084) |Haocheng Ma|-|Huawei Technologies| arXiv | 2026.12 | - | Chip Design, Verification, PPA, Agent Harness Plugin |
 | [**Inference-Time Scaling in Agentic Hardware Verification Workflows: A Multi-Strategy Characterization Across Protocol Complexity**](https://arxiv.org/abs/2611.23905) |Vikash Kumar|Vikash Kumar|Arm| arXiv | 2026.11 | - | Agentic UVM Verification, Inference-Time Scaling, Protocol Complexity |
 | [**An Agentic Python Framework for LLM-Driven UVM Testbench Synthesis with Closed-Loop Compiler Feedback**](https://arxiv.org/abs/2611.16202) |Vikash Kumar|Vikash Kumar|Arm| arXiv | 2026.11 | - | UVM Testbench Synthesis, Compiler Feedback, Coverage Closure |
 | [**Agentic AI Meets Formal Verification in the Era of Agentic Hardware Development**](https://arxiv.org/abs/2611.13705) |Wenji Fang|Zhiyao Xie|Hong Kong University of Science and Technology| arXiv | 2026.11 | - | Agentic Formal Verification, Specification, Proof Construction |
@@ -898,6 +906,7 @@ flowchart TB
 
 | Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [**IC-Atlas: Benchmarking AI Agents for Chip Design from Specifications to Physical Layout**](https://arxiv.org/abs/2612.04375) |Qingyao Yang|-|The University of Hong Kong; UniPat AI| arXiv | 2026.11 | - | Specification-to-Layout, Digital and Analog Tasks, Physical Verification, Agent Benchmark |
 | [**OpenLayout: An Open and Agentic-Driven Platform for Holistic VLSI Physical Design and Benchmarking**](https://arxiv.org/abs/2611.18517) |Qiufeng Li|Qiufeng Li; Weidong Cao|The George Washington University; Brown University; University of California, Riverside| arXiv | 2026.11 | - | VLSI Physical Design, Open Platform, Benchmarking |
 | [**ICLayout-Bench: Benchmarking LLM Agents for Custom Circuit Layout Design**](https://arxiv.org/abs/2611.12982) |Zhangmai Li|Tianrui Ma|Institute of Computing Technology, CAS; University of Chinese Academy of Sciences; University of Science and Technology of China| arXiv | 2026.11 | - | Custom Layout, Physical Verification, Post-Layout Simulation, 13 PDKs |
 | [**AnalogLayoutWorld: An Open Benchmark for Agentic Analog Layout Design**](https://arxiv.org/abs/2611.16991) |NovaSilicon Team|-|Nova-Silicon| arXiv | 2026.11 | - | Analog Layout, Agent Benchmark, Physical Verification |

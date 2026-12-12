@@ -3559,3 +3559,54 @@
   show_in_report: false
   show_in_full: true
   timeline_date: "2026-11"
+- id: "optilean"
+  name: "OptiLean"
+  year: 2026
+  period: "2026+"
+  category: "Digital-Verification"
+  subcategory: "Lean-gated hardware optimization"
+  venue: "arXiv"
+  first_author: "Felix Arnold"
+  corresponding_author: "-"
+  affiliation: "Huawei Switzerland"
+  method_tags: ["agentic_hardware_optimization", "lean_verification", "trusted_admission"]
+  url: "https://arxiv.org/abs/2612.16515"
+  source: "awesome_llm_circuit_agent"
+  display_priority: 2
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-12"
+- id: "veripower"
+  name: "VeriPower"
+  year: 2026
+  period: "2026+"
+  category: "Digital-MultiAgent"
+  subcategory: "Spiral chip design and verification"
+  venue: "arXiv"
+  first_author: "Haocheng Ma"
+  corresponding_author: "-"
+  affiliation: "Huawei Technologies"
+  method_tags: ["chip_design", "verification", "ppa", "agent_harness_plugin"]
+  url: "https://arxiv.org/abs/2612.01084"
+  source: "awesome_llm_circuit_agent"
+  display_priority: 2
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-12"
+- id: "ic_atlas"
+  name: "IC-Atlas"
+  year: 2026
+  period: "2026+"
+  category: "Datasets"
+  subcategory: "Specification-to-layout benchmark"
+  venue: "arXiv"
+  first_author: "Qingyao Yang"
+  corresponding_author: "-"
+  affiliation: "The University of Hong Kong; UniPat AI"
+  method_tags: ["specification_to_layout", "physical_verification", "agent_benchmark"]
+  url: "https://arxiv.org/abs/2612.04375"
+  source: "awesome_llm_circuit_agent"
+  display_priority: 2
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-11"
