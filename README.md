@@ -1052,6 +1052,6 @@ This work is licensed under a [Creative Commons Zero v1.0 Universal](LICENSE) li
 
 Maintained with ❤️ by the community
 
-*Last Updated: May 2026*
+*Last Updated: December 2026*
 
 </div>
