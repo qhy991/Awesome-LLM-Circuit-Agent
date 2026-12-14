@@ -3610,3 +3610,54 @@
   show_in_report: false
   show_in_full: true
   timeline_date: "2026-11"
+- id: "genie_fpga"
+  name: "GENIE"
+  year: 2026
+  period: "2026+"
+  category: "Digital-CodeGen"
+  subcategory: "Agentic FPGA Accelerator Generation"
+  venue: "arXiv"
+  first_author: "Maximilian Jakob Heer"
+  corresponding_author: "-"
+  affiliation: "ETH Zurich"
+  method_tags: ["coding_agents", "fpga_accelerators", "rtl", "hls", "shell_based_design"]
+  url: "https://arxiv.org/abs/2612.15051"
+  source: "awesome_llm_circuit_agent"
+  display_priority: 2
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-12"
+- id: "eda_toolchain_rebuilding"
+  name: "Rebuilding the Chip Design Toolchain"
+  year: 2026
+  period: "2026+"
+  category: "Digital-Optimization"
+  subcategory: "Agentic EDA Tool Rebuilding"
+  venue: "arXiv"
+  first_author: "Zhengqi Gao"
+  corresponding_author: "Zhengqi Gao"
+  affiliation: "Massachusetts Institute of Technology"
+  method_tags: ["eda_tool_rebuilding", "coding_agents", "rust", "gpu_eda_tools", "rtl_to_gds"]
+  url: "https://arxiv.org/abs/2612.17479"
+  source: "awesome_llm_circuit_agent"
+  display_priority: 2
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-10"
+- id: "clad_ic3"
+  name: "CLAD"
+  year: 2026
+  period: "2026+"
+  category: "Digital-Verification"
+  subcategory: "Formal Verification, Model Checking"
+  venue: "arXiv"
+  first_author: "Hongtai Zhu"
+  corresponding_author: "-"
+  affiliation: "East China Normal University"
+  method_tags: ["hardware_model_checking", "ic3", "formal_verification", "proof_decomposition", "llm_agent"]
+  url: "https://arxiv.org/abs/2612.11771"
+  source: "awesome_llm_circuit_agent"
+  display_priority: 2
+  show_in_report: false
+  show_in_full: true
+  timeline_date: "2026-11"

@@ -318,6 +318,7 @@ timeline
              : LLM-Integrated Hardware Verification Survey
              : Pareto-Optimal RTL Generation
              : LLM CPU FPGA Loop
+             : Rebuilding the Chip Design Toolchain
     2026-11 : AnalogLayoutWorld
              : Evaluating AI Agents for Industrial-Level Chip Floorplanning
              : RTLREX
@@ -336,8 +337,10 @@ timeline
              : OpenLayout
              : ICLayout-Bench
              : IC-Atlas
+             : CLAD
     2026-12 : OptiLean
              : VeriPower
+             : GENIE
 ```
 
 <!-- LANDSCAPE-TIMELINE-FULL:END -->
@@ -376,6 +379,7 @@ flowchart TB
         eahc["EAHC<br/><i>Execution-Anchored Candidate Reranking</i>"]
         estrtl["EstRTL<br/><i>RTL Generation, Functional Estimation</i>"]
         exploring_llm_based_verilog_code_generat["Exploring LLM-based Verilog Code Generation with Data-Efficient Fine-Tuning<br/><i>Verilog Generation</i>"]
+        genie_fpga["GENIE<br/><i>Agentic FPGA Accelerator Generation</i>"]
         hint["HINT<br/><i>Hardware-Intent IR, Pre-RTL Checking</i>"]
         incrertl["IncreRTL<br/><i>Incremental RTL, Requirement Evolution</i>"]
         llm4rtl["LLM4RTL<br/><i>RTL Generation, Tool-Augmented LLM</i>"]
@@ -407,6 +411,7 @@ flowchart TB
         autoverifix["AutoVeriFix+<br/><i>RTL Fixing, Concolic Testing</i>"]
         automated_sva_generation_with_llms["Automated SVA Generation with LLMs<br/><i>SVA Generation, Hardware Verification</i>"]
         bttf_verification["Back to the Future<br/><i>Agentic Waveform and RTL Debugging</i>"]
+        clad_ic3["CLAD<br/><i>Formal Verification, Model Checking</i>"]
         chatsva["ChatSVA<br/><i>SVA Generation, Hardware Verification</i>"]
         circuitprover["CircuitProver<br/><i>Formal Verification, Lean 4</i>"]
         evidence_guided_rtl_repair["Evidence-Guided RTL Repair<br/><i>Repository-Level RTL Repair</i>"]
@@ -456,6 +461,7 @@ flowchart TB
         pipertl["PipeRTL<br/><i>RTL Optimization, Pipeline Optimization</i>"]
         rag_enhanced_kernel_based_heuristic_synt["RAG-Enhanced Kernel-Based Heuristic Synthesis (RKHS) · A Structured Methodology<br/><i>HLS Scheduling, Heuristic Synthesis, RAG</i>"]
         rtlscout["RTLScout<br/><i>RTL Optimization, Agentic Workflow, PPA</i>"]
+        eda_toolchain_rebuilding["Rebuilding the Chip Design Toolchain<br/><i>Agentic EDA Tool Rebuilding</i>"]
         retrieve_schedule_reflect["Retrieve, Schedule, Reflect<br/><i>QoR Optimization, Agentic Workflow, RAG</i>"]
         synact["SynAct<br/><i>Adaptive Synthesis Optimization</i>"]
         timingllm["TimingLLM<br/><i>Timing Prediction, RTL Analysis</i>"]
@@ -655,6 +661,7 @@ flowchart TB
 
 | Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [**GENIE: Letting Coding Agents Out of the Bottle for Hardware Design**](https://arxiv.org/abs/2612.15051) |Maximilian Jakob Heer|-|ETH Zurich| arXiv | 2026.12 | - | Coding Agents, FPGA Accelerators, RTL, HLS, Shell-Based Design |
 | [**RTLREX: LLM-Guided Framework for Exact High-Level RTL Recovery**](https://arxiv.org/abs/2611.10798) |Wuqian Tang|Wuqian Tang|National Tsing Hua University; The Chinese University of Hong Kong| arXiv | 2026.11 | [GitHub](https://github.com/wuqian-tang/RTLREX) | RTL Recovery, Tool-Grounded Reasoning, Sequential Equivalence |
 | [**Search-Guided Reasoning Trace Curation for Verilog Generation**](https://arxiv.org/abs/2610.37706) |-|-|-| arXiv | 2026.10 | - | Verilog Generation, MCTS, Verifier-Guided Trace Curation, Supervised Fine-Tuning |
 | [**CorrectRTL: Boost RTL Generation Quality Through Automated Self-Correction with Instruction Decomposition**](https://arxiv.org/abs/2610.24977) |-|-|-| ICCAD 2026 | 2026.10 | [Benchmark and Dataset](https://github.com/hkust-zhiyao/CorrectRTL) | RTL Generation, Instruction Decomposition, Assertion-Guided Correction, ScaleBench |
@@ -697,6 +704,7 @@ flowchart TB
 
 | Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [**Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking**](https://arxiv.org/abs/2612.11771) |Hongtai Zhu|-|East China Normal University| arXiv | 2026.11 | - | Hardware Model Checking, IC3, Formal Verification, Proof Decomposition, LLM Agent |
 | [**REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback**](https://arxiv.org/abs/2611.33748) |Tanvir Hossain|-|University of Kansas; University of Florida| arXiv | 2026.11 | - | RTL Bug Repair, Structured Context, Verification Feedback |
 | [**SecID: An LLM-Guided Framework for Threat-Aware Secondary Asset Identification with Quantitative RTL Analysis**](https://arxiv.org/abs/2611.33453) |Md Ajoad Hasan|-|Auburn University; University of Florida| arXiv | 2026.11 | - | Hardware Security, Asset Identification, Quantitative RTL Analysis |
 | [**From FIPS to FPGA with LLM Agents: Measuring What Tests and Reviews Miss in Post-Quantum Cryptographic Hardware**](https://arxiv.org/abs/2611.25339) |Jungmin Park|-|Lucid Motors; EYL Inc.| arXiv | 2026.11 | - | Post-Quantum Cryptography, FPGA, Hardware Verification Gaps |
@@ -744,6 +752,7 @@ flowchart TB
 | Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [**Toward Autonomous RTL and Synthesis Optimization: Benchmarking and Self-Improving Agents**](https://arxiv.org/abs/2611.13713) |Wenji Fang|Zhiyao Xie|Hong Kong University of Science and Technology| arXiv | 2026.11 | - | RTL Optimization, Autonomous Benchmarking, Self-Improving Skills |
+| [**The Reach and Ceiling of Rebuilding the Chip Design Toolchain with LLM Agents**](https://arxiv.org/abs/2612.17479) |Zhengqi Gao|Zhengqi Gao|Massachusetts Institute of Technology| arXiv | 2026.10 | - | EDA Tool Rebuilding, Coding Agents, Rust, GPU EDA Tools, RTL-to-GDS |
 | [**GoalEvolve: From Handcrafted Algorithm Priors to Goal-Driven Evolution of Physical Design Algorithms**](https://arxiv.org/abs/2608.16733) |-|-|-| arXiv | 2026.08 | - | Physical Design, Goal-Driven Evolution, Multi-Agent, Full-Flow QoR, OpenROAD |
 | [**SynAct: A Reasoning-Acting Large Language Model Agent for Adaptive Synthesis Optimization**](https://arxiv.org/abs/2608.12751) |-|-|-| arXiv | 2026.08 | - | Logic Synthesis, Closed-Loop Agent, WNS Optimization, Tool-Grounded Reasoning |
 | [**ARES: Adaptive Reasoning-Effort Steering for PPA- and Cost-Aware RTL Optimization with LLM Agents**](https://arxiv.org/abs/2607.27879) |-|-|-| arXiv | 2026.07 | - | RTL Optimization, PPA, Cost-Aware Agents, Adaptive Reasoning Effort |
