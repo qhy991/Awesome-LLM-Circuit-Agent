@@ -1,44 +1,29 @@
-# Awesome LLM Circuit Agent
+<div align="center">
 
-![Awesome LLM Circuit Agent](assets/cover.png)
+# ![Awesome LLM Circuit Agent](assets/banner.svg)
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
+LLM agents for **digital and analog circuit design**, from RTL generation to verification and transistor sizing.
 
-A curated list of papers, datasets, and resources related to **Large Language Models (LLMs) for Circuit Design**, covering both Digital (RTL) and Analog domains. This repository aims to track the rapid advancements in using AI agents for hardware design automation.
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-347d63.svg)](#-contributing)
+
+**[Digital RTL](#-digital-circuit-design-rtl) · [Analog](#-analog-circuit-design) · [Benchmarks](#-datasets--benchmarks) · [Maps](#-landscape-map) · [Contribute](#-contributing)**
+
+</div>
 
 ## 📖 Table of Contents
 
-- [Landscape Map](#-landscape-map)
-- [Digital Circuit Design (RTL)](#-digital-circuit-design-rtl)
-  - [Code Generation & Synthesis](#-code-generation--synthesis)
-  - [Verification & Testing](#-verification--testing)
-  - [Optimization (PPA-aware)](#-optimization-ppa-aware)
-  - [Reinforcement Learning Approaches](#-reinforcement-learning-approaches)
-  - [Multi-Agent Systems & Workflows](#-multi-agent-systems--workflows)
-  - [Reasoning & Graph-Based](#-reasoning--graph-based)
-- [Analog Circuit Design](#-analog-circuit-design)
-  - [Topology & Schematic Generation](#-topology--schematic-generation)
-  - [Sizing & Optimization](#-sizing--optimization)
-  - [Workflows & Multi-Agent](#-workflows--multi-agent)
-  - [Specialized Applications](#-specialized-applications)
-- [Analog Mind Series (Behzad Razavi)](#-analog-mind-series-behzad-razavi)
-- [Datasets & Benchmarks](#-datasets--benchmarks)
-- [Resources & Learning](#-resources--learning)
-- [Contributing](#-contributing)
+| Area | Browse by task |
+| :--- | :--- |
+| **Digital** | [Generate RTL](#-code-generation--synthesis) · [Verify](#-verification--testing) · [Optimize PPA](#-optimization-ppa-aware) |
+| **Methods** | [Reinforcement learning](#-reinforcement-learning-approaches) · [Multi-agent workflows](#-multi-agent-systems--workflows) · [Graph reasoning](#-reasoning--graph-based) |
+| **Analog** | [Topology](#-topology--schematic-generation) · [Sizing](#-sizing--optimization) · [Workflows](#-workflows--multi-agent) · [Applications](#-specialized-applications) |
+| **Study** | [Datasets](#-datasets--benchmarks) · [Analog Mind](#-analog-mind-series-behzad-razavi) · [Learning resources](#-resources--learning) |
 
----
+## 🗺 Landscape Map
 
-## 🗺️ Landscape Map
-
-GitHub **natively renders Mermaid** in README files. The landscape is maintained in [`llm_circuit_agent_landscape/`](llm_circuit_agent_landscape/): **edit YAML → generate Mermaid → sync to README**.
-
-```bash
-cd llm_circuit_agent_landscape && make all   # validate + render + sync README
-```
-
-### Curated Timeline
+<details>
+<summary><b>Selected milestones</b></summary>
 
 <!-- LANDSCAPE-TIMELINE-REPORT:BEGIN -->
 
@@ -75,6 +60,8 @@ timeline
 ```
 
 <!-- LANDSCAPE-TIMELINE-REPORT:END -->
+
+</details>
 
 <details>
 <summary><b>Full timeline (all curated entries)</b></summary>
@@ -653,6 +640,19 @@ flowchart TB
 
 </details>
 
+<details>
+<summary>How to update the maps</summary>
+
+GitHub **natively renders Mermaid** in README files. The landscape is maintained in [`llm_circuit_agent_landscape/`](llm_circuit_agent_landscape/): **edit YAML → generate Mermaid → sync to README**.
+
+```bash
+cd llm_circuit_agent_landscape && make all   # validate + render + sync README
+```
+
+[Original cover illustration](assets/cover.png)
+
+</details>
+
 ---
 
 ## 💻 Digital Circuit Design (RTL)
@@ -699,6 +699,8 @@ flowchart TB
 | [**VeriGen: A Large Language Model for Verilog Code Generation**](https://arxiv.org/abs/2308.00708) |-|-|-| arXiv | 2023.07 | [Model](https://huggingface.co/shailja/fine-tuned-codegen-2B-Verilog) | Finetuning |
 | [**Chip-Chat: Challenges and Opportunities in Conversational Hardware Design**](https://arxiv.org/pdf/2305.13243v2) |-|-|-| arXiv | 2023.05 | [Github](https://github.com/MJoergen/ChipChatData) | Conversational LLM, Tapeout |
 | [**RTL-LLM: Large Language Models for Hardware Design**](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2025/EECS-2025-104.pdf) |-|-|-| UC Berkeley | 2025 | - | Multi-Language |
+
+[↑ Back to index](#-table-of-contents)
 
 ### ✅ Verification & Testing
 
@@ -747,6 +749,8 @@ flowchart TB
 | [**VeriSynth: Learning-Based Framework for Formal Verification of Hardware Designs**](https://arxiv.org/pdf/2505.09172) |-|-|-| arXiv | 2025.05 | [Github](https://github.com/eelab-dev/VeriSynth) | Formal Verification |
 | [**RTL-Repair: Fast Symbolic Repair of Hardware Design Code**](https://kevinlaeufer.com/pdfs/rtl_repair_kevin_laeufer_asplos2024.pdf) |-|-|-| ASPLOS 2024 | 2024.04 | [Github](https://github.com/ekiwi/rtl-repair) | RTL Repair, Symbolic |
 
+[↑ Back to index](#-table-of-contents)
+
 ### 🚀 Optimization (PPA-aware)
 
 | Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
@@ -777,6 +781,8 @@ flowchart TB
 | [**SymRTLO: Enhancing RTL Code Optimization with LLMs and Neuron-Inspired Symbolic Reasoning**](https://arxiv.org/abs/2504.10369) |-|-|-| arXiv | 2025.04 | - | Symbolic Reasoning |
 | [**Improving Large Language Model Hardware Generating Quality through Post-LLM Search**](https://mlforsystems.org/assets/papers/neurips2023/paper12.pdf) |-|-|-| NeurIPS 2023 | 2023.12 | - | Post-LLM Search |
 
+[↑ Back to index](#-table-of-contents)
+
 ### 🤖 Reinforcement Learning Approaches
 
 | Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
@@ -790,6 +796,8 @@ flowchart TB
 | ![Star](https://img.shields.io/github/stars/NellyW8/VeriReason.svg?style=social&label=Star) <br> [**VeriReason: Reinforcement Learning with Testbench Feedback for Reasoning-Enhanced Verilog**](https://openreview.net/forum?id=bkU1bQUSQD) |-|-|-| ICLR 2026 | 2025.09 | [Github](https://github.com/NellyW8/VeriReason) | RL, Reasoning |
 | [**Improving LLM-Based Verilog Code Generation with Data Augmentation and RL**](https://ieeexplore.ieee.org/document/10992897) |-|-|-| DATE 2025 | 2025.03 | - | Data Augmentation |
 | [**Large Language Model for Verilog Generation with Code-Structure-Guided RL**](https://arxiv.org/html/2407.18271v4) |-|-|-| arXiv | 2024.07 | [Code](https://anonymous.4open.science/r/veriseek-6467) | Structure-Guided |
+
+[↑ Back to index](#-table-of-contents)
 
 ### 🤝 Multi-Agent Systems & Workflows
 
@@ -829,6 +837,8 @@ flowchart TB
 | [**CRADLE: Conversational RTL Design Space Exploration with LLM-based Multi-Agent Systems**](https://arxiv.org/abs/2508.08709) |-|-|-| arXiv | 2025.08 | - | DSE, Multi-Agent |
 | [**VFlow: Discovering Optimal Agentic Workflows for Verilog Generation**](https://arxiv.org/abs/2504.03723) |-|-|-| arXiv | 2025.04 | - | Agentic Workflow |
 
+[↑ Back to index](#-table-of-contents)
+
 ### 🧠 Reasoning & Graph-Based
 
 | Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
@@ -841,6 +851,8 @@ flowchart TB
 | ![Star](https://img.shields.io/github/stars/BUAA-Clab/ReasoningV.svg?style=social&label=Star) <br> [**ReasoningV: Efficient Verilog Code Generation with Adaptive Hybrid Reasoning Model**](https://arxiv.org/abs/2504.14560) |-|-|-| arXiv | 2025.04 | [Github](https://github.com/BUAA-Clab/ReasoningV) | Hybrid Reasoning |
 
 ---
+
+[↑ Back to index](#-table-of-contents)
 
 ## ⚡ Analog Circuit Design
 
@@ -858,6 +870,8 @@ flowchart TB
 | [**SpiceMixer: Netlist-Level Circuit Evolution**](https://arxiv.org/pdf/2506.01497) |-|-|-| arXiv | 2025.06 | - | Netlist Evolution |
 | [**Schemato -- An LLM for Netlist-to-Schematic Conversion**](https://arxiv.org/pdf/2411.13899) |-|-|-| arXiv | 2024.11 | - | Netlist-to-Schematic |
 | [**LaMAGIC: Language-Model-based Topology Generation for Analog Integrated Circuits**](https://arxiv.org/pdf/2407.18269) |-|-|-| arXiv | 2024.07 | - | Topology Generation |
+
+[↑ Back to index](#-table-of-contents)
 
 ### 📏 Sizing & Optimization
 
@@ -878,6 +892,8 @@ flowchart TB
 | [**LLM-Enhanced Bayesian Optimization for Efficient Analog Layout Constraint Generation**](https://arxiv.org/pdf/2406.05250) |-|-|-| arXiv | 2024.06 | - | Bayesian Opt |
 | [**Learning-driven Physically-aware Large-scale Circuit Gate Sizing**](https://arxiv.org/pdf/2403.08193) |-|-|-| arXiv | 2024.03 | - | Gate Sizing |
 
+[↑ Back to index](#-table-of-contents)
+
 ### 🔄 Workflows & Multi-Agent
 
 | Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
@@ -896,6 +912,8 @@ flowchart TB
 | [**A Large Language Model-based Multi-Agent Framework for Analog Circuits' Sizing Relationships Extraction**](https://arxiv.org/pdf/2506.18424) |-|-|-| arXiv | 2025.06 | - | Sizing Relationships |
 | [**Towards Optimal Circuit Generation: Multi-Agent Collaboration Meets Collective Intelligence**](https://arxiv.org/abs/2504.14625) |-|-|-| arXiv | 2025.04 | - | Multi-Agent |
 
+[↑ Back to index](#-table-of-contents)
+
 ### 🔬 Specialized Applications
 
 | Title | First author | Corresponding author | Affiliation | Venue | Date | Code | Topic |
@@ -910,6 +928,8 @@ flowchart TB
 | [**Towards Understanding Fine-Tuning Mechanisms of LLMs via Circuit Analysis**](https://arxiv.org/pdf/2502.11812) |-|-|-| arXiv | 2025.02 | - | Circuit Analysis |
 
 ---
+
+[↑ Back to index](#-table-of-contents)
 
 ## 📊 Datasets & Benchmarks
 
@@ -963,6 +983,8 @@ flowchart TB
 
 ---
 
+[↑ Back to index](#-table-of-contents)
+
 ## 🧠 Analog Mind Series (Behzad Razavi)
 
 A series of articles by Prof. Behzad Razavi published in IEEE Solid-State Circuits Magazine (SSCM), exploring fundamental concepts and advanced topics in analog circuit design.
@@ -981,6 +1003,8 @@ A series of articles by Prof. Behzad Razavi published in IEEE Solid-State Circui
 *For complete list of Analog Mind articles, see [Behzad Razavi's IEEE Author Page](https://ieeexplore.ieee.org/author/37275476000)*
 
 ---
+
+[↑ Back to index](#-table-of-contents)
 
 ## 📚 Resources & Learning
 
@@ -1042,7 +1066,7 @@ If you find this repository useful for your research, please consider citing:
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-This work is licensed under a [Creative Commons Zero v1.0 Universal](LICENSE) license.
+This work is licensed under a [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) license.
 
 ---
 

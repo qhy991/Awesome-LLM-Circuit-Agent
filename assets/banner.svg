@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="title description">
+<title id="title">Awesome LLM Circuit Agent</title>
+<desc id="description">RTL   /   Verification   /   Analog design</desc>
+<defs>
+  <radialGradient id="art1-sky" cx=".79" cy=".54" r=".67"><stop stop-color="#bd4a42" stop-opacity=".65"/><stop offset=".46" stop-color="#432137"/><stop offset="1" stop-color="#1a0f1d"/></radialGradient>
+  <linearGradient id="art1-face" x2="1" y2="1"><stop stop-color="#ffeaa9"/><stop offset=".52" stop-color="#ff975e"/><stop offset="1" stop-color="#bd4a42"/></linearGradient>
+  <pattern id="art1-mesh" width="64" height="34" patternUnits="userSpaceOnUse"><path d="M0 0L64 34M64 0L0 34" stroke="#ffb073" stroke-width=".7" opacity=".23"/><circle cx="32" cy="17" fill="#ffb073" r="1.3" opacity=".6"/></pattern>
+  <linearGradient id="art1-shade"><stop offset=".55" stop-color="#1a0f1d"/><stop offset=".705" stop-color="#1a0f1d" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="288" fill="#1a0f1d"/>
+<rect width="1200" height="288" fill="url(#art1-sky)"/>
+<rect width="1200" height="288" fill="url(#art1-mesh)"/>
+<g transform="translate(942 144) scale(.94)"><g fill="none" stroke="#ff975e" stroke-width="1.5">
+<g transform="scale(1 1)"><path opacity=".6" d="M40 18l100 54h35l70 38h45" transform="translate(0 0)"/><circle cx="175" cy="72" r="3" fill="#432137"/>
+<path opacity=".5" d="M56 9l100 54h40l70 38h45" transform="translate(0 24)"/><circle cx="196" cy="87" r="3" fill="#ffeaa9"/>
+<path opacity=".4" d="M72 0l100 54h45l70 38h45" transform="translate(0 48)"/><circle cx="217" cy="102" r="3" fill="#432137"/>
+<path opacity=".3" d="M88 -9l100 54h50l70 38h45" transform="translate(0 72)"/><circle cx="238" cy="117" r="3" fill="#432137"/>
+<path opacity=".2" d="M104 -18l100 54h55l70 38h45" transform="translate(0 96)"/><circle cx="259" cy="132" r="3" fill="#432137"/></g>
+<g transform="scale(-1 1)"><path opacity=".6" d="M40 18l100 54h35l70 38h45" transform="translate(0 0)"/><circle cx="175" cy="72" r="3" fill="#432137"/>
+<path opacity=".5" d="M56 9l100 54h40l70 38h45" transform="translate(0 24)"/><circle cx="196" cy="87" r="3" fill="#ffeaa9"/>
+<path opacity=".4" d="M72 0l100 54h45l70 38h45" transform="translate(0 48)"/><circle cx="217" cy="102" r="3" fill="#432137"/>
+<path opacity=".3" d="M88 -9l100 54h50l70 38h45" transform="translate(0 72)"/><circle cx="238" cy="117" r="3" fill="#432137"/>
+<path opacity=".2" d="M104 -18l100 54h55l70 38h45" transform="translate(0 96)"/><circle cx="259" cy="132" r="3" fill="#432137"/></g>
+<g transform="scale(1 -1)"><path opacity=".6" d="M40 18l100 54h35l70 38h45" transform="translate(0 0)"/><circle cx="175" cy="72" r="3" fill="#432137"/>
+<path opacity=".5" d="M56 9l100 54h40l70 38h45" transform="translate(0 24)"/><circle cx="196" cy="87" r="3" fill="#ffeaa9"/>
+<path opacity=".4" d="M72 0l100 54h45l70 38h45" transform="translate(0 48)"/><circle cx="217" cy="102" r="3" fill="#432137"/>
+<path opacity=".3" d="M88 -9l100 54h50l70 38h45" transform="translate(0 72)"/><circle cx="238" cy="117" r="3" fill="#432137"/>
+<path opacity=".2" d="M104 -18l100 54h55l70 38h45" transform="translate(0 96)"/><circle cx="259" cy="132" r="3" fill="#432137"/></g>
+<g transform="scale(-1 -1)"><path opacity=".6" d="M40 18l100 54h35l70 38h45" transform="translate(0 0)"/><circle cx="175" cy="72" r="3" fill="#432137"/>
+<path opacity=".5" d="M56 9l100 54h40l70 38h45" transform="translate(0 24)"/><circle cx="196" cy="87" r="3" fill="#ffeaa9"/>
+<path opacity=".4" d="M72 0l100 54h45l70 38h45" transform="translate(0 48)"/><circle cx="217" cy="102" r="3" fill="#432137"/>
+<path opacity=".3" d="M88 -9l100 54h50l70 38h45" transform="translate(0 72)"/><circle cx="238" cy="117" r="3" fill="#432137"/>
+<path opacity=".2" d="M104 -18l100 54h55l70 38h45" transform="translate(0 96)"/><circle cx="259" cy="132" r="3" fill="#432137"/></g></g><g stroke="#ffb073" stroke-width="1.2" transform="translate(0 6)">
+<g transform="translate(0 6)" stroke-linejoin="round">
+<path d="M-172 0l172 92v13l-172 -92z" fill="#bd4a42"/>
+<path d="M172 0L0 92v13l172 -92z" fill="#432137"/>
+<path d="M0 -92L172 0 0 92 -172 0Z" fill="#432137"/></g>
+<g transform="scale(1 1)"><path d="M10 86l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M22 79.6l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M34 73.2l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M46 66.8l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M58 60.4l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M70 54l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M82 47.59l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M94 41.19l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M106 34.8l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M118 28.4l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M130 22l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M142 15.59l-17 -9" stroke="#ffeaa9" stroke-width="3"/></g>
+<g transform="scale(-1 1)"><path d="M10 86l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M22 79.6l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M34 73.2l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M46 66.8l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M58 60.4l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M70 54l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M82 47.59l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M94 41.19l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M106 34.8l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M118 28.4l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M130 22l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M142 15.59l-17 -9" stroke="#ffeaa9" stroke-width="3"/></g>
+<g transform="scale(1 -1)"><path d="M10 86l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M22 79.6l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M34 73.2l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M46 66.8l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M58 60.4l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M70 54l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M82 47.59l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M94 41.19l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M106 34.8l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M118 28.4l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M130 22l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M142 15.59l-17 -9" stroke="#ffeaa9" stroke-width="3"/></g>
+<g transform="scale(-1 -1)"><path d="M10 86l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M22 79.6l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M34 73.2l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M46 66.8l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M58 60.4l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M70 54l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M82 47.59l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M94 41.19l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M106 34.8l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M118 28.4l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M130 22l-17 -9" stroke="#ffeaa9" stroke-width="3"/>
+<path d="M142 15.59l-17 -9" stroke="#ffeaa9" stroke-width="3"/></g>
+<g transform="translate(0 -12)" stroke-linejoin="round">
+<path d="M-116 0l116 62v18l-116 -62z" fill="#bd4a42"/>
+<path d="M116 0L0 62v18l116 -62z" fill="#432137"/>
+<path d="M0 -62L116 0 0 62 -116 0Z" fill="#bd4a42"/></g>
+<g transform="translate(0 -22)" stroke-linejoin="round">
+<path d="M-100 0l100 53v10l-100 -53z" fill="#bd4a42"/>
+<path d="M100 0L0 53v10l100 -53z" fill="#432137"/>
+<path d="M0 -53L100 0 0 53 -100 0Z" fill="url(#art1-face)"/></g>
+<g transform="translate(0 -22)"><g transform="matrix(1 .53 -1 .53 0 0)" stroke="none"><rect x="-41" y="-41" width="14" height="14" rx="2" fill="#432137"/>
+<rect x="-24" y="-41" width="14" height="14" rx="2" fill="#bd4a42"/>
+<rect x="-7" y="-41" width="14" height="14" rx="2" fill="#ffeaa9"/>
+<rect x="10" y="-41" width="14" height="14" rx="2" fill="#432137"/>
+<rect x="27" y="-41" width="14" height="14" rx="2" fill="#1a0f1d"/>
+<rect x="-41" y="-24" width="14" height="14" rx="2" fill="#432137"/>
+<rect x="-24" y="-24" width="14" height="14" rx="2" fill="#432137"/>
+<rect x="-7" y="-24" width="14" height="14" rx="2" fill="#432137"/>
+<rect x="10" y="-24" width="14" height="14" rx="2" fill="#bd4a42"/>
+<rect x="27" y="-24" width="14" height="14" rx="2" fill="#ffeaa9"/>
+<rect x="-41" y="-7" width="14" height="14" rx="2" fill="#432137"/>
+<rect x="-24" y="-7" width="14" height="14" rx="2" fill="#1a0f1d"/>
+<rect x="-7" y="-7" width="14" height="14" rx="2" fill="#432137"/>
+<rect x="10" y="-7" width="14" height="14" rx="2" fill="#432137"/>
+<rect x="27" y="-7" width="14" height="14" rx="2" fill="#432137"/>
+<rect x="-41" y="10" width="14" height="14" rx="2" fill="#bd4a42"/>
+<rect x="-24" y="10" width="14" height="14" rx="2" fill="#ffeaa9"/>
+<rect x="-7" y="10" width="14" height="14" rx="2" fill="#432137"/>
+<rect x="10" y="10" width="14" height="14" rx="2" fill="#1a0f1d"/>
+<rect x="27" y="10" width="14" height="14" rx="2" fill="#432137"/>
+<rect x="-41" y="27" width="14" height="14" rx="2" fill="#432137"/>
+<rect x="-24" y="27" width="14" height="14" rx="2" fill="#432137"/>
+<rect x="-7" y="27" width="14" height="14" rx="2" fill="#bd4a42"/>
+<rect x="10" y="27" width="14" height="14" rx="2" fill="#ffeaa9"/>
+<rect x="27" y="27" width="14" height="14" rx="2" fill="#432137"/></g></g>
+</g></g>
+<rect width="1200" height="288" fill="url(#art1-shade)"/>
+<g fill="#ff975e" transform="translate(57 52)"><path d="M0 24L14 0h10L10 24zm17 0L31 0h10L27 24zm17 0L41 12l7 12z"/></g>
+<text x="120" y="73" font-family="Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="6" fill="#ffb073">AWESOME</text>
+<text x="53" y="165" font-family="Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="76" letter-spacing="-2.8" fill="#f9fbff">LLM Circuit Agent</text>
+<text x="58" y="227" font-family="Arial, sans-serif" font-size="27" fill="#ffb073" xml:space="preserve">RTL   /   Verification   /   Analog design</text>
+</svg>
