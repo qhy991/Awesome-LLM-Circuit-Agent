@@ -821,6 +821,7 @@ cd llm_circuit_agent_landscape && make all   # validate + render + sync README
 | [**ChipSeek-R1: Generating Human-Surpassing RTL with LLM via Hierarchical Reward-Driven RL**](https://arxiv.org/abs/2507.04736) |-|-|-| arXiv | 2025.07 | - | RL, PPA |
 | [**SymRTLO: Enhancing RTL Code Optimization with LLMs and Neuron-Inspired Symbolic Reasoning**](https://arxiv.org/abs/2504.10369) |-|-|-| arXiv | 2025.04 | - | Symbolic Reasoning |
 | [**Improving Large Language Model Hardware Generating Quality through Post-LLM Search**](https://mlforsystems.org/assets/papers/neurips2023/paper12.pdf) |-|-|-| NeurIPS 2023 | 2023.12 | - | Post-LLM Search |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - | - | - | - | - |
 
 #### Synthesis and EDA tools
 
