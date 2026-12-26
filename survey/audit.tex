@@ -1,0 +1,275 @@
+\clearpage
+\section{Reconstructing the evidence}\label{app:audit}
+\subsection{Dates and topic assignments}
+
+We deduplicated the linked paper rows in the snapshot~\cite{repo} by unversioned arXiv identifier or, if absent, URL. Both VLM-CAD entries belong to the analog group. We corrected RTLLM and VerilogEval at lines 1044 and 1045 to \texttt{2308.05345} and \texttt{2309.07544} by title and omitted the misdirected VeriSynth link at line 746. Dates use the arXiv \texttt{published} field in UTC.
+
+The RTL methods column combines generation and synthesis, reasoning and graph methods, and reinforcement learning. We retain the other repository categories, including power, performance and area (PPA) optimization. A verification benchmark in the benchmark section counts only there.
+
+Eighteen arXiv identifiers encode a different month from the first submission. Fourteen revisions crossed a calendar year. Dating each paper by its latest version would put 173 records in 2026 instead of 163.
+
+\begin{figure}[ht]
+\centering
+\BeginAccSupp{method=pdfstringdef,unicode,Alt={First submissions by cohort. Of 51 records in 2025, nine are in digital verification or benchmarks. Of 163 records in 2026, 61 are in those two sections.}}
+\includegraphics[width=\linewidth]{figures/chronology.pdf}
+\EndAccSupp{}
+\caption{Repository composition by first submission. Each cell gives a count and a bar for the fraction of its row. The first four topic columns split the digital section into RTL methods, workflows, verification and optimization. Bench includes analog and digital benchmarks. Other contains resources. H1 and H2 denote calendar halves. The first two rows cover years with small denominators.}
+\label{fig:time}
+\end{figure}
+
+\paragraph{Reading the annual counts.}
+
+In Figure~\ref{fig:time}, digital verification grew from 7 of 51 entries in 2025 to 33 of 163 in 2026, while benchmarks rose from 2 to 28. Together they grew from $17.6\%$ to $37.4\%$. Benchmarks account for 13.3 of the 19.8 percentage points. Restricting both years to January through September preserves the direction ($2/28$ versus $42/123$).
+
+The analog count grew from 17 to 18 while its share fell from $33.3\%$ to $11.0\%$. Some analog work also appears under benchmarks. Small cohorts complicate comparisons across earlier years too. In 2023, two of just four records were benchmarks.
+
+\paragraph{Does the second half of 2026 show acceleration?}
+The combined share rises from $28/81$ (34.6\%) in the first half to $33/82$ (40.2\%) in the available second half. Table~\ref{tab:time} shows how this difference depends on the time allowed for a submission to enter the collection. The last README revision is dated 16 December. Allowing every paper at least 30 days to appear in the collection limits the second interval to 1 July through 16 November. Its combined share is $25/71$ (35.2\%), just 0.6 percentage points above the first half. Eight of the final eleven records belong to these sections.
+
+We checked this interpretation against 75 README revisions. Among papers with 30 days of follow-up, restricting both periods further to identifiers actually linked within 30 days gives $25/74$ (33.8\%) and $24/69$ (34.8\%). These comparisons weaken the case for a further acceleration in late 2026. They do not establish the cause of the last eleven entries' composition. The annual difference is more consistent across windows, but remains a description of the collected papers.
+
+\paragraph{Sensitivity to the start of the collection.}
+The first README revision dates to 9 November 2025. Among 2025 submissions, verification and benchmark entries account for 3 of 35 before that date and 6 of 16 from then to year end. The latter share (37.5\%) resembles the 2026 share (37.4\%). The windows differ in length and season, and the late 2025 sample is small. Retrospective collection could contribute to the annual contrast. These counts cannot establish a change in the field or its cause.
+
+\begin{table}[!htbp]
+\caption{Sensitivity of the digital verification plus benchmark share to the time window. Each column uses that window's entire dated cohort. The last observed submission is dated 10 December 2026.}
+\label{tab:time}
+\small
+\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Window & 2025 & 2026 & Difference (points)\\
+\midrule
+January--June & 2/16 (12.5\%) & 28/81 (34.6\%) & $+22.1$\\
+January--September & 2/28 (7.1\%) & 42/123 (34.1\%) & $+27.0$\\
+Full available cohort & 9/51 (17.6\%) & 61/163 (37.4\%) & $+19.8$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{First mention versus first submission.}
+We read all 75 first-parent revisions that changed \texttt{README.md} through the pinned commit, starting on 9 November 2025. We used the first revision linking each arXiv identifier and its UTC commit date. Excluding both title corrections left 229 identifiable records. Fifty predate the repository. Four of the 51 papers first submitted in 2025 appeared in the README only in 2026. Among 2026 first submissions with at least 30 days of follow-up, median delays to a first link were seven days in the first half and nine in the second. We use the final topic labels throughout. This procedure measures delay among retained records and cannot count papers never linked.
+
+\subsection{Supplemental discovery}
+
+The five December category lists in Section~\ref{sec:time} contained 342, 5,648, 5,379, 731 and 768 records, respectively. The analysis guide gives the exact case-insensitive title expressions for circuit tasks, tools and artifacts. Broader searches added surveys and work outside those expressions. We traced six earlier papers separately, covering ChipGPT, ChipNeMo, AutoChip, tool feedback, MAGE and AnalogCoder~\cite{chipgpt,chipnemo,autochip,feedback,mage,analogcoder}.
+
+We excluded neural-network interpretability, software-only acceleration and agents without a circuit task. Non-agent methods serve as comparators or illustrate representations. Cohorts use first submission dates. For verified publications, the bibliography gives the publication year and links to the version analyzed. All page, figure and table locators refer to that version.
+
+The four discovery routes in Figure~\ref{fig:screen} supplied 54, 16, 11 and one cited record, respectively. Table~\ref{tab:boundary} explains five later additions from the repository. We kept the original comparisons for sensitivity analysis. Selection was retrospective.
+
+\begin{table}[!htbp]
+\caption{Five decisions after checking the original reports. Each work contributes to the technical discussion. The last column gives the limit on the inference we draw from the specified result.}
+\label{tab:boundary}
+\small
+\begin{tabularx}{\linewidth}{@{}P{.23\linewidth}LL@{}}
+\toprule
+Source & Result examined & Why we keep it separate\\
+\midrule
+TuRTLe~\cite[Sec.~II]{turtle} & Syntax, function and synthesis in sequence & First-try generations provide a baseline without an agent choosing a repair.\\
+HLS-Eval~\cite[Fig.~2]{hlseval} & Pass rates for one and ten samples & A success among ten does not tell us which program a selector returned. We do not digitize the bars.\\
+ICLayout-Bench~\cite[Fig.~5]{iclayout} & Two rejected layouts with zero score & A mean score conceals the failure stage and the number of passing layouts.\\
+PostEDA-Bench~\cite[Table~3]{posteda} & Target attainment and partial improvement & Different tasks and targets do not form a sequence of checks on one submission.\\
+RTL and synthesis optimization~\cite[Table~1]{rtlopt} & Function and reference thresholds for single proposals, timing and area changes for iterative systems & The first panel measures single-shot generation. A mean timing change in the second cannot recover an acceptance count.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+We set aside a poster abstract and a withdrawn version from the 207 follow-up records. Screening the remaining 205 reports, two via indexed passages, yielded 13 eligible, 18 uncertain and 174 excluded. Of the 78 reports without runtime feedback, 72 were excluded primarily for that reason. Four used different units, one lacked pairing and one used noncumulative checks. Screening involved agent assistance and targeted rechecking without independent duplicate human screening. The file \texttt{fulltext.csv} records decisions and source locations. Appendix~\ref{app:extension} covers all 13 additions, including verification artifacts and tests visible during search.
+
+\paragraph{What did the venue search miss?}
+On 26 December 2026 we requested the 2023--2026 DBLP tables of contents for DAC, ICCAD, DATE, ASP-DAC, TCAD and TODAES. The ICCAD 2026 query returned no entries and TCAD volume 45 covered issues 1--11. The 23 nonempty lists together yielded 6,953 papers after removing 15 editorships. We compared all titles, ignoring case and punctuation, with the 338 inventory records and six historical works. Of 32 matches, only 26 passed our keyword filter. Even a benchmark as directly relevant as NotSoTiny~\cite{notso} escaped the filter.
+
+The 457 keyword hits also include papers on building hardware for language models. We examined five reports outside the original titles to compare how scripts, models and designers use feedback~\cite{rtlfixer,adollm,correctbench,chateda,layoutcopilot}. We did not screen all hits in full. Different versions can have different titles. The ledger (\texttt{venue.csv}) and its search instructions support a check of the title filter, not a field-wide recall estimate.
+
+\FloatBarrier
+\subsection{AIChipBench by feedback setting and optimization target}\label{app:chip}
+
+\begin{table}[!htbp]
+\caption{Qwen3.5-0.8B adaptation in AIChipBench~\cite[Table~36]{aichip}. Each cell reports visible, full public and accepted counts in that order, out of 32 attempts. The four agents share the instances. Totals reproduce panel (b) of Table~\ref{tab:visible}.}
+\label{tab:chipcounts}
+\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Agent & Output only & Coarse state & Full state\\
+\midrule
+Sol 5.6 & 18 / 18 / 16 & 25 / 25 / 22 & 29 / 29 / 29\\
+Astra 6 & 21 / 19 / 13 & 22 / 22 / 21 & 24 / 24 / 24\\
+Opus 5.5 & 19 / 18 / 10 & 18 / 18 / 15 & 25 / 25 / 23\\
+Fable 5.1 & 19 / 18 / 10 & 25 / 25 / 20 & 27 / 27 / 25\\
+\midrule
+Total & 77 / 73 / 49 & 90 / 90 / 78 & 105 / 105 / 101\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Table~\ref{tab:chipcounts} gives the initial and final counts first and last in each cell. Opus and Fable tie at both endpoints under output-only feedback. Sol and Fable tie initially under coarse feedback. Full feedback leaves all six pairs untied. Single-task deletion is inapplicable here.
+
+\paragraph{How many losses survive a restriction to completed routes?}
+For each agent--target cell $c$ let $L_c$ be the number of nominal improvements that lost the label. Let $U_c$ be the number of correct designs without three completed routes. A nominal improvement requires correctness. Even if every incomplete design in that cell had a nominal improvement, at least $\max(0,L_c-U_c)$ losses must come from completed designs. To obtain the bounds in Table~\ref{tab:targets}, we sum over the 16 cells \emph{before} regrouping by target.
+
+\begin{table}[!htbp]
+\caption{The same optimization attempts as in Table~\ref{tab:route}, grouped by target~\cite[Table~64]{aichip}. Each row covers 384 attempts. The last column bounds losses among designs with all three routes complete.}
+\label{tab:targets}
+\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Target & Correct & Complete & Nominal & Lost & New & Routed & Lower bound\\
+\midrule
+Qwen 0.8B & 242 & 236 & 132 & 14 & 2 & 120 & 8\\
+Qwen 4B & 247 & 234 & 168 & 19 & 9 & 158 & 7\\
+Gemma E4B & 238 & 227 & 132 & 28 & 1 & 105 & 17\\
+Llama 3B & 238 & 228 & 137 & 13 & 21 & 145 & 5\\
+\midrule
+Total & 965 & 925 & 569 & 74 & 33 & 528 & 37\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Pooling first gives only $74-(965-925)=34$. On Qwen 4B, Astra has four incomplete designs but only three losses. The fourth cannot account for a loss by another agent. The same logic raises the Llama 3B bound by two. Only Llama 3B gains more labels than it loses.
+
+\FloatBarrier
+\Needspace{.78\textheight}
+\subsection{Counts at two deadlines}\label{app:deadlines}
+
+\begin{table}[!htbp]
+\caption{Latest scored passes reconstructed from all six panels in Figure~4 of Long-Horizon Analog Design Bench~\cite{adb}. Panels (b) and (c) use one attempt per task. The remaining panels use three. Panel (d) uses 20 tasks. All others use 50. Sol denotes GPT-5.6 Sol, and Pro in panel (f) denotes DeepSeek V4 Pro.}
+\label{tab:deadlines}
+\small\centering
+\renewcommand{\arraystretch}{1.02}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Source panel & Setting & Attempts & 2 hours & 6 hours\\
+\midrule
+(a) Model & GPT-5.6 Sol & 150 & 102 & 123 \\
+ & GPT-5.6 Terra & 150 & 75 & 99 \\
+ & DeepSeek V4 Pro & 150 & 65 & 90 \\
+ & GPT-5.6 Luna & 150 & 48 & 70 \\
+ & GLM-5.2 & 150 & 12 & 42 \\
+\midrule
+(b) Effort & Max & 50 & 36 & 41 \\
+ & XHigh & 50 & 33 & 36 \\
+ & High & 50 & 17 & 17 \\
+ & Medium & 50 & 10 & 10 \\
+ & Low & 50 & 4 & 4 \\
+\midrule
+(c) Harness & Pi & 50 & 36 & 43 \\
+ & Kimi Code & 50 & 28 & 43 \\
+ & Codex & 50 & 36 & 41 \\
+ & MCode & 50 & 31 & 41 \\
+ & OpenCode & 50 & 33 & 40 \\
+\midrule
+(d) Held-out guidance & None & 60 & 13 & 28 \\
+ & Skill 1 & 60 & 20 & 28 \\
+ & Skill 2 & 60 & 17 & 29 \\
+ & Skill 3 & 60 & 16 & 30 \\
+\midrule
+(e) Full-suite guidance & None & 150 & 65 & 90 \\
+ & Skill 4 & 150 & 45 & 80 \\
+ & Skill 5 & 150 & 53 & 81 \\
+ & Skill 6 & 150 & 64 & 93 \\
+ & Skill 7 & 150 & 55 & 90 \\
+\midrule
+(f) Reference topology & Sol none & 150 & 102 & 123 \\
+ & Sol skill 8 & 150 & 117 & 124 \\
+ & Pro none & 150 & 65 & 90 \\
+ & Pro skill 8 & 150 & 108 & 117 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\noindent Panels (d) and (e) use DeepSeek V4 Pro. ``None'' denotes the corresponding run without guidance. In panel (f), subtract each model's unassisted total from its skill 8 total at the same deadline to recover the blueprint effects in Table~\ref{tab:guide}. These time comparisons never enter the retention estimates in Table~\ref{tab:main}.
+
+\FloatBarrier
+\Needspace{.78\textheight}
+\subsection{Counts for each system}\label{app:systems}
+
+Tables~\ref{tab:auditone} and~\ref{tab:audittwo} contain the inputs needed to recompute the pairwise comparisons. For a displayed percentage $p$ with $k$ decimal places and known denominator $N$, retain an integer $j\in[0,N]$ if $|100j/N-p|\leq 0.5\times 10^{-k}$. We require exactly one compatible integer. This rule allows half-way rounding in either direction. In particular, an IC-Atlas label of 62\% at $N=48$ identifies 30 passes. It is not evidence of 62 underlying observations. The same reconstruction rule applies to Table~\ref{tab:deadlines}.
+
+\begin{table}[!htbp]
+\caption{Digital, clock and IC-Atlas endpoints. SILICONBENCH entries are cumulative counts after each applicable stage~\cite[Table I.B]{silicon}. IC-Atlas columns give initial and full checks for each domain~\cite[Fig.~8]{atlas}. Clock entries are rounded means over five runs~\cite[Table IV]{sdc}.}
+\label{tab:auditone}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+SILICONBENCH ($N=94$) & RTL & Gate & Timing & Full\\
+\midrule
+Claude Opus 5.5 &81&81&79&79\\
+Claude Sonnet 5.5 &80&80&72&69\\
+GPT-Sol 6.1 &56&55&49&49\\
+GPT-Terra 6.1 &51&49&40&38\\
+GLM-5.3 &44&40&33&31\\
+DeepSeek-V4.1 Flash-1017 &38&37&28&26\\
+\midrule
+IC-Atlas & \multicolumn{2}{c}{Digital ($N=48$)} & \multicolumn{2}{c}{Analog ($N=18$)}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+& Functional & Full & Physical & Full\\
+\midrule
+Claude Opus 5.5 &39&30&18&10\\
+GPT-6 Astra &42&24&18&13\\
+DeepSeek Flash &40&4&13&5\\
+Kimi K3.1 Pro &40&5&14&7\\
+Qwen3.8-Max &34&6&3&0\\
+GLM-5.3 &26&3&5&3\\
+\midrule
+Clock repair ($N=99$) &\multicolumn{2}{r}{Sanity}&\multicolumn{2}{r@{}}{Sanity and specification}\\
+\midrule
+GPT-5.4 &\multicolumn{2}{r}{88}&\multicolumn{2}{r@{}}{65}\\
+Claude Sonnet 5 &\multicolumn{2}{r}{99}&\multicolumn{2}{r@{}}{80}\\
+Ministral3-8B &\multicolumn{2}{r}{22}&\multicolumn{2}{r@{}}{4}\\
+Ministral3-14B &\multicolumn{2}{r}{34}&\multicolumn{2}{r@{}}{10}\\
+Qwen3-8B &\multicolumn{2}{r}{33}&\multicolumn{2}{r@{}}{10}\\
+Qwen3-14B &\multicolumn{2}{r}{54}&\multicolumn{2}{r@{}}{26}\\
+Qwen3-8B + SFT/RL &\multicolumn{2}{r}{84}&\multicolumn{2}{r@{}}{72}\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\noindent For every unordered pair, multiply the signed initial gap by the signed final gap. Count a negative product as a reversal, a zero product as a tie, and a positive product as a concordant pair. Thus six systems yield 15 pairs, including any ties. Repeats are already in the counts and do not multiply the number of pairs.
+
+\FloatBarrier
+\Needspace{.78\textheight}
+\subsection{Analog layout and the system boundary}
+
+\begin{table}[!htbp]
+\caption{Analog layout endpoints. Panel (a) uses $N=120$ per configuration~\cite[Table 1]{alw}. The specialist system is shown separately. Panel (b) uses $N=54$ per system~\cite[Table 13]{ams}. Subtracting first failures cumulatively recovers its pass counts.}
+\label{tab:audittwo}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrr@{}}
+\toprule
+\textbf{(a) AnalogLayoutWorld} & Harness & Simulation & Full\\
+\midrule
+DeepSeek V4 Pro & Claude Code &15&4\\
+DeepSeek V4.1 Flash & Claude Code &21&10\\
+DeepSeek V4.1 Flash & DSH &21&11\\
+GLM-5.2 FP8 & OpenCode &6&0\\
+GLM-5.3 & OpenCode &51&42\\
+GLM-5.3 & InternBootcamp &54&33\\
+GLM-5.3 Flash & OpenCode &27&17\\
+GLM-5.3 Flash & InternBootcamp &27&15\\
+Kimi-K2.6 & Kimi Code &0&0\\
+Kimi-K3 & Kimi Code &36&24\\
+Qwen3.8 Flash Next & Qwen Code &30&17\\
+GPT-6 Astra & Codex &99&85\\
+GPT-6.1 Sol & Codex &96&75\\
+\midrule
+Novara Agent System & Local &90&87\\
+\bottomrule
+\end{tabular*}\par\bigskip
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\textbf{(b) AMS-LayoutBench} & Physical & No mismatch & Local & Full\\
+\midrule
+GPT-6.2 Astra &54&49&30&29\\
+MiniMax M4 &38&18&10&9\\
+GLM-5.4 &14&4&0&0\\
+Qwen4 Max &19&6&1&1\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+For the 13 general configurations, the full acceptance fraction over \emph{all attempts} is $333/1{,}560=21.35\%$, or 21.3\% rounded directly to one decimal place. The versioned abstract page gives 23.0\%. We use the value reconstructed from the original Table~1 and confirmed by the PDF text~\cite{alw}. Conditional retention uses a different denominator, $333/483$.
+
+Including Novara gives 420 full passes among 573 simulation passes. The reversal count becomes three of 87 untied pairs, with four ties, compared with one of 74 and four ties for the general configurations. The additional two reversals involve Novara against the two Codex configurations. Only the comparison with GPT-6.1 Sol meets the single-task deletion bound.
+
+The two views of AMS-LayoutBench, by system here and by circuit in Figure~\ref{fig:losses}, both sum to 125, 77, 41 and 39. Their agreement checks the transcription across aggregates. The views contain the same attempts and cannot be combined as extra observations.

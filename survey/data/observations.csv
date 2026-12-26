@@ -1,0 +1,186 @@
+﻿panel,system,model,block,tasks,repeats,format,initial,final
+009a,Claude Code,GLM-5.2,gateGPT,1,1,count,1,0
+009a,Claude Code,GLM-5.2,FSA,1,1,count,1,0
+009a,Claude Code,Opus-5,Coral-NPU,1,1,count,0,0
+009a,Claude Code + VeriPower,GLM-5.2,gateGPT,1,1,count,1,1
+009a,Claude Code + VeriPower,GLM-5.2,FSA,1,1,count,1,1
+009a,Claude Code + VeriPower,Opus-5,Coral-NPU,1,1,count,0,0
+027a,VeriMA,DeepSeek-V4-Flash,all,50,1,count,48,44
+027a,w/o Knowledge,DeepSeek-V4-Flash,all,50,1,count,47,42
+027a,Wave Single Agent,DeepSeek-V4-Flash,all,50,1,count,46,42
+027a,w/o Wave Memory,DeepSeek-V4-Flash,all,50,1,count,43,42
+027a,w/o All Memory,DeepSeek-V4-Flash,all,50,1,count,46,42
+048a,RTLREX,GPT-5.6 Sol,all,100,1,count,100,80
+048a,Agent control,GPT-5.6 Sol,all,100,1,count,81,74
+058a,CASCoDe Opus 5.5,Opus 5.5,ldo,1,1,count,1,1
+058a,CASCoDe Opus 5.5,Opus 5.5,cmp_ct,1,1,count,1,1
+058a,CASCoDe Opus 5.5,Opus 5.5,1s_nwil,1,1,count,1,1
+058a,CASCoDe Opus 5.5,Opus 5.5,2s_pcas,1,1,count,1,1
+058a,CASCoDe Opus 5.5,Opus 5.5,3s_affc,1,1,count,1,1
+058a,CASCoDe Sonnet 5.5,Sonnet 5.5,ldo,1,1,count,1,1
+058a,CASCoDe Sonnet 5.5,Sonnet 5.5,cmp_ct,1,1,count,1,1
+058a,CASCoDe Sonnet 5.5,Sonnet 5.5,1s_nwil,1,1,count,1,1
+058a,CASCoDe Sonnet 5.5,Sonnet 5.5,2s_pcas,1,1,count,1,1
+058a,CASCoDe Sonnet 5.5,Sonnet 5.5,3s_affc,1,1,count,1,0
+058a,CASCoDe Astra,Astra,ldo,1,1,count,1,1
+058a,CASCoDe Astra,Astra,cmp_ct,1,1,count,1,1
+058a,CASCoDe Astra,Astra,1s_nwil,1,1,count,1,1
+058a,CASCoDe Astra,Astra,2s_pcas,1,1,count,1,1
+058a,CASCoDe Astra,Astra,3s_affc,1,1,count,1,1
+067a,Single / GPT-5.2,GPT-5.2,Easy,51,1,percent,100.00,96.08
+067a,Single / GPT-5.2,GPT-5.2,Medium,91,1,percent,100.00,81.32
+067a,Single / GPT-5.2,GPT-5.2,Hard,67,1,percent,100.00,59.70
+067a,Single / Gemini-3-Pro,Gemini-3-Pro,Easy,51,1,percent,100.00,96.08
+067a,Single / Gemini-3-Pro,Gemini-3-Pro,Medium,91,1,percent,100.00,86.81
+067a,Single / Gemini-3-Pro,Gemini-3-Pro,Hard,67,1,percent,100.00,70.15
+067a,Single / Qwen3-Max,Qwen3-Max,Easy,51,1,percent,100.00,94.12
+067a,Single / Qwen3-Max,Qwen3-Max,Medium,91,1,percent,92.31,68.13
+067a,Single / Qwen3-Max,Qwen3-Max,Hard,67,1,percent,89.55,44.78
+067a,Single / Mistral-Medium-3.1,Mistral-Medium-3.1,Easy,51,1,percent,98.04,78.43
+067a,Single / Mistral-Medium-3.1,Mistral-Medium-3.1,Medium,91,1,percent,95.60,56.04
+067a,Single / Mistral-Medium-3.1,Mistral-Medium-3.1,Hard,67,1,percent,89.55,31.34
+067a,Single / DeepSeek-3.2,DeepSeek-3.2,Easy,51,1,percent,100.00,84.31
+067a,Single / DeepSeek-3.2,DeepSeek-3.2,Medium,91,1,percent,97.80,67.03
+067a,Single / DeepSeek-3.2,DeepSeek-3.2,Hard,67,1,percent,94.03,44.78
+067a,Single / Qwen3-Coder-Plus,Qwen3-Coder-Plus,Easy,51,1,percent,98.04,80.39
+067a,Single / Qwen3-Coder-Plus,Qwen3-Coder-Plus,Medium,91,1,percent,93.41,63.74
+067a,Single / Qwen3-Coder-Plus,Qwen3-Coder-Plus,Hard,67,1,percent,88.06,31.34
+067a,Single / LLaMA-4-Maverick,LLaMA-4-Maverick,Easy,51,1,percent,100.00,92.16
+067a,Single / LLaMA-4-Maverick,LLaMA-4-Maverick,Medium,91,1,percent,91.21,59.34
+067a,Single / LLaMA-4-Maverick,LLaMA-4-Maverick,Hard,67,1,percent,79.10,32.84
+067a,Single / GLM-4.7,GLM-4.7,Easy,51,1,percent,98.04,94.12
+067a,Single / GLM-4.7,GLM-4.7,Medium,91,1,percent,96.70,81.32
+067a,Single / GLM-4.7,GLM-4.7,Hard,67,1,percent,92.54,58.21
+067a,Single / Devstral-2,Devstral-2,Easy,51,1,percent,100.00,78.43
+067a,Single / Devstral-2,Devstral-2,Medium,91,1,percent,94.51,57.14
+067a,Single / Devstral-2,Devstral-2,Hard,67,1,percent,88.06,34.33
+067a,Single / Ministral-3-14B,Ministral-3-14B,Easy,51,1,percent,94.12,76.47
+067a,Single / Ministral-3-14B,Ministral-3-14B,Medium,91,1,percent,79.12,48.35
+067a,Single / Ministral-3-14B,Ministral-3-14B,Hard,67,1,percent,55.22,19.40
+067a,Single / QiMeng-SALV,QiMeng-SALV,Easy,51,1,percent,98.04,74.51
+067a,Single / QiMeng-SALV,QiMeng-SALV,Medium,91,1,percent,94.51,51.65
+067a,Single / QiMeng-SALV,QiMeng-SALV,Hard,67,1,percent,88.06,17.91
+067a,Single / RTL-Coder,RTL-Coder,Easy,51,1,percent,84.31,56.86
+067a,Single / RTL-Coder,RTL-Coder,Medium,91,1,percent,80.22,38.46
+067a,Single / RTL-Coder,RTL-Coder,Hard,67,1,percent,70.15,8.96
+067a,Single / CodeV-R1,CodeV-R1,Easy,51,1,percent,98.04,84.31
+067a,Single / CodeV-R1,CodeV-R1,Medium,91,1,percent,97.80,61.54
+067a,Single / CodeV-R1,CodeV-R1,Hard,67,1,percent,85.07,32.84
+067a,Single / VeriLogos,VeriLogos,Easy,51,1,percent,96.08,56.86
+067a,Single / VeriLogos,VeriLogos,Medium,91,1,percent,86.81,24.18
+067a,Single / VeriLogos,VeriLogos,Hard,67,1,percent,82.09,4.48
+067a,MAGE / GPT-5.2,GPT-5.2,Easy,51,1,percent,100.00,96.08
+067a,MAGE / GPT-5.2,GPT-5.2,Medium,91,1,percent,100.00,95.60
+067a,MAGE / GPT-5.2,GPT-5.2,Hard,67,1,percent,98.51,77.61
+067a,VerilogCoder / GPT-5.2,GPT-5.2,Easy,51,1,percent,100.00,94.12
+067a,VerilogCoder / GPT-5.2,GPT-5.2,Medium,91,1,percent,100.00,90.11
+067a,VerilogCoder / GPT-5.2,GPT-5.2,Hard,67,1,percent,100.00,68.66
+067a,Veri-Sure / DeepSeek-3.2,DeepSeek-3.2,Easy,51,1,percent,100.00,90.20
+067a,Veri-Sure / DeepSeek-3.2,DeepSeek-3.2,Medium,91,1,percent,98.90,73.63
+067a,Veri-Sure / DeepSeek-3.2,DeepSeek-3.2,Hard,67,1,percent,97.01,53.73
+067a,Veri-Sure / GPT-5.2,GPT-5.2,Easy,51,1,percent,100.00,100.00
+067a,Veri-Sure / GPT-5.2,GPT-5.2,Medium,91,1,percent,100.00,95.60
+067a,Veri-Sure / GPT-5.2,GPT-5.2,Hard,67,1,percent,100.00,85.07
+075a,EESizer,as configured,NMCNR-A,1,5,percent,0.0,0.0
+075a,VLM-CAD,as configured,NMCNR-A,1,5,percent,100.0,0.0
+075a,EESizer,as configured,NMCNR-B,1,5,percent,0.0,0.0
+075a,VLM-CAD,as configured,NMCNR-B,1,5,percent,100.0,0.0
+075a,EESizer,as configured,DFCFC-A,1,5,percent,0.0,0.0
+075a,VLM-CAD,as configured,DFCFC-A,1,5,percent,100.0,0.0
+075a,EESizer,as configured,DFCFC-B,1,5,percent,0.0,0.0
+075a,VLM-CAD,as configured,DFCFC-B,1,5,percent,100.0,60.0
+075a,EESizer,as configured,PFC-A,1,5,percent,0.0,0.0
+075a,VLM-CAD,as configured,PFC-A,1,5,percent,80.0,40.0
+075a,EESizer,as configured,PFC-B,1,5,percent,0.0,0.0
+075a,VLM-CAD,as configured,PFC-B,1,5,percent,80.0,0.0
+075a,EESizer,as configured,Miller-A,1,5,percent,0.0,0.0
+075a,VLM-CAD,as configured,Miller-A,1,5,percent,100.0,0.0
+075a,EESizer,as configured,Miller-B,1,5,percent,0.0,0.0
+075a,VLM-CAD,as configured,Miller-B,1,5,percent,40.0,0.0
+075a,EESizer,as configured,Class-AB-A,1,5,percent,100.0,20.0
+075a,VLM-CAD,as configured,Class-AB-A,1,5,percent,100.0,60.0
+075a,EESizer,as configured,Class-AB-B,1,5,percent,80.0,20.0
+075a,VLM-CAD,as configured,Class-AB-B,1,5,percent,100.0,40.0
+075a,EESizer,as configured,Discrete-A,1,5,percent,0.0,0.0
+075a,VLM-CAD,as configured,Discrete-A,1,5,percent,100.0,40.0
+075a,EESizer,as configured,Discrete-B,1,5,percent,0.0,0.0
+075a,VLM-CAD,as configured,Discrete-B,1,5,percent,100.0,40.0
+082a,HINT,GPT-5.3-Codex,CORDIC,1,1,count,1,1
+082a,HINT,GPT-5.3-Codex,SHA256,1,1,count,1,1
+082a,HINT,GPT-5.3-Codex,MD5,1,1,count,1,1
+082a,HINT,GPT-5.3-Codex,AESC2HLSC,1,1,count,1,1
+082a,HINT,GPT-5.3-Codex,DESC2HLSC,1,1,count,1,1
+082a,Direct C2RTL,GPT-5.3-Codex,CORDIC,1,1,count,1,1
+082a,Direct C2RTL,GPT-5.3-Codex,SHA256,1,1,count,1,1
+082a,Direct C2RTL,GPT-5.3-Codex,MD5,1,1,count,1,1
+082a,Direct C2RTL,GPT-5.3-Codex,AESC2HLSC,1,1,count,1,1
+082a,Direct C2RTL,GPT-5.3-Codex,DESC2HLSC,1,1,count,1,1
+096a,TinyLlama-1.1B,TinyLlama-1.1B,all,50,3,percent,80.0,60.7
+096a,Llama-3-8B,Llama-3-8B,all,50,3,percent,72.0,59.3
+096a,StarCoder2-7B,StarCoder2-7B,all,50,3,percent,59.3,35.3
+098a,VerilogCoder,Sonnet 4.6,all,50,1,count,45,43
+098a,VeriRefine,Sonnet 4.6,all,50,1,count,47,45
+098b,VerilogCoder,Sonnet 4.6,all,156,1,count,155,153
+098b,VeriRefine,Sonnet 4.6,all,156,1,count,153,151
+106a,GPT-5-mini + Agent,GPT-5-mini,all,107,1,fraction,1.000,0.8692
+106a,GPT-5-mini + KG + Agent,GPT-5-mini,all,107,1,fraction,1.000,0.9439
+106a,GLM-5 + KG + Agent,GLM-5,all,107,1,fraction,0.9159,0.6168
+106a,Gemini-3-pro + KG + Agent,Gemini-3-pro,all,107,1,fraction,1.000,0.9533
+143a,Syntax Feedback,GPT-4,all,50,10,percent,77.8,52.4
+143a,I/O Feedback,GPT-4,all,50,10,percent,89.8,74.6
+150a,Baseline,as configured,1,1,1,count,0,0
+150a,Baseline,as configured,2,1,1,count,0,0
+150a,Baseline,as configured,3,1,1,count,1,1
+150a,Baseline,as configured,4,1,1,count,1,1
+150a,Baseline,as configured,5,1,1,count,0,0
+150a,Baseline,as configured,6,1,1,count,0,0
+150a,Baseline,as configured,7,1,1,count,1,0
+150a,Baseline,as configured,8,1,1,count,0,0
+150a,Baseline,as configured,9,1,1,count,1,1
+150a,Baseline,as configured,10,1,1,count,0,0
+150a,DUET,as configured,1,1,1,count,1,1
+150a,DUET,as configured,2,1,1,count,0,0
+150a,DUET,as configured,3,1,1,count,1,1
+150a,DUET,as configured,4,1,1,count,1,1
+150a,DUET,as configured,5,1,1,count,0,0
+150a,DUET,as configured,6,1,1,count,1,1
+150a,DUET,as configured,7,1,1,count,1,1
+150a,DUET,as configured,8,1,1,count,0,0
+150a,DUET,as configured,9,1,1,count,1,1
+150a,DUET,as configured,10,1,1,count,0,0
+200a,VerilogCoder,Claude,all,60,1,percent,0.0,0.0
+200a,LocalV DS,DeepSeek-V3,all,60,1,percent,60.0,35.0
+200a,LocalV Claude,Claude,all,60,1,percent,75.0,45.0
+027b,MAGE,DeepSeek-V4-Flash,all,156,1,percent,86.5,78.8
+027b,EvolVE*,DeepSeek-V4-Flash,all,156,1,percent,99.4,91.7
+027b,VeriMA,DeepSeek-V4-Flash,all,156,1,percent,99.4,97.4
+027c,VerilogCoder,DeepSeek-V4-Flash,all,50,1,percent,86.0,60.0
+027c,MAGE,DeepSeek-V4-Flash,all,50,1,percent,82.0,42.0
+027c,EvolVE*,DeepSeek-V4-Flash,all,50,1,percent,88.0,86.0
+027c,VeriMA,DeepSeek-V4-Flash,all,50,1,percent,96.0,88.0
+027d,MAGE,Sonnet 4.6,all,156,1,percent,86.5,80.8
+027d,EvolVE*,Sonnet 4.6,all,156,1,percent,98.7,91.7
+027d,VeriMA,Sonnet 4.6,all,156,1,percent,100.0,98.1
+027e,MAGE,Sonnet 4.6,all,50,1,percent,76.0,40.0
+027e,EvolVE*,Sonnet 4.6,all,50,1,percent,92.0,86.0
+027e,VeriMA,Sonnet 4.6,all,50,1,percent,98.0,90.0
+027f,VerilogCoder,GPT-4o-mini,all,156,1,percent,97.4,62.8
+027f,MAGE,GPT-4o-mini,all,156,1,percent,93.6,56.4
+027f,EvolVE*,GPT-4o-mini,all,156,1,percent,95.5,59.0
+027f,VeriMA,GPT-4o-mini,all,156,1,percent,99.4,68.6
+027g,VerilogCoder,GPT-4o-mini,all,50,1,percent,76.0,40.0
+027g,MAGE,GPT-4o-mini,all,50,1,percent,62.0,26.0
+027g,EvolVE*,GPT-4o-mini,all,50,1,percent,56.0,56.0
+027g,VeriMA,GPT-4o-mini,all,50,1,percent,86.0,60.0
+027h,Original,order experiment,all,156,1,percent,99.4,97.4
+027h,Reverse,order experiment,all,156,1,percent,99.4,96.8
+027h,Random,order experiment,all,156,1,percent,100.0,97.4
+027i,VeriMA,DeepSeek-V4-Flash,all,60,1,percent,65.0,28.3
+027i,Toolkit,DeepSeek-V4-Flash,all,60,1,percent,83.3,31.7
+027j,VeriMA,Sonnet 4.6,all,60,1,percent,75.0,33.3
+027j,Toolkit,Sonnet 4.6,all,60,1,percent,85.0,41.7
+027k,Contract off,DeepSeek-V4-Flash,all,60,1,count,49,21
+200b,MAGE,Claude,SD,14,1,truncated,57.1,21.4
+200b,MAGE,Claude,AES,6,1,truncated,66.6,33.3
+200b,MAGE,Claude,CPU,40,1,truncated,62.5,20.0
+200c,No index,Claude,all,60,1,percent,63.3,35.0

@@ -1,0 +1,65 @@
+\section{Introduction}\label{sec:intro}
+
+A timing tool tracing a divided clock back to its specified source stops at a multiplexer. An engineer can clear the diagnostic in two ways. One patch sets the select input to one. The other changes the declared source to the functional clock. A design agent rewarded for clearing diagnostics would score the patches equally. Which one should the engineer accept? Because the circuit operates in scan mode, only the first patch preserves the intended clock source~\cite{sdc}.
+
+In a second example, a design agent subjected a comparator layout to 241 test conditions. Its largest absolute input offset was 0.825\,mV, below the 1\,mV limit. An independent evaluator held the inverting input at 3.12\,V and applied local device mismatch. The offset at that point rose from $+31.6\,\mu$V to $+1.127$\,mV. Output levels and supply current still met their limits~\cite{ams}. The layout never changed.
+
+The clock example calls for recovering a missing requirement. The comparator needs another test of a known requirement. Both expose a distinction in electronic design automation (EDA). \emph{Feedback} can influence the next action. An \emph{initial check} in our analysis is a logically weaker condition on the delivered artifact. It may occur after physical implementation and may be hidden from the agent, as in the functional evaluation of IC-Atlas~\cite{atlas}.
+
+\paragraph{What changes the choice of agent?}
+An engineer choosing a system cares how many designs it will deliver under the full requirements. In 19 of our 20 comparisons, fewer designs passed the stricter check, yet only one comparison displaced every initial leader. In five others the engineer could still choose an optimal system, provided the tie for first place was resolved in its favor. The choice of tasks matters too. In AIChipBench, public and final leaders agreed within each decoder architecture after pooling all starting points. Choosing by final scores on other architectures still cost ten passes in 48 attempts on Gemma~\cite{aichip}.
+
+\textbf{(1)} Which design decisions do agents control? \textbf{(2)} Which feedback improves delivery at a stated cost? \textbf{(3)} When do extra checks change the choice of system? \textbf{(4)} How does that choice depend on the target, task mix and deadline? Figure~\ref{fig:framework} separates feedback from acceptance.
+
+\begin{figure}[tb]
+\centering
+\BeginAccSupp{method=pdfstringdef,unicode,Alt={An agent uses visible tool observations to revise a circuit, then selects a submission. A separate evaluator checks that frozen version without returning hidden results to the search.}}
+\includegraphics[width=\linewidth]{figures/framework.pdf}
+\EndAccSupp{}
+\caption{Feedback during design and evidence at delivery. The agent can change the candidate after seeing a diagnostic. An independent evaluator freezes one version before applying its checks. The illustrative sender loses word $B$ during a stall. A dash marks an edge with no transfer. The offset measurements come from the same comparator layout~\cite{ams}.}
+\label{fig:framework}
+\end{figure}
+
+\subsection{Relation to earlier surveys}
+
+Surveys of language models in EDA~\cite{pan} and of learning in analog and radio-frequency design~\cite{wu} provide the broader technical setting. Several more recent surveys examine how models coordinate work and hand off designs. Table~\ref{tab:prior} identifies the questions we inherit. Independent checks and fair resource budgets already feature in this literature~\cite{liu}.
+
+\begin{table}[ht]
+\caption{From reviews of systems to comparisons of decisions. Each row pairs prior coverage with the additional evidence used here.}
+\label{tab:prior}
+\small
+\begin{tabularx}{\linewidth}{@{}P{.24\linewidth}LL@{}}
+\toprule
+Perspective & Evidence in prior surveys & Analysis in this review\\
+\midrule
+Digital workflows~\cite{dawn,youngman} & Roles of automation and multi-step workflows & Compare planning with and without waveform tracing in each arm\\
+Agent architectures~\cite{xing} & Planning, memory, feedback and tool budgets & Separate matched changes in feedback from changes in search cost\\
+Handoffs~\cite{liu} & Inputs, recipients and acceptance evidence for 115 systems & Recover losses and ties when the same artifact faces stricter checks\\
+Verification and RTL~\cite{zheng,susan} & Verification objects, tools and implementation stages & Select on other architectures and count acceptances on the omitted target\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+A handoff description can establish who checks a layout. To choose an agent, an engineer also needs the lead at the first check, the passes lost at the next one and the tasks on which each count was measured. We reconstruct these quantities from published results. We use the same submissions to study a change of criterion and separate source and target tasks to study transfer. We did not rerun agents, EDA flows or silicon measurements.
+
+Table~\ref{tab:contrasts} distinguishes six questions by what an experiment holds fixed. Sections~\ref{sec:time} and~\ref{sec:taxonomy} explain how we selected studies and classified decisions. Sections~\ref{sec:verify}--\ref{sec:phys} trace those decisions from specification to physical implementation. Section~\ref{sec:reanalysis} reexamines fixed submissions under different checks, selection rules and scoring criteria. Section~\ref{sec:budget} allows the circuit to change as the deadline moves. Section~\ref{sec:outlook} proposes experiments to distinguish competing explanations, and Section~\ref{sec:conclusion} summarizes the implications for choosing an agent.
+
+\begin{table}[t]
+\caption{Six ways to compare design agents. Each row isolates a different question.}
+\label{tab:contrasts}
+\small
+\begin{tabularx}{\linewidth}{@{}P{.19\linewidth}LLL@{}}
+\toprule
+Question & Hold fixed & Change & Interpretable outcome\\
+\midrule
+What survives rechecking? & Submission and original requirements & Test suite or physical conditions & Retained passes and loss from choosing the early leader\\
+Does a choice transfer? & Target submissions and final evaluator & Source tasks or criterion used to choose a system & Shortfall on the omitted target\\
+Does the score survive routing? & Submitted design and workload & Performance model and success rule & Improvements kept, lost and newly acquired\\
+Which repair helps? & Starting design and final evaluator & Actions, information or compute available & Paired rescues and regressions at a stated cost\\
+What is an optimization worth? & Workload and specified external behavior & Permitted implementations or objective & Tradeoff attainable under each contract\\
+Does waiting help? & Task, system and evaluator & Deadline, allowing a new version & Change in delivered passes and rank\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The distinction matters when interpreting a gain. An additional check can expose a weakness without explaining how to fix it. A successful repair can cost more than generating a new candidate. Relaxing cycle-by-cycle equivalence can expose a more efficient implementation while making it unsuitable for the original interface. A later deadline may allow further repairs or introduce a new defect.

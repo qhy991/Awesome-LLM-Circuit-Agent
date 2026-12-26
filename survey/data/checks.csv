@@ -1,0 +1,74 @@
+﻿study,version,location,group,n,initial_check,final_check,reported_as,initial,intermediate_1,intermediate_2,final,physical_before_initial
+SiliconBench,2612.20526v1,I.B,Claude Opus 5.5,94,RTL sim,All applicable,count,81,81,79,79,
+SiliconBench,2612.20526v1,I.B,Claude Sonnet 5.5,94,RTL sim,All applicable,count,80,80,72,69,
+SiliconBench,2612.20526v1,I.B,GPT-Sol 6.1,94,RTL sim,All applicable,count,56,55,49,49,
+SiliconBench,2612.20526v1,I.B,GPT-Terra 6.1,94,RTL sim,All applicable,count,51,49,40,38,
+SiliconBench,2612.20526v1,I.B,GLM-5.3,94,RTL sim,All applicable,count,44,40,33,31,
+SiliconBench,2612.20526v1,I.B,DeepSeek-V4.1 Flash-1017,94,RTL sim,All applicable,count,38,37,28,26,
+IC-Atlas digital,2612.04375v1,Fig. 8a,Claude Opus 5.5,48,Functional,All required,percent,81,,,62,
+IC-Atlas digital,2612.04375v1,Fig. 8a,GPT-6 Astra,48,Functional,All required,percent,88,,,50,
+IC-Atlas digital,2612.04375v1,Fig. 8a,DeepSeek Flash,48,Functional,All required,percent,83,,,8,
+IC-Atlas digital,2612.04375v1,Fig. 8a,Kimi K3.1 Pro,48,Functional,All required,percent,83,,,10,
+IC-Atlas digital,2612.04375v1,Fig. 8a,Qwen3.8-Max,48,Functional,All required,percent,71,,,12,
+IC-Atlas digital,2612.04375v1,Fig. 8a,GLM-5.3,48,Functional,All required,percent,54,,,6,
+IC-Atlas analog,2612.04375v1,Fig. 8b,Claude Opus 5.5,18,Physical,All required,percent,100,,,56,
+IC-Atlas analog,2612.04375v1,Fig. 8b,GPT-6 Astra,18,Physical,All required,percent,100,,,72,
+IC-Atlas analog,2612.04375v1,Fig. 8b,DeepSeek Flash,18,Physical,All required,percent,72,,,28,
+IC-Atlas analog,2612.04375v1,Fig. 8b,Kimi K3.1 Pro,18,Physical,All required,percent,78,,,39,
+IC-Atlas analog,2612.04375v1,Fig. 8b,Qwen3.8-Max,18,Physical,All required,percent,17,,,0,
+IC-Atlas analog,2612.04375v1,Fig. 8b,GLM-5.3,18,Physical,All required,percent,28,,,17,
+SDC repair,2612.30219v1,IV,GPT-5.4,99,Sanity,Sanity + spec,mean5,88,,,65,
+SDC repair,2612.30219v1,IV,Claude Sonnet 5,99,Sanity,Sanity + spec,mean5,99,,,80,
+SDC repair,2612.30219v1,IV,Ministral3-8B,99,Sanity,Sanity + spec,mean5,22,,,4,
+SDC repair,2612.30219v1,IV,Ministral3-14B,99,Sanity,Sanity + spec,mean5,34,,,10,
+SDC repair,2612.30219v1,IV,Qwen3-8B,99,Sanity,Sanity + spec,mean5,33,,,10,
+SDC repair,2612.30219v1,IV,Qwen3-14B,99,Sanity,Sanity + spec,mean5,54,,,26,
+SDC repair,2612.30219v1,IV,Qwen3-8B + SFT/RL,99,Sanity,Sanity + spec,mean5,84,,,72,
+AnalogLayoutWorld,2611.16991v1,1,Novara Agent System [locally deployed],120,SIM,Acc.,percent,75.0,,,72.5,
+AnalogLayoutWorld,2611.16991v1,1,DeepSeek V4 Pro [max] Claude Code,120,SIM,Acc.,percent,12.5,,,3.3,
+AnalogLayoutWorld,2611.16991v1,1,DeepSeek V4.1 Flash [max] Claude Code,120,SIM,Acc.,percent,17.5,,,8.3,
+AnalogLayoutWorld,2611.16991v1,1,DeepSeek V4.1 Flash [max] DSH,120,SIM,Acc.,percent,17.5,,,9.2,
+AnalogLayoutWorld,2611.16991v1,1,GLM-5.2 FP8 [max] OpenCode,120,SIM,Acc.,percent,5.0,,,0.0,
+AnalogLayoutWorld,2611.16991v1,1,GLM-5.3 [max] OpenCode,120,SIM,Acc.,percent,42.5,,,35.0,
+AnalogLayoutWorld,2611.16991v1,1,GLM-5.3 [max] InternBootcamp,120,SIM,Acc.,percent,45.0,,,27.5,
+AnalogLayoutWorld,2611.16991v1,1,GLM-5.3 Flash [max] OpenCode,120,SIM,Acc.,percent,22.5,,,14.2,
+AnalogLayoutWorld,2611.16991v1,1,GLM-5.3 Flash [max] InternBootcamp,120,SIM,Acc.,percent,22.5,,,12.5,
+AnalogLayoutWorld,2611.16991v1,1,Kimi-K2.6 [max] Kimi Code,120,SIM,Acc.,percent,0.0,,,0.0,
+AnalogLayoutWorld,2611.16991v1,1,Kimi-K3 [max] Kimi Code,120,SIM,Acc.,percent,30.0,,,20.0,
+AnalogLayoutWorld,2611.16991v1,1,Qwen3.8 Flash Next [xhigh] Qwen Code,120,SIM,Acc.,percent,25.0,,,14.2,
+AnalogLayoutWorld,2611.16991v1,1,GPT-6 Astra [max] Codex,120,SIM,Acc.,percent,82.5,,,70.8,
+AnalogLayoutWorld,2611.16991v1,1,GPT-6.1 Sol [max] Codex,120,SIM,Acc.,percent,80.0,,,62.5,
+AMS-LayoutBench by circuit,2612.24915v1,11,audio-dac-driver,12,No mismatch,Local + gradients,count,4,4,,4,9
+AMS-LayoutBench by circuit,2612.24915v1,11,bandgap-reference,12,No mismatch,Local + gradients,count,7,2,,2,7
+AMS-LayoutBench by circuit,2612.24915v1,11,bias-generator,12,No mismatch,Local + gradients,count,2,0,,0,5
+AMS-LayoutBench by circuit,2612.24915v1,11,comparator-3v,12,No mismatch,Local + gradients,count,10,0,,0,12
+AMS-LayoutBench by circuit,2612.24915v1,11,current-dac-8bit,12,No mismatch,Local + gradients,count,4,2,,2,10
+AMS-LayoutBench by circuit,2612.24915v1,11,gpio-output-predriver,12,No mismatch,Local + gradients,count,3,3,,3,8
+AMS-LayoutBench by circuit,2612.24915v1,11,low-dropout-regulator,12,No mismatch,Local + gradients,count,4,0,,0,5
+AMS-LayoutBench by circuit,2612.24915v1,11,opamp-high-gbw,12,No mismatch,Local + gradients,count,3,2,,2,5
+AMS-LayoutBench by circuit,2612.24915v1,11,phase-locked-loop,12,No mismatch,Local + gradients,count,3,1,,1,6
+AMS-LayoutBench by circuit,2612.24915v1,11,power-on-reset,12,No mismatch,Local + gradients,count,4,4,,3,4
+AMS-LayoutBench by circuit,2612.24915v1,11,power-stage,12,No mismatch,Local + gradients,count,5,5,,5,8
+AMS-LayoutBench by circuit,2612.24915v1,11,rc-osc-500k,12,No mismatch,Local + gradients,count,6,0,,0,6
+AMS-LayoutBench by circuit,2612.24915v1,11,resistor-dac-8bit,12,No mismatch,Local + gradients,count,2,1,,0,3
+AMS-LayoutBench by circuit,2612.24915v1,11,sample-hold,12,No mismatch,Local + gradients,count,4,3,,3,5
+AMS-LayoutBench by circuit,2612.24915v1,11,sar-adc-12bit,12,No mismatch,Local + gradients,count,3,3,,3,6
+AMS-LayoutBench by circuit,2612.24915v1,11,sc-wavelet-filter,12,No mismatch,Local + gradients,count,1,0,,0,8
+AMS-LayoutBench by circuit,2612.24915v1,11,switched-cap-2to1-converter,12,No mismatch,Local + gradients,count,6,5,,5,7
+AMS-LayoutBench by circuit,2612.24915v1,11,tdc,12,No mismatch,Local + gradients,count,6,6,,6,11
+AMS-LayoutBench by model,2612.24915v1,13,GPT-6.2 Astra,54,No mismatch,Local + gradients,from first failures,49,30,,29,54
+AMS-LayoutBench by model,2612.24915v1,13,MiniMax M4,54,No mismatch,Local + gradients,from first failures,18,10,,9,38
+AMS-LayoutBench by model,2612.24915v1,13,GLM-5.4,54,No mismatch,Local + gradients,from first failures,4,0,,0,14
+AMS-LayoutBench by model,2612.24915v1,13,Qwen4 Max,54,No mismatch,Local + gradients,from first failures,6,1,,1,19
+AIChipBench Qwen3.5-0.8B output-only,2611.33093v1,36,Sol 5.6,32,Visible checks,Accepted,count,18,18,,16,
+AIChipBench Qwen3.5-0.8B output-only,2611.33093v1,36,Astra 6,32,Visible checks,Accepted,count,21,19,,13,
+AIChipBench Qwen3.5-0.8B output-only,2611.33093v1,36,Opus 5.5,32,Visible checks,Accepted,count,19,18,,10,
+AIChipBench Qwen3.5-0.8B output-only,2611.33093v1,36,Fable 5.1,32,Visible checks,Accepted,count,19,18,,10,
+AIChipBench Qwen3.5-0.8B coarse-state,2611.33093v1,36,Sol 5.6,32,Visible checks,Accepted,count,25,25,,22,
+AIChipBench Qwen3.5-0.8B coarse-state,2611.33093v1,36,Astra 6,32,Visible checks,Accepted,count,22,22,,21,
+AIChipBench Qwen3.5-0.8B coarse-state,2611.33093v1,36,Opus 5.5,32,Visible checks,Accepted,count,18,18,,15,
+AIChipBench Qwen3.5-0.8B coarse-state,2611.33093v1,36,Fable 5.1,32,Visible checks,Accepted,count,25,25,,20,
+AIChipBench Qwen3.5-0.8B full-state,2611.33093v1,36,Sol 5.6,32,Visible checks,Accepted,count,29,29,,29,
+AIChipBench Qwen3.5-0.8B full-state,2611.33093v1,36,Astra 6,32,Visible checks,Accepted,count,24,24,,24,
+AIChipBench Qwen3.5-0.8B full-state,2611.33093v1,36,Opus 5.5,32,Visible checks,Accepted,count,25,25,,23,
+AIChipBench Qwen3.5-0.8B full-state,2611.33093v1,36,Fable 5.1,32,Visible checks,Accepted,count,27,27,,25,

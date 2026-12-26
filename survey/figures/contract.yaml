@@ -1,0 +1,183 @@
+claim: Stricter acceptance can change system order, even though losing many passes
+  need not change the order.
+five_second_takeaway: Ranks cross in IC-Atlas digital and stay fixed in AMS-LayoutBench.
+audience: EDA researchers comparing agents
+venue:
+  name: Survey draft
+  layout: full-width
+  target_width_mm: 178
+academic_style:
+  policy: "White background, direct labels, editable vectors"
+  exceptions: []
+paper_palette:
+  status: frozen
+  path: paper-palette.yaml
+  role_assignments:
+    improved rank: '#2563EB'
+    lower rank: '#B45309'
+    unchanged rank: '#64748B'
+figure_archetype: paired rank comparison
+comparison_objects:
+- IC-Atlas digital
+- AMS-LayoutBench by model
+agent_evolution:
+  enabled: false
+evidence:
+  data_sources:
+  - arXiv:2612.04375v1 Fig. 8a
+  - arXiv:2612.24915v1 Table 13
+  metrics:
+  - rank by passes
+  - number passing per system
+  uncertainty: Aggregated data only. Paired task outcomes unavailable. Ties explicitly
+    marked.
+semantic_inventory:
+  entities:
+  - system
+  states:
+  - initial
+  - final
+  relations:
+  - same system across endpoints
+  boundaries:
+  - one benchmark per panel
+  transformations:
+  - rank by within-suite pass count
+  evidence:
+  - printed counts and ordering
+visual_anchor:
+  type: ordinal
+  label: same rank is horizontal
+reading_order: Compare endpoints within each row, then compare crossings across panels.
+panels:
+- id: a
+  purpose: ranking changes on digital tasks
+- id: b
+  purpose: ranking unchanged under mismatch
+semantic_encodings:
+  color:
+    blue: higher rank
+    orange: lower rank
+    gray: unchanged
+  shape:
+    dot: endpoint
+  line_style:
+    solid: same system
+icon_system:
+  enabled: false
+drawio:
+  enabled: false
+accessibility:
+  grayscale_redundancy: direct labels and line direction
+  color_vision_strategy: rank labels and repeated names
+provenance:
+  data: ../data/checks.csv
+  visual_elements: Original plot, no copied artwork
+deliverables:
+  editable_source: ../reanalyze.py --figure
+  vector_master: ranking.svg
+  pdf_master: ranking.pdf
+  png_preview: ranking.png
+caption_draft: "Ranks by pass count for each fixed set of submissions. Equal signs denote ties."
+mismatch:
+  claim: "Losses under mismatch concentrate in a subset of circuits."
+  five_second_takeaway: "No comparator layout survives. All six nominal TDC passes survive."
+  archetype: "Horizontal stacked bars with cumulative count columns."
+  evidence: "arXiv:2612.24915v1 Table 11, 18 circuits with 12 attempts each"
+  objects: "The same 216 submissions as panel b of the ranking figure, regrouped by circuit."
+  reading_order: "Read from final passes to the first stage of failure, then compare cumulative counts."
+  uncertainty: "Fixed submitted layouts and perturbation draws. No yield estimates."
+  encoding:
+    accent: "full pass"
+    warning: "failure with spatial gradients, cross hatch"
+    warning_tint: "failure with local mismatch, diagonal hatch"
+    stroke: "failure with no mismatch"
+  accessibility: "Numeric columns give all four counts without color. Hatches encode failure stages."
+  caption_draft: "Physical, mismatch-free, local and gradient-aware passes by netlist."
+  deliverables: [mismatch.svg, mismatch.pdf, mismatch.png]
+validation:
+  final_size_checked: true
+  grayscale_checked: true
+  geometry: "178 mm wide vector originals, approximately 161 mm in the manuscript. Count labels checked in both."
+  five_second_test: "Author inspection only. Panel a has crossings, panel b has none. Top row of the mismatch figure loses all ten nominal passes."
+  caption_test: "Captions identify the denominator, published source, and overlapping submissions."
+chronology:
+  claim: "The balance of repository topics changes between 2025 and 2026."
+  source: "../data/chronology.csv, unique arXiv identifiers in snapshot 6dc44f6"
+  audience: "Readers of a hardware design survey"
+  target_width_mm: 160
+  encoding: "Numeric counts over within-row share bars. Right strip reports verification plus benchmark share."
+  uncertainty: "Curated sample. Half years for 2025 and 2026. Last observed date 10 December 2026."
+  grayscale: "Position and labels duplicate color."
+  deliverables: [chronology.pdf, chronology.svg, chronology.png]
+  editable_source: "../chronology.py --figure"
+  caption: "Topic assignment by first submission, with all category counts printed."
+milestones:
+  claim: "Design, verification and analog workflows developed concurrently."
+  source: "../data/milestones.csv, first submission dates for a selection of cited papers"
+  encoding: "Shared calendar rows, independent reading tracks, month labels on all entries"
+  audience: "Survey readers comparing digital, verification and analog developments"
+  target_width_mm: 160
+  uncertainty: "Selection for illustration only. No claim of priority or citation relationships."
+  grayscale: "Read dates and tracks directly in each column."
+  deliverables: [milestones.pdf, milestones.svg, milestones.png]
+  editable_source: "../chronology.py --figure"
+horizons:
+  claim: "Time changes the ordering of harnesses with the same model, and bounds the number of new task passes."
+  source: "../data/horizons.csv, arXiv:2609.33356v2 Figure 4c"
+  audience: "Readers deciding on a time budget"
+  target_width_mm: 160
+  encoding: "Rank lines, printed counts and feasible intervals for new task passes"
+  uncertainty: "One attempt per task for harnesses. Endpoint contrasts only."
+  grayscale: "Each value written out with direct labels."
+  deliverables: [horizons.pdf, horizons.svg, horizons.png]
+  editable_source: "../reanalyze.py --figure"
+framework:
+  claim: "An agent may pass its own tests while a verifier rejects the frozen design."
+  five_second_takeaway: "Feedback returns to the agent only before submission. A stall loses B and mismatch exceeds 1 mV."
+  audience: "Engineers evaluating digital and analog circuit agents"
+  venue: {layout: full-width, target_width_mm: 160, height_mm: 88}
+  academic_style: {policy: "White background, direct labels, editable vectors", exceptions: []}
+  paper_palette: {path: paper-palette.yaml, palette_id: circuit-agents-v1, status: frozen}
+  figure_archetype: "System overview with two worked comparisons"
+  comparison_objects: ["RTL sender", "Comparator layout"]
+  evidence: "Constructed transfer trace in the survey. Comparator measurements from arXiv:2612.24915v1, first Astra comparator. One layout, no yield inference."
+  visual_anchor: "One frozen version crosses from search into independent acceptance."
+  reading_order: "Trace the single feedback loop, then compare each unchanged artifact from left to right."
+  semantic_encodings: {accent: "feedback and initial observations", warning: "lost word or limit violation", dashed: "feedback arrow", solid: "forward actions"}
+  accessibility: "Direct labels, timing transitions and a common offset limit preserve meaning without color."
+  provenance: "Original Matplotlib diagram and data marks. No third-party artwork."
+  deliverables: {editable_source: ../framework.py, vector_master: framework.svg, pdf_master: framework.pdf, png_preview: framework.png}
+  caption_draft: "Feedback guides edits before submission. The same RTL loses word B under a stall. The same comparator exceeds its 1 mV offset limit under local mismatch."
+  validation:
+    final_size_checked: true
+    grayscale_checked: true
+    geometry: "160 x 88 mm PDF and SVG. Embedded PDF TrueType. Editable SVG labels. 2400 x 1320 px PNG at 381 dpi."
+    rendering: "Poppler color and grayscale, Chromium SVG and Matplotlib PNG inspected. Use PDF for typesetting. PyMuPDF's SVG parser ignores fill opacity on the highlighted cycle."
+    five_second_test: "Only one feedback arrow returns to the agent. The failed examples are marked by a missing word and a threshold crossing."
+    caption_test: "Identify the illustrative RTL trace, no transfer symbol and published comparator case when placing the diagram."
+    rebuild: "python3 framework.py"
+overview:
+  claim: "An agent can revise digital or analog designs using visible reports, while the original requirements govern independent tests of the frozen submission."
+  five_second_takeaway: "Only the design loop can edit a candidate. The verifier never feeds a verdict to that loop."
+  audience: "Circuit designers and researchers comparing digital and analog agents"
+  venue: {layout: full-width, target_width_mm: 160, height_mm: 108}
+  academic_style: {policy: assets/academic-style.yaml, exceptions: []}
+  paper_palette: {path: paper-palette.yaml, palette_id: circuit-agents-v1, status: frozen}
+  figure_archetype: "System overview with parallel domain examples"
+  comparison_objects: ["Digital RTL and physical design", "Analog topology, sizing and layout"]
+  visual_anchor: "One selected version passes from an editable search to a read-only evaluation."
+  reading_order: "Start with the human specification, then follow either design path, the return of tool feedback and the frozen handoff."
+  semantic_encodings: {accent: "agent-visible observations", solid: "design flow and requirements", dashed: "feedback during search"}
+  accessibility: "Labels, arrow direction, dashed feedback and separate lanes preserve the distinction without color."
+  provenance: "Conceptual synthesis of the survey. Original vector drawing with no external artwork or experimental measurements."
+  deliverables: {editable_source: ../overview.py, vector_master: overview.svg, pdf_master: overview.pdf, png_preview: overview.png}
+  caption_draft: "Agent decisions during digital and analog design. Tools return selected observations while edits remain possible. An independent verifier checks a frozen design against the original requirements. The paths illustrate possible workflows, not required stages of every agent."
+  validation:
+    final_size_checked: true
+    grayscale_checked: true
+    geometry: "160 x 108 mm PDF and SVG, 2400 x 1620 px PNG at 381 dpi. Embedded PDF fonts. 37 editable text labels in SVG, 8 to 10 pt."
+    rendering: "Inspected Poppler color and grayscale PDF renders, Chromium SVG and Matplotlib PNG. All SVG colors match the frozen palette."
+    five_second_test: "The two design paths share a feedback arrow. Only one candidate reaches the independent verifier."
+    caption_test: "The caption should expand STA as static timing analysis and PEX as parasitic extraction."
+    rebuild: "python3 overview.py"

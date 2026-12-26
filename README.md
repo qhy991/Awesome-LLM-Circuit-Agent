@@ -11,6 +11,15 @@ LLM agents for **digital and analog circuit design**, from RTL generation to ver
 
 </div>
 
+## 📘 [When Does a Passing Circuit Stay Valid?](survey/main.pdf)
+
+**A Survey and Empirical Reanalysis of LLM Agents for Circuit Design**<br>
+Haiyan Qin · Beihang University · Preprint · 26 December 2026
+
+Can an initial check tell you which circuit design agent to choose? Across 20 comparisons from 18 studies, stricter checks reduced reported passes in 19. In 13 of 14 comparisons with a single initial leader, the same system still won. In five of six ties for first place, the choice among tied systems affected how many designs passed.
+
+**[Read the paper](survey/main.pdf) · [Download PDF](https://raw.githubusercontent.com/qhy991/Awesome-LLM-Circuit-Agent/main/survey/main.pdf) · [Explore the decision catalogue](survey/data/decisions.csv) · [Source and reproduction guide](survey/)**
+
 ## 📖 Table of Contents
 
 | Area | Browse by task |
@@ -1168,7 +1177,19 @@ We welcome contributions! If you know of a paper, tool, or resource that should 
 
 ## 📄 Citation
 
-If you find this repository useful for your research, please consider citing:
+For the [survey and reanalysis](survey/main.pdf), use the following entry.
+
+```bibtex
+@misc{qin2026circuitagents,
+  author = {Haiyan Qin},
+  title = {When Does a Passing Circuit Stay Valid? A Survey and Empirical Reanalysis of {LLM} Agents for Circuit Design},
+  year = {2026},
+  note = {Preprint, Beihang University},
+  url = {https://github.com/qhy991/Awesome-LLM-Circuit-Agent/tree/main/survey}
+}
+```
+
+For the curated collection, use the original entry.
 
 ```bibtex
 @misc{awesome-llm-circuit-agent,
@@ -1186,7 +1207,7 @@ If you find this repository useful for your research, please consider citing:
 
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
-This work is licensed under a [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) license.
+The curated list is licensed under a [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) license.
 
 ---
 

@@ -1,0 +1,21 @@
+target,start,agent,n,eligible,public,final
+Gemma E4B,adapt,Sol 5.6,24,20,17,16
+Gemma E4B,adapt,Astra 6,24,18,15,12
+Gemma E4B,adapt,Opus 5.5,24,19,18,17
+Gemma E4B,adapt,Fable 5.1,24,17,13,9
+Gemma E4B,interface,Sol 5.6,24,15,11,9
+Gemma E4B,interface,Astra 6,24,15,6,3
+Gemma E4B,interface,Opus 5.5,24,15,7,7
+Gemma E4B,interface,Fable 5.1,24,15,9,6
+Llama 3B,adapt,Sol 5.6,24,20,17,17
+Llama 3B,adapt,Astra 6,24,18,17,15
+Llama 3B,adapt,Opus 5.5,24,20,17,16
+Llama 3B,adapt,Fable 5.1,24,16,14,14
+Llama 3B,interface,Sol 5.6,24,13,7,7
+Llama 3B,interface,Astra 6,24,16,9,5
+Llama 3B,interface,Opus 5.5,24,17,10,9
+Llama 3B,interface,Fable 5.1,24,16,10,10
+Qwen 4B,adapt,Sol 5.6,24,22,22,20
+Qwen 4B,adapt,Astra 6,24,23,23,21
+Qwen 4B,adapt,Opus 5.5,24,21,17,12
+Qwen 4B,adapt,Fable 5.1,24,24,23,21

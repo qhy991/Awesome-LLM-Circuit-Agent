@@ -1,0 +1,336 @@
+\section{Does the initial leader deliver the most qualifying designs?}\label{sec:reanalysis}
+
+\subsection{Estimands and reconstruction}
+
+Our main comparison uses five studies that report an initial and an inclusive final decision on the same submissions, use a common denominator across systems within a comparison, and give counts, recoverable rates or comparable displayed means. IC-Atlas contributes separate digital and analog experiments. These six contrasts are a purposive sample. Our unit of comparison is a system, including its model, harness and configured effort. ``Full'' refers only to the applicable conditions specified by the study.
+
+\paragraph{Where does the comparison begin?}
+We choose the earlier condition to match the engineering question in Table~\ref{tab:systems}. A recipient of RTL asks what remains after functional checks. A recipient of an analog layout may already require nominal behavior and ask specifically about mismatch. Hence IC-Atlas analog starts with physical validity, whereas AMS-LayoutBench starts with a physically valid layout that also passes nominal tests. AnalogLayoutWorld starts with simulation to ask whether electrical success suffices. These are logical subsets of the acceptance criteria. Some are hidden from the agent. Section~\ref{sec:gates} varies the starting point on a fixed sample.
+
+For system $s$, let $N_s$ be the number of attempts, $A_s$ the set passing the initial check and $B_s\subseteq A_s$ the set passing the full check. Write $a_s=|A_s|$ and $b_s=|B_s|$. A decline in count is possible by construction. Its size and distribution across systems determine the consequences for selection. The fraction of initial passes retained in a study is
+\begin{equation}
+  R=\frac{\sum_s b_s}{\sum_s a_s},\qquad \sum_s a_s>0 .
+  \label{eq:retention}
+\end{equation}
+This weights systems by their contribution to the initial pass pool. We rank the systems separately by $a_s/N_s$ and $b_s/N_s$. Ranking by $b_s/a_s$ could favor a system that rarely passes the first test. A pair contributes a reversal when the two strict orderings disagree. A tie at either endpoint is set aside and reported separately.
+
+\paragraph{Cost of choosing by the initial count.}
+A team selecting one system may care little about a reversal between two lower ranks. Let $I=\arg\max_s a_s$ be the set of initial leaders and $b^*=\max_s b_s$ the best final count. With $N$ attempts per system, choosing $s\in I$ incurs a loss of $b^*-b_s$ passes. We report the range
+\begin{equation}
+ \left[b^*-\max_{s\in I}b_s,\quad b^*-\min_{s\in I}b_s\right].
+ \label{eq:regret}
+\end{equation}
+Divide by $N$ for the corresponding loss in pass rate. A positive lower endpoint means that the two sets of leaders are disjoint. When only the upper endpoint is positive, the tie-breaking rule matters. This is a retrospective comparison on the evaluated sample. It does not predict the loss on fresh tasks.
+
+\begin{table}[tb]
+\caption{Rechecking fixed submissions. Sample gives systems, tasks and repeats. Flips exclude pairs tied at either endpoint. Certified counts reversals that survive any single common task deletion by~\eqref{eq:delete}. Loss gives final passes forgone per system. Clock repair uses displayed means only.}
+\label{tab:main}
+\small
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Study & Sample & Full / early & $R$ & Flips & Ties & Certified & Loss\\
+\midrule
+SILICONBENCH~\cite{silicon} & $6\times94\times1$ & 292/350 & 83.43\% & 0/15 & 0 & 0 & 0/94\\
+IC-Atlas, digital~\cite{atlas} & $6\times24\times2$ & 72/221 & 32.58\% & 5/14 & 1 & 1 & 6/48\\
+IC-Atlas, analog~\cite{atlas} & $6\times9\times2$ & 38/71 & 53.52\% & 0/14 & 1 & 0 & 0--3/18\\
+Clock repair~\cite{sdc} & $7\times99\times5$ & means & --- & 1/20 & 1 & --- & 0\\
+AnalogLayoutWorld~\cite{alw} & $13\times40\times3$ & 333/483 & 68.94\% & 1/74 & 4 & 0 & 0/120\\
+AMS-LayoutBench~\cite{ams} & $4\times18\times3$ & 39/77 & 50.65\% & 0/6 & 0 & 0 & 0/54\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+When an endpoint was printed as a percentage, we enumerated integer counts compatible with its denominator and displayed precision. Each reported reconstruction had a unique solution. For clock repair, we compared the rounded means over five runs and did not reconstruct individual trials or a pooled retention rate. AnalogLayoutWorld's primary row covers its 13 general configurations. Appendix~\ref{app:audit} gives the system counts and a sensitivity analysis including its specialist system.
+
+We report counts of comparisons and keep the underlying attempts separate. The studies differ in task construction, tools and access to design variables. Even within a row, repeated attempts share tasks, and pairwise comparisons share systems. The counts describe the evaluated submissions. They cannot be treated as independent draws for a test of significance.
+
+\paragraph{When does the choice change?}
+Let $F=\arg\max_s b_s$ be the final leaders. Every initial choice is optimal if $I\subseteq F$. If $I$ overlaps $F$ but includes a nonwinner, the tie rule matters. If $I\cap F=\varnothing$, every initial choice loses passes. These cases correspond to two zero endpoints, only a zero lower endpoint, and a positive lower endpoint in~\eqref{eq:regret}.
+
+\begin{table}[ht]
+\caption{What happens to the initial leaders? Each row counts comparisons. The last three columns partition the row. Drop counts declines in reported passes, including the decrease in the displayed means for clock repair. The separate AIChipBench analyses are excluded.}
+\label{tab:choices}
+\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Set & Papers & Comparisons & Drop & All optimal & Tie matters & None optimal\\
+\midrule
+Reference & 5 & 6 & 6 & 4 & 1 & 1\\
+Additional & 13 & 14 & 13 & 10 & 4 & 0\\
+\midrule
+Combined & 18 & 20 & 19 & 14 & 5 & 1\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Of the 14 comparisons with a unique initial leader, 13 retain it as the sole final winner. In five of the six with a tie for first, a tie rule can cost passes. HINT ties throughout. These are two different partitions of the data. In particular, the 14 cases with no loss in Table~\ref{tab:choices} include HINT. Four comparisons contain a strict pairwise reversal, but a reversal among lower ranks need not affect selection.
+
+The studies supply 20 comparisons because IC-Atlas covers two domains and VeriRefine reports two benchmarks. The results describe the chosen experiments and candidate pools. Appendix~\ref{app:extension} shows how changing a single experiment or admitting a specialist changes the counts.
+
+\paragraph{Who ran the first check?}
+In IC-Atlas, agents can write their own tests. The initial functional check for digital designs and physical check for analog layouts both belong to the hidden evaluation~\cite[Fig.~3]{atlas}. SILICONBENCH runs private RTL tests in an isolated verifier~\cite{silicon}. AMS-LayoutBench discloses the conditions but reserves the executable tests for the verifier~\cite[Sec.~3.3]{ams}. Its initial count uses simulation without mismatch. AnalogLayoutWorld provides public simulation benches and independently evaluates the submitted layout~\cite[Sec.~3.2]{alw}. In clock repair, the agent itself can invoke a sanity checker. The evaluator also checks the specification against a reference and refers disagreements to an expert~\cite{sdc}. Only a record of what the agent actually saw can establish a gap between its own checks and acceptance.
+
+\paragraph{Which outcomes can a reader recover?}
+A second evaluator can rerun a public test exactly. A withheld test can instead probe an unseen input or keep the executable checker private. We coded these properties separately in the published protocols. We also recorded whether the results identify both endpoints for each system on each task. Separate margins by task and by system cannot recover that joint table.
+
+\begin{table}[ht]
+\caption{Evidence available for each comparison. Counts require affirmative documentation in the cited material. A separate check can reuse public tests. Repeats require multiple reported attempts or samples per task. Task counts must identify both endpoints for every retained system.}
+\label{tab:evidence}
+\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Set & Separate check & Withheld tests & Repeats & Task counts & Trace example\\
+\midrule
+Reference & 6/6 & 4/6 & 5/6 & 0/6 & 5/6\\
+Additional & 5/14 & 0/14 & 3/14 & 5/14 & 2/14\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+In the additional set, nine comparisons use accessible procedures throughout and five leave visibility uncertain. Only VLM-CAD combines repeated samples with recoverable task counts at both endpoints, and the optimizers have different iteration limits~\cite{ft075}. All 22 strict reversals in this set come from Veri-Sure, where the reference testbench is available during search~\cite{ft067}. They establish that compilation and simulation can order systems differently under that protocol. The sample therefore leaves open how often such reversals arise under hidden tests. A trace example documents an action and its consequence. It cannot establish their frequency. The supplement (\texttt{evidence.csv}) distinguishes contrary evidence from missing information.
+
+\subsection{A large loss need not change the leader}
+
+\begin{figure}[tb]
+\centering
+\BeginAccSupp{method=pdfstringdef,unicode,Alt={Five pairs change order in the digital panel. GPT-6 Astra leads 42 to 39 before full evaluation but trails 24 to 30 afterwards. All four ranks stay fixed in the mismatch panel.}}
+\includegraphics[width=\linewidth]{figures/ranking.pdf}
+\EndAccSupp{}
+\caption{Order by pass count within a fixed set of submissions. Lines connect the same system. Equal signs denote ties. Reconstructed from IC-Atlas Figure~8a~\cite{atlas} and AMS-LayoutBench Table~13~\cite{ams}. Each panel has its own population and definition of a pass.}
+\label{fig:ranks}
+\end{figure}
+
+The verification flow in IC-Atlas derives a gate-level netlist, physical layout and parasitics from the same routed OpenDB submission~\cite{atlas}. A functional pass in Figure~\ref{fig:ranks}a is therefore a property of a final physical submission. It is not a count of RTL designs entering place and route.
+
+GPT-6 Astra passed 42 functional checks compared with 39 for Claude Opus 5.5. After all required checks the counts were 24 and 30. Of the early passes, the two systems lost 18 and nine, respectively. The difference in losses exceeded the original three-pass lead. In general, with equal denominators and $\ell_s=a_s-b_s$, a leader $i$ with $a_i>a_j$ falls behind $j$ precisely when
+\begin{equation}
+                  \ell_i-\ell_j>a_i-a_j.
+                  \label{eq:loss}
+\end{equation}
+Selecting the initial leader costs six passes in 48 attempts, a difference of 12.5 percentage points. The pooled retention statistic in~\eqref{eq:retention} cannot determine either side of~\eqref{eq:loss}.
+
+In Figure~\ref{fig:ranks}b, GPT-6.2 Astra fell from 49 to 29 passes. Even its final count exceeded the runner-up's initial 18. No amount of retention by that runner-up could reverse the pair. Across all four systems the count fell from 77 to 39, while the ordering remained intact.
+
+Of the six rows in Table~\ref{tab:main}, only IC-Atlas digital has no common leader at the two endpoints. The analog comparison has no strict reversal, yet Claude Opus 5.5 and GPT-6 Astra both pass 18 physical checks and then qualify 10 and 13 times. Breaking the initial tie can cost three passes in 18 attempts. The other four rows preserve the same unique leader. For AnalogLayoutWorld that statement depends on which systems a team can deploy. Adding the specialist Novara changes the winner and costs the original leader two passes in 120 attempts (Appendix~\ref{app:audit}).
+
+In VeriPower, CASCoDe and HINT, all systems tie initially. Some initial winner must therefore remain optimal. In Veri-Sure, four of 18 configurations tie for first. Choosing among those four can cost up to 32 final passes on 209 tasks~\cite{ft067}. An evaluation that reports only the maximum initial score would hide this risk.
+
+Pass count also differs from the design quality and trajectory scores that some benchmarks use for their official rankings. On IC-Atlas analog tasks, GPT-6 Astra had a higher qualification rate than Claude Opus 5.5 (72.2\% versus 55.6\%) but lower mean delivered quality (0.493 versus 0.634)~\cite{atlas}. Qualification asks whether a design meets the threshold. A quality score can additionally reward the margin or efficiency of qualifying designs.
+
+\subsection{Where should a sequence of checks begin?}\label{sec:gates}
+
+For cumulative conditions let $S_{s,0}\supseteq S_{s,1}\supseteq\cdots\supseteq S_{s,K}$ be the surviving submissions of system $s$, and let $n_{s,k}=|S_{s,k}|$. Holding the final stage $K$ fixed, compute
+\begin{equation}
+ R_{k\to K}=\frac{\sum_s n_{s,K}}{\sum_s n_{s,k}},\qquad I_k=\arg\max_s n_{s,k}
+ \quad\text{when }\sum_s n_{s,k}>0 .
+\end{equation}
+Use $I_k$ and $b_s=n_{s,K}$ in~\eqref{eq:regret}. Moving the initial check later can only raise or preserve retention. No such monotonicity applies to the loss from choosing a leader. Separate pass counts for individual tests need not give the size of their intersection.
+
+Two benchmarks in Table~\ref{tab:main} provide intermediate counts by system. In SILICONBENCH, retention rises from $292/350$ to $292/342$ and $292/301$ as the starting point moves from RTL simulation to gate and timing checks. In AMS-LayoutBench it rises from $39/125$ at physical validity to $39/77$ at nominal behavior and $39/41$ at local mismatch. All six choices preserve the final order within their respective studies (Tables~\ref{tab:auditone} and~\ref{tab:audittwo}).
+
+AIChipBench reports both individual and cumulative counts~\cite[Tables~29--30]{aichip}. In its cross-architecture group, each agent attempts five tasks 24 times each. Three tasks adapt a decoder and two start from an interface. Budgets differ by task. Table~\ref{tab:gates} holds the 480 attempts fixed. The earlier series in the source has only two agents with 60 attempts each. We keep it separate.
+
+\begin{table}[ht]
+\caption{Cumulative intersections for the cross-architecture group~\cite[Table~30]{aichip}. Integrity removes no eligible submissions. Synthesis and local checks remove none of the held-out passes. The feedback intervention in Table~\ref{tab:visible} uses different runs.}
+\label{tab:gates}
+\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+System & Attempts & Eligible & + Public & + Held out & Final\\
+\midrule
+Sol 5.6 & 120 & 90 & 74 & 69 & 69\\
+Astra 6 & 120 & 90 & 70 & 56 & 56\\
+Opus 5.5 & 120 & 92 & 69 & 61 & 61\\
+Fable 5.1 & 120 & 88 & 69 & 60 & 60\\
+\midrule
+Total & 480 & 360 & 282 & 246 & 246\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{Starting at eligibility.}
+Eligibility records a valid submission under the protocol. The other 120 attempts do not establish 120 functional failures. Of 360 eligible submissions, 246 qualify (68.33\%). Opus leads on eligibility but delivers eight fewer passes than Sol in 120 attempts. Sol overtakes Opus and Fable overtakes Astra.
+
+\paragraph{Starting at public tests.}
+The same 246 passes now come from 282 public passes (87.23\%). Sol leads at both endpoints. Opus and Fable each overtake Astra. In both comparisons two of five untied pairs reverse, but the tie moves from Sol and Astra to Opus and Fable. Selecting the early leader now costs zero. Starting after held-out tests leaves no reversals among six pairs. Unchanged counts here do not imply that downstream implementation checks are dispensable for a different set of designs.
+
+\subsection{Choosing an agent for another target architecture}\label{sec:transfer}
+
+A public test may predict the final winner on exactly the tasks used to select it. Would that choice transfer? We separate the criterion used for selection from the tasks on which it is measured. AIChipBench supplies 480 attempts by four agents on five tasks, with 24 attempts per agent and task~\cite[Tables~26, 27, 29 and 30]{aichip}. Gemma and Llama each have scaffold adaptation and construction from interfaces. Qwen has adaptation only.
+
+\paragraph{Three selection rules.}
+For source tasks $S$ and criterion $k$, choose every system in
+\[
+ I(S,k)=\arg\max_s\sum_{t\in S} n_{s,t,k}.
+\]
+To score a choice, use the final counts on the target tasks $T$ alone in~\eqref{eq:regret}. First use the target's own public tests ($S=T$). This checks \emph{proxy validity for selection} on observed tasks. It requires target results. Then exclude the target architecture and select by either public or final counts on the remaining tasks. These two rules test \emph{transfer} and whether better source information helps. We sum attempts within each task and keep every tied choice. The marginal counts in the source tables agree with the pooled columns of Table~\ref{tab:gates} for these criteria. We infer no intersections from marginal percentages.
+
+\begin{table}[ht]
+\caption{Selection by criterion and task set. Entries name the selected agent and its \emph{final} passes on the target, out of $N$ attempts per agent. Target public uses that same target. Source public and source final use the other architectures only. Best uses the target's final results in hindsight.}
+\label{tab:transfer}
+\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrlllr@{}}
+\toprule
+Target & $N$ & Target public & Source public & Source final & Best\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{(a) All available starting points}}\\
+Gemma E4B & 48 & Sol 25 & Astra 15 & Fable 15 & 25\\
+Llama 3B & 48 & Opus 25 & Sol 24 & Sol 24 & 25\\
+Qwen 4B & 24 & Astra 21, Fable 21 & Sol 20, Opus 12 & Sol 20, Opus 12 & 21\\
+\midrule
+\multicolumn{6}{@{}l}{\emph{(b) Scaffold adaptation only, for both selection and evaluation}}\\
+Gemma E4B & 24 & Opus 17 & Astra 12 & Sol 16 & 17\\
+Llama 3B & 24 & Sol 17, Opus 16, & Sol 17 & Sol 17 & 17\\
+ & & Astra 15 & & &\\
+Qwen 4B & 24 & Astra 21, Fable 21 & Opus 12 & Sol 20, Opus 12 & 21\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{A good proxy on the target can still select poorly elsewhere.}
+Panel (a) of Table~\ref{tab:transfer} pools all starting points. Within each architecture, public tests and final acceptance identify the same leaders. Both cross-architecture rules incur the same losses on each target, respectively 10 of 48, one of 48 and one to nine of 24. Giving each source architecture equal weight instead of each task preserves the public and final leader sets on the sources. For comparison, selecting by submission eligibility on the other tasks chooses Opus, Sol and Opus, costing one, one and nine passes, respectively. Under equal architecture weights, eligibility instead ties Astra and Fable for Gemma. Each loses ten passes.
+
+\paragraph{Equal totals can conceal different strengths.}
+Without Gemma, Astra leads on public tests with 49 of 72. Fable leads on final acceptance with 45 of 72, one ahead of Sol. On Gemma, Astra beats Fable 12 to nine on adaptation but trails three to six on construction. Both finish at 15 of 48. Sol delivers 16 and nine, for 25. The ten-pass shortfall persists when source final scores replace public scores. It cannot be attributed to the public criterion alone.
+
+\paragraph{Which task mix matters?}
+Panel (b) of Table~\ref{tab:transfer} restricts both selection and scoring to scaffold adaptation. Table~\ref{tab:crossmix} changes one at a time. Holding Gemma adaptation fixed, moving to adaptation-only sources changes the final-score choice from Fable to Sol. The public-test choice stays Astra. The final-score rule now leads by four passes where it previously trailed by three. With adaptation as the only starting point, even the target public tests can leave a costly tie, as on Llama.
+
+\begin{table}[ht]
+\caption{Gemma with independently varied source and target task sets. Each side uses all available tasks or only scaffold adaptation. The final column subtracts target acceptances for the public-test choice from those for the final-score choice. The rows reuse attempts.}
+\label{tab:crossmix}
+\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrllr@{}}
+\toprule
+Source tasks & Target tasks & $N$ & Source public & Source final & Difference\\
+\midrule
+All & All & 48 & Astra 15 & Fable 15 & 0\\
+All & Adaptation & 24 & Astra 12 & Fable 9 & $-3$\\
+Adaptation & All & 48 & Astra 15 & Sol 25 & $+10$\\
+Adaptation & Adaptation & 24 & Astra 12 & Sol 16 & $+4$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+We chose the splits after reading the results. They share source data, and resource caps differ across tasks. The best target count is an observed maximum, not an estimate of an agent's expected performance. To test a selection rule prospectively, fix the task distribution, criterion, budget and tie rule before evaluating a new design family.
+
+
+\subsection{What could the agent see before it submitted?}\label{sec:visible}
+
+AIChipBench makes a distinction that the initial counts in Table~\ref{tab:main} cannot resolve uniformly. A decoder can emit the correct token after writing an incorrect value to its cache. The next token may still be correct. When the output finally differs, the cause can lie several transactions in the past. In a worked example, a stalled output triggered an early cache update. A state comparison exposed the fault at transaction two. The first wrong logits appeared at transaction five~\cite[Table~19]{aichip}.
+
+The study varied what the agent learned from public tests. Output-only feedback reports mismatched outputs. Coarse feedback also reports whether stored state differs. Full feedback identifies the first mismatching state word. After submission, the evaluator freezes the RTL, reruns the complete public suite with state checks and applies held-out tests, synthesis, integrity and applicable local checks~\cite{aichip}. Table~\ref{tab:visible} separates the observations during search from these later decisions.
+
+\begin{table}[ht]
+\caption{AIChipBench~\cite[Tables~50 and 36]{aichip}. Each row counts submissions passing visible checks, the complete public suite and final acceptance. Panel (a) pools four agents on three tasks, with 32 matched instances per agent and task. Panel (b) isolates one of those tasks. Only panel (b) supports the agent comparisons shown here. Loss uses 32 instances per agent.}
+\label{tab:visible}
+\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Feedback & Visible & Public & Final & \multicolumn{3}{r}{Outcome}\\
+\midrule
+\multicolumn{7}{@{}l}{\emph{(a) All three tasks, 384 attempts per setting}}\\
+Output only & 219 & 199 & 144 & \multicolumn{3}{r}{75/219 rejected (34.2\%)}\\
+Coarse state & 252 & 252 & 208 & \multicolumn{3}{r}{44/252 rejected (17.5\%)}\\
+Full state & 314 & 314 & 295 & \multicolumn{3}{r}{19/314 rejected (6.1\%)}\\
+\midrule
+\multicolumn{7}{@{}l}{\emph{(b) Qwen3.5-0.8B adaptation, 128 attempts per setting, included in (a)}}\\
+ & & & & Final / visible & Flips & Loss\\
+Output only & 77 & 73 & 49 & 63.64\% & 3/5 & 3/32\\
+Coarse state & 90 & 90 & 78 & 86.67\% & 1/5 & 0--2/32\\
+Full state & 105 & 105 & 101 & 96.19\% & 1/6 & 0/32\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{Within one setting, follow the same submission.}
+Under output-only feedback, 219 submissions passed every visible check. The public replay rejected 20 when it also examined state. The remaining gates rejected another 55. Even when full state was visible, 19 of 314 public passes failed acceptance. The second loss persists after the difference between the visible and complete public tests disappears.
+
+\paragraph{Across settings, compare all matched attempts.}
+The agent can change its design in response to richer feedback. The sets of visible passes thus differ across rows. With identical starting files, instances, caps and final evaluator within each matched block, full-state feedback yielded 295 acceptances versus 144 with output-only feedback. Of 384 matched comparisons, 126 pass under both settings, 169 only with full state, 18 only with output feedback and 71 under neither. Thus 151 net additional passes conceal 18 losses. These are different runs on shared instances. The full-state advantage ranged from 25.0 to 46.9 percentage points across the twelve agent--task combinations~\cite[Table~34]{aichip}. The conditional rejection fractions mix changes in the submitted designs with changes in the initial filter.
+
+Total agent time was similar, 1,926.8 hours with output-only feedback and 1,931.5 with full state. Dividing by acceptances gives 13.38 and 6.55 hours per accepted design. These costs include failed and capped attempts and exclude grading. The authors report a cost ratio of 0.49 with a paired 95\% bootstrap interval of 0.42--0.56, resampling whole matched instances~\cite[Table~38]{aichip}.
+
+\paragraph{Which system would a designer choose?}
+On the Qwen adaptation task under output-only feedback, Astra 6 led Sol 5.6 by 21 to 18 on visible passes. The final counts were 13 and 16. Sol overtook all three competitors. Under coarse feedback, Sol and Fable 5.1 shared the lead with 25 each and finished with 22 and 20. Under full feedback, Sol led at both endpoints despite a reversal lower in the order. Appendix~\ref{app:chip} lists each system's counts. These are instances of one adaptation task. They do not establish a general effect of feedback on rank stability.
+
+\paragraph{What does one passing sequence establish?}
+In a separate recheck, 69 previously accepted submissions each faced 32 new sequences. Within the original 32-step requirement, 2,123 of 2,208 sequences were exact (96.2\%). Yet 45 designs failed at least once, leaving only 24 of 69 (34.8\%) correct on every sequence. Five of the 45 failed only in stored state within that horizon~\cite[Sec.~4.3]{aichip}. This comparison changes the unit of observation. For a designer who must handle every sequence, a single error is enough to disqualify a submission.
+
+\subsection{Which circuits account for the losses?}
+
+AMS-LayoutBench fixes the transistor-level netlist and evaluates the resulting layouts. There are twelve attempts per netlist, from four systems with three repeats. Of 216 attempts, 125 passed physical checks. Of these, 77 passed simulations without mismatch, 41 survived eight local mismatch draws, and 39 survived the addition of spatial fields paired with those draws~\cite[Table 11]{ams}.
+
+\begin{figure}[tb]
+\centering
+\BeginAccSupp{method=pdfstringdef,unicode,Alt={Eighteen netlists with twelve attempts each. Six netlists lose all 25 nominal passes, seven retain 18 of 31, and five retain all 21.}}
+\includegraphics[width=\linewidth]{figures/mismatch.pdf}
+\EndAccSupp{}
+\caption{Where each physically accepted layout first fails. Bar length gives physical passes. The four columns give cumulative passes under physical, no-mismatch, local and full checks. Rows are ordered by loss from no mismatch to full evaluation. Data are the same 216 attempts as in Figure~\ref{fig:ranks}b, regrouped by circuit~\cite{ams}.}
+\label{fig:losses}
+\end{figure}
+
+The losses concentrate in a few circuits (Figure~\ref{fig:losses}). Six netlists lost all 25 of their initial no-mismatch passes, accounting for $25/38$ of the additional failures. Seven retained 18 of 31. The other five retained all 21. All ten comparator passes were lost to local mismatch, whereas all six time-to-digital converter passes survived. Removing the comparator alone would change retention from $39/77$ to $39/67$. Such sensitivity is a reason to report circuit families alongside the pooled rate.
+
+Would it be safe to omit spatial gradients because they removed only two more passes? Among the 39 full passes, 19 had a worst reading under a nonzero gradient, counting changes of any magnitude~\cite[Appendix, discussion preceding Table 11]{ams}. Threshold crossings leave changes in margin invisible. The experiment tests fixed perturbations. Estimating manufacturing yield would also require a justified population model and adequate sampling.
+
+Nine source circuits overlap with IC-Atlas, where agents can choose topology and dimensions and the benchmark omits random mismatch~\cite{ams,atlas}. Treating the two studies as independent replications would overlook this overlap. Comparing their absolute pass rates would also confound freedom to choose a circuit with the severity of the test applied to it.
+
+\subsection{How the denominator changes the conclusion}
+
+\paragraph{What fraction failed downstream?}
+SILICONBENCH uses 94 tasks from 30 repositories~\cite[Table I.B]{silicon}. Across six systems, 350 of 564 runs passed RTL simulation. Cumulative passes then fell to 342 after synthesis and gate-level checks, to 301 after timing and clock- or reset-domain checks, and to 292 after applicable physical checks. The four stages apply to 94, 85, 81 and 15 tasks, respectively. Only 15 require the last stage. The 292 full passes include tasks exempt from that stage.
+
+A recipient of a simulation pass encounters 58 downstream failures among 350 such passes, or 16.57\%. A team assigning engineers to all 272 unsuccessful runs finds that the same 58 account for 21.32\% of failures. Both answers are useful. Neither tells us what would happen if every task had required routing.
+
+\paragraph{Which defects account for a reversal?}
+The clock repair study constructed 99 constraint files from five designs in a held-out system on chip. Seventy-five files had one defect, and 24 had two or three~\cite[Table IV]{sdc}. GPT-5.4 led a fine-tuned and reinforcement-trained Qwen3-8B on tool sanity, 88 to 84. Requiring specification agreement reversed the comparison to 65 versus 72. In the single-defect group the scores changed from 67 versus 66 to 53 versus 60. In the multiple-defect group they changed from 21 versus 18 to a tie at 12. The entire final seven-file advantage in the displayed means comes from the single-defect group. A designer concerned with several interacting errors would learn little from the aggregate lead alone.
+
+\paragraph{What if the model stays fixed?}
+For GLM-5.3 on the 40 AnalogLayoutWorld tasks, InternBootcamp and OpenCode passed all post-layout simulation cases in 54 and 51 attempts, respectively. Requiring the complete set of geometric, morphological, connectivity and rule checks changed the totals to 33 and 42~\cite[Table 1]{alw}. This comparison holds the named model fixed. The aggregate columns do not identify which check or which harness behavior produced the difference.
+
+\subsection{Can one task account for a reversal?}\label{sec:bound}
+
+Suppose each system runs the same tasks $r$ times per task. Let $d_A=a_i-a_j$ and $d_B=b_i-b_j$. A strict reversal requires $d_A d_B<0$. A sufficient condition for the reversal to survive deletion of \emph{any} $t$ common tasks is
+\begin{equation}
+                \min\{|d_A|,|d_B|\}>tr .
+                \label{eq:delete}
+\end{equation}
+At either endpoint each system contributes between zero and $r$ successes per task. The difference contributed by one task lies in $[-r,r]$. Deleting $t$ tasks therefore changes either gap by at most $tr$. Under~\eqref{eq:delete} neither gap can reach zero or change sign, and both denominators decrease equally. The strict inequality rules out ties after deletion.
+
+For the IC-Atlas digital pair in Figure~\ref{fig:ranks}a, the gaps are $+3$ and $-6$, with $r=2$. For Novara and GPT-6.1 Sol in the expanded AnalogLayoutWorld comparison, the counts go from 90 versus 96 to 87 versus 75, giving gaps $-6$ and $+12$ with $r=3$. Both reversals survive deletion of any one common task. In neither case does the bound certify deletion of two. A reversal that fails this sufficient condition might still survive every deletion. Deciding that question requires finer task information. The calculation concerns this finite set of tasks. It does not estimate the chance of a reversal on new tasks.
+
+\paragraph{Recompute the leader after deleting a task.}
+For the five digital IC-Atlas reversals, the smaller absolute endpoint gaps are 3, 1, 1, 2 and 1. Only the Opus--Astra comparison clears the two-attempt bound. The other four involve Opus against Flash or Kimi, and each of those two systems against Qwen, respectively. A different system could still replace Astra at the initial stage. After deletion Astra retains at least $42-2=40$ initial passes. Only Astra, DeepSeek Flash and Kimi K3.1 Pro started with at least 40. None can finish with more than 24 full passes. Opus retains at least $30-2=28$. Thus even after reranking, \emph{every} choice among initial leaders costs at least four passes in the remaining 46 attempts. This argument requires no pairing of repeats across systems.
+
+\paragraph{Could a team use both systems?}
+The marginal counts leave that question open. Suppose the 48 attempts per system had a common pairing. With 30 and 24 final passes, the number $J$ passing on both would satisfy $\max(0,30+24-48)\le J\le24$. Their union could cover anywhere from 30 to 48 positions. The paper gives no same-seed pairing. At the task level, 30 and 24 passes require success at least once on at least 15 and 12 of the 24 tasks, respectively. Their task overlap is therefore between three and 24. Even a known union would describe a selector that knows the outcomes in advance. To test a practical routing rule, learn it on other circuit families, fix the information available before selection and report paired wins, losses and common failures on held-out tasks at equal cost.
+
+\subsection{When a physical estimate changes a verdict in either direction}\label{sec:route}
+
+In a separate AIChipBench optimization track, agents start from correct designs. Replacing a nominal clock by the achieved clock can reward a previously unsuccessful design or disqualify a previous success. The RTL stays fixed for this comparison. The routed rule requires correctness, completion under all three implementation seeds, mean throughput at least $1.05$ times the starting design's and mean lookup table count at most $1.02$ times its baseline at the same stage~\cite[Table~64]{aichip}. Of 1,536 attempts, 965 yielded correct designs and 925 completed all three routes. We retain the full attempt denominator.
+
+\begin{table}[ht]
+\caption{Reclassification after routing. Each agent makes 96 attempts on each of four targets. Kept, lost and new refer to the improvement label. The two rightmost columns give the study's composite score in points~\cite[Tables~64--65]{aichip}.}
+\label{tab:route}
+\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+ & \multicolumn{5}{c}{Improved designs} & \multicolumn{2}{c}{Overall score}\\
+\cmidrule(lr){2-6}\cmidrule(l){7-8}
+System & Nominal & Kept & Lost & New & Routed & Original & Updated\\
+\midrule
+Fable 5.1 & 184 & 156 & 28 & 12 & 168 & 25.02 & 22.84\\
+Sol 5.6 & 151 & 136 & 15 & 10 & 146 & 24.53 & 23.71\\
+Astra 6 & 123 & 105 & 18 & 4 & 109 & 16.78 & 14.87\\
+Opus 5.5 & 111 & 98 & 13 & 7 & 105 & 16.51 & 15.62\\
+\midrule
+Total & 569 & 495 & 74 & 33 & 528 & --- & ---\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+Table~\ref{tab:route} breaks the net loss of 41 into 107 changes. Of 569 nominal improvements, 495 kept the label and 74 lost it. Another 33 gained it. A ratio of $528/569$ would put those 33 in the numerator even though they never entered the denominator. A transition table preserves both directions. At least 37 of the 74 lost labels belong to designs that completed all three routes (Appendix~\ref{app:chip}). Incomplete routes alone cannot explain these losses. The counts leave open whether throughput, resource use or both missed the new thresholds.
+
+All six pairs retain their order by number of improvements. The benchmark also multiplies the improvement rate by a separate correctness score and scales the product by 100. Holding the correctness factor fixed \emph{for each agent} changes two of the six composite orderings. Sol passes Fable by 0.87 points and Opus passes Astra by 0.75. The systems differ in the other factor. A team buying a tool solely to improve correct designs would still choose Fable on these counts. The overall point estimates favor Sol. The reported 95\% intervals are 20.41--27.22 for Sol and 19.69--26.15 for Fable~\cite[Table~65]{aichip}. Separate intervals do not give an interval for their paired difference.

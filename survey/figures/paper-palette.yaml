@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "palette_id": "circuit-agents-v1",
+  "paper_id": "CircuitAgent-Survey",
+  "status": "frozen",
+  "description": "One shared semantic color system for every figure in a paper.",
+  "semantic": {
+    "canvas": "#FFFFFF",
+    "ink": "#172434",
+    "muted": "#475569",
+    "stroke": "#CBD5E1",
+    "neutral": "#64748B",
+    "accent": "#2563EB",
+    "secondary": "#7C3AED",
+    "success": "#15803D",
+    "warning": "#B45309",
+    "danger": "#B91C1C"
+  },
+  "chart_roles": {
+    "improvement_or_survival": "accent",
+    "loss": "warning",
+    "unchanged": "neutral",
+    "context": "stroke"
+  },
+  "rules": {
+    "freeze_before_final_figures": true,
+    "same_entity_same_color_across_figures": true,
+    "ours_color_constant": true,
+    "baseline_color_constant": true,
+    "status_color_requires_redundant_encoding": true,
+    "maximum_semantic_hues": 5,
+    "card_tints_derive_from_semantic_hues": true,
+    "background_policy": "white"
+  }
+}

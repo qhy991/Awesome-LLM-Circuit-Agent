@@ -1,0 +1,126 @@
+\section{A taxonomy of circuit design agents}\label{sec:taxonomy}
+
+The freedom an engineer gives an agent determines what evidence the engineer will need. Changing a transistor width calls for a new operating point, while changing the amplifier topology may invalidate the sizing method. An agent that can only choose the next simulation can still overturn a design decision without editing the circuit.
+
+We describe a decision along five axes. The \emph{object} identifies the file, circuit or constraint that can change. The \emph{control policy} identifies who chooses the next action. \emph{Feedback} records the observation available for that choice. \emph{Knowledge} records what the system can use from the task context, earlier examples or past runs. \emph{Acceptance} identifies the check on the returned object and who can see it. For the same RTL repair, a compiler log and a waveform occupy the same axis, while retrieval and fine-tuning differ on the knowledge axis.
+
+Table~\ref{tab:matrix} maps representative systems to seven roles. An agent can recover intent, construct checks, repair a candidate, direct an optimizer, change the representation, coordinate work or build a tool. A verifier that builds a failing test and a controller that edits the circuit have different roles even if they share a model. We allow several roles per workflow. The accompanying decision matrix records a source and locator for each entry, including context studies and unresolved cases. A reference can cover several decisions or configurations. The rows therefore do not estimate the number of distinct agents.
+
+Of our 96 references, 67 document a workflow where feedback can change a later action, eight supply benchmark definitions, 20 provide context and one leaves the decision path unclear. Among the 67, 33 involve repair, 21 involve optimization and 21 cover multiple roles. We count one publication once even when it reports several workflows.
+
+In 42 of those 67 publications, the selected workflow can consult a scored check or objective. Eleven explicitly withhold a scored test, implementation or result. Twelve report a separate assessment whose visibility is uncertain, and two leave the link between feedback and scoring unresolved. For one timing study, using the arXiv landing-page abstract alone would move a case from separate assessment to withheld (Section~\ref{sec:phys}). Table~\ref{tab:evidence} asks a narrower question for specific comparisons. Did the evaluator reserve test inputs or executable checks?
+
+\begin{table}[!htbp]
+\caption{How representative workflows choose an action and assess its result. The last column distinguishes a scored check available during search (V), a withheld check (H) and a separate assessment whose visibility is uncertain (S). Blue system names link to public code. Code availability for other systems remains unverified.}
+\label{tab:matrix}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.13}
+\begin{tabularx}{\linewidth}{@{}P{.212\linewidth}P{.224\linewidth}LL@{}}
+\toprule
+System & Editable object & Feedback and next action & Evaluation and access\\
+\midrule
+\multicolumn{4}{@{}l}{\sffamily\bfseries\color{accent}Digital design and verification}\\[2pt]
+SpecLoop~\cite{specloop} & Specification & Use counterexamples to revise intent and regenerate RTL & Equivalence to the original RTL (V)\\
+\href{https://github.com/XS-MLVP/UCAgent}{UCAgent}~\cite{ucagent} & Block verification artifacts & Revisit a stage when coverage or checker diagnostics expose gaps & Coverage and defect detection (V)\\
+\href{https://github.com/AutoBench/CorrectBench}{CorrectBench}~\cite{correctbench} & Test scenarios and checker & Revise scenarios on which generated implementations disagree & Reference RTL and reserved mutants (H)\\
+\href{https://github.com/NVlabs/RTLFixer}{RTLFixer}~\cite{rtlfixer} & Verilog source & Retrieve repair advice from compiler diagnostics and retry & Compilation in the syntax experiment (V)\\
+VeriAssist~\cite{veriassist} & Testbench and RTL & Simulate generated tests and revise the circuit & VerilogEval and RTLLM functionality (S)\\
+\href{https://github.com/stable-lab/MAGE}{MAGE}~\cite{mage} & RTL and tests & Use compile and simulation failures to guide debugging & Reference simulation in the visible testbench setting (V)\\
+\href{https://github.com/NVlabs/VerilogCoder}{VerilogCoder}~\cite{verilogcoder} & Task graph and RTL & Plan dependencies and trace waveforms through the syntax tree & VerilogEval functional tests (V)\\
+RTLStrategist~\cite{strategist} & RTL and workflow & Use previous failures to choose local repair or a new plan & Official scripts on the selected RTL (H)\\
+\href{https://github.com/ABKGroup/ORFS-Agent}{ORFS-agent}~\cite{orfs} & Implementation settings & Retune the flow from timing and wirelength reports & Implementation objectives (V)\\
+\href{https://github.com/huawei-csl/RTLScout}{RTLScout}~\cite{rtlscout} & Arithmetic and synthesis choices & Reuse lessons from synthesis and physical estimates & Delay and area (V)\\
+MetaEDA-Bench~\cite{meta} & Design tools & Revise a program after public tests of its output & Hidden tests and resource costs (H)\\
+\midrule
+\multicolumn{4}{@{}l}{\sffamily\bfseries\color{accent}Analog design and layout}\\[2pt]
+\href{https://github.com/laiyao1/AnalogCoder}{AnalogCoder}~\cite{analogcoder} & Python circuit code & Use operating points and sweeps to repair subcircuits & Component and simulation checks (V)\\
+\href{https://github.com/laiyao1/AnalogCoderPro}{AnalogCoder-Pro}~\cite{pro} & Topology and sizing & Revise topology from waveforms and delegate sizing to an optimizer & Function, waveforms and sizing objectives (V)\\
+\href{https://github.com/TheWind-upBird/Analogagent}{AnalogAgent}~\cite{analogagent} & Circuit and stored strategies & Retrieve earlier strategies and update them after validation & First-attempt constraints and waveforms (V)\\
+AnalogTriage~\cite{triage} & Circuit code or sizes & Route a measured failure to sizing or code repair & Original PhyChip checker in the paired study (V)\\
+LLANA~\cite{llana} & Layout constraints & Propose samples using prior simulations as examples & Layout objectives (V)\\
+LayoutCopilot~\cite{layoutcopilot} & Routing priorities & A designer flags parasitics and the model prioritizes nets & Designer reviews post-layout simulation (V)\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Who chooses the submitted design?}
+A visible check can serve different purposes. RTLFixer can stop once the compiler accepts a repair, whereas two RTL candidates may both pass the available tests and differ on a reserved test. In the latter case, a reader needs the rule used to select the submission and the alternatives available at that moment. Section~\ref{sec:budget} examines what can be inferred when only the delivered versions are scored.
+
+\paragraph{How to assign a role.}
+Start at the point where a report can change a decision. If a failed trace leads an agent to strengthen a test and then edit RTL, record both check construction and repair. If it only forwards that trace to a fixed repair script, record the routing decision and identify the script as executor. Search strategy, stored experience, model training and budget describe how the controller acts. They do not confer extra roles. If the paper reports tool access but no observation log, leave actual exposure unknown.
+
+\begin{figure}[tb]
+\centering
+\BeginAccSupp{method=pdfstringdef,unicode,Alt={Digital and analog agents revise different design objects. Visible checks return to the controller. The independent verifier receives the frozen artifact and original requirements.}}
+\includegraphics[width=\linewidth]{figures/overview.pdf}
+\EndAccSupp{}
+\caption{Following an edit from the specification to independent verification. Solid lines carry designs or requirements. Dashed lines return visible reports. Static timing analysis (STA) measures timing slack. Parasitic extraction (PEX) supplies a circuit model for simulation. A study may expose only a subset of these steps.}
+\label{fig:overview}
+\end{figure}
+
+\subsection{Who chooses the next experiment?}
+
+\paragraph{Who reads the result?}
+A one-shot script can invoke synthesis and write a report for an engineer. An adaptive script can go further. In a ChatEDA example, the script generated by AutoMage2 reads worst negative slack (WNS), increases the clock period if slack is negative and checks again~\cite[p.~12]{chateda}. The program chooses each retry by a fixed rule. That example alone provides no evidence of a new model decision after the report. We record this use of ChatEDA as context.
+
+An online agent can interpret a trace and decide which line to edit or whether to run a different test~\cite{verilogcoder}. A designer can also intervene between proposals. In LayoutCopilot, the designer may select or change a proposed solution. A rejection with revised instructions can send the problem back to the analyzer~\cite[p.~6]{layoutcopilot}. In the amplifier example, the designer flags excessive parasitics and the model assigns routing priorities. The designers also change supply wire widths, so the final improvement cannot be attributed to the priority change alone~\cite[Table~V]{layoutcopilot}. A comparison of autonomy should record who supplied the constraint, who chose the next action and who approved the final layout.
+
+\paragraph{Which choices can the controller revisit?}
+AnalogCoder-Pro can propose a topology and delegate parameter search~\cite{pro}. AnalogTriage can route a failed but measurable design to a fixed-topology search~\cite{triage}. A coordinator may choose which parallel branch to pursue~\cite{ace}, while a planner can respond to repeated failure by changing the workflow~\cite{strategist}. A fair comparison tracks both the candidates reached under a common budget and the one returned.
+
+\paragraph{What carries over?}
+A trace informs the current repair. Retrieval can bring an earlier strategy to a new design~\cite{sage,drrtl}. Training can encode prior outcomes in the model weights~\cite{chipseek}. A transfer experiment must record which of these states was available at the start of a new task.
+
+\subsection{Which decisions do benchmarks delegate?}
+
+Figure~\ref{fig:overview} follows the artifact across tool boundaries. Table~\ref{tab:systems} applies the roles in Table~\ref{tab:matrix} to the comparisons in Section~\ref{sec:reanalysis}. Changing a constraint in the clock study is the intended repair. Changing it to suppress a violation in a design task could invalidate the evidence. Both actions can produce an identical diagnostic.
+
+\begin{table}[ht]
+\caption{What an agent may change, what it can learn and what the recipient checks. Budgets describe one attempt. Access to a report does not establish that the agent read it. The last column gives logical requirements, independent of execution order.}
+\label{tab:systems}
+\small
+\begin{tabularx}{\linewidth}{@{}P{.22\linewidth}LLL@{}}
+\toprule
+Study and limit & Allowed edits & Available feedback & Initial and full criteria\\
+\midrule
+SILICONBENCH \cite{silicon}, task limit & Repository RTL and permitted flow files & Own tests and implementation reports & Private RTL tests, then all applicable downstream checks\\
+IC-Atlas digital~\cite{atlas}, 16\,h & RTL, synthesis and routing & Own tests, timing and physical reports & Function of the routed design, then all physical and timing requirements\\
+IC-Atlas analog~\cite{atlas}, 6\,h & Topology, sizes and layout & Operating points, extraction and simulation & Physical checks, then behavior and electrical limits after extraction\\
+Clock repair~\cite{sdc}, 40 iterations & Constraints on a fixed netlist & Sanity checker and netlist queries & Tool sanity, then reference agreement with expert review\\
+AnalogLayoutWorld \cite{alw}, 3\,h & Layout code with fixed devices and sizes & Public simulation benches and layout tools & Simulation, then all geometric and connectivity requirements too\\
+AMS-LayoutBench~\cite{ams}, 10\,h & Layout for a fixed netlist & Known limits, own checks and simulation & Physical and nominal passes, then local mismatch and spatial gradients\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Two systems can differ even when one column agrees. Both IC-Atlas tracks permit up to 50 registered checkpoints, yet the time available to reach them differs. For the same nominal task, a model and the software managing its files and tool calls can also change together~\cite{atlas}. We treat that combination as the system. Section~\ref{sec:budget} examines a comparison that holds the model fixed.
+
+\subsection{What transfers across digital and analog design?}
+
+The decision catalogue contains 46 digital workflows and 21 analog workflows, plus one that spans both domains. IC-Atlas contributes one to each domain. Repair appears in 25 of the 46 digital workflows and seven of the 21 analog workflows. Optimization appears in seven and 14, respectively. The contrast partly reflects which studies we selected. It also shows why a comparison of retries needs an explicit account of what the agent will vary.
+
+Consider a choice between a local edit and restarting search. A stalled digital transfer supplies a discrete counterexample. A trace can identify the first wrong update, after which the agent can replay that sequence against a patch. A gain shortfall is a continuous margin. Device sizes, bias and topology can all contribute. A sizing search that succeeds at fixed topology rules out the need to change topology for that case. Its failure under a finite budget leaves that question open.
+
+The distinction between a fixed requirement and an editable implementation carries across domains. The meaning of an untested condition differs. For a digital interface, one legal input sequence can expose a protocol violation. For an analog layout, a test at one perturbation shows the margin there, while the distribution of margins across fabricated devices remains unknown. Table~\ref{tab:domains} compares the two failure mechanisms in Figure~\ref{fig:framework}.
+
+\begin{table}[ht]
+\caption{Two ways a passing design can fail. The digital sender is a worked example (Table~\ref{tab:stall}). The comparator is a submitted layout in AMS-LayoutBench~\cite{ams}.}
+\label{tab:domains}
+\small
+\begin{tabularx}{\linewidth}{@{}P{.21\linewidth}LL@{}}
+\toprule
+Decision & Digital sender & Analog comparator\\
+\midrule
+Where might the result transfer? & Other widths and modules with the same protocol & Other operating conditions on the same process, then new topologies or processes\\
+What stays fixed? & Deliver each word once and in order under legal stalls & Keep absolute offset at or below 1\,mV under the specified conditions\\
+What can change? & Pointer update and buffering & Layout geometry with transistor connections and sizes fixed\\
+What can look right? & Received words when the receiver is always ready & Offset under the agent's chosen tests\\
+What exposes the fault? & Deassert ready for one edge and compare accepted words & Apply local mismatch at a specified input voltage\\
+What follows? & A lost word refutes the protocol claim & An offset beyond the limit refutes compliance at that draw\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Where the comparison stops.}
+An equivalence proof under an explicit environment can cover arbitrarily long digital traces. Finite mismatch draws leave other draws unobserved. Conversely, a Boolean pass can conceal a narrowing analog margin. The corresponding quantity in a timing report is slack. In both cases, archiving the margin makes regressions visible before a threshold crossing.

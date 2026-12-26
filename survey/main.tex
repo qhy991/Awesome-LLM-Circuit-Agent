@@ -1,0 +1,76 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,textwidth=458pt,textheight=655pt,headheight=15pt,headsep=15pt,footskip=25pt,centering]{geometry}
+\usepackage{amsmath,amssymb,graphicx,booktabs,tabularx,xcolor,fancyhdr,caption,placeins,needspace}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[unicode,colorlinks,bookmarksnumbered]{hyperref}
+\usepackage{accsupp}
+\definecolor{ink}{HTML}{172434}
+\definecolor{accent}{HTML}{175695}
+\definecolor{muted}{HTML}{475569}
+\newcommand{\PaperTitle}{When Does a Passing Circuit Stay Valid?}
+\newcommand{\PaperSubtitle}{A Survey and Empirical Reanalysis of LLM Agents for Circuit Design}
+\newcommand{\PaperAuthor}{Haiyan Qin}
+\newcommand{\Affiliation}{Beihang University}
+\newcommand{\PaperEmail}{haiyanq@buaa.edu.cn}
+\hypersetup{pdftitle={\PaperTitle\space\PaperSubtitle},pdfauthor={\PaperAuthor},
+ pdfsubject={Electronic design automation, hardware verification and evaluation of circuit design agents},
+ pdfkeywords={large language models, RTL, analog layout, EDA, evaluation},
+ linkcolor=accent,citecolor=accent,urlcolor=accent,pdfstartview=FitH}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted}LLM Agents for Digital and Analog Circuit Design}
+\fancyhead[R]{\small\sffamily\color{muted}\PaperAuthor}
+\fancyfoot[C]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{.25pt}
+\captionsetup{font=small,labelfont=bf,labelsep=period}
+\captionsetup[table]{position=top}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{4pt}
+\setlength{\bibsep}{1.3pt plus .2pt}
+\renewcommand{\bibfont}{\fontsize{9.75}{11.5}\selectfont\raggedright\interlinepenalty=10000}
+\setlength{\emergencystretch}{1.8em}
+\setlength{\textfloatsep}{14pt plus 2pt minus 2pt}
+\setlength{\parindent}{1.15em}
+\setcounter{tocdepth}{2}
+\raggedbottom
+\clubpenalty=8000
+\widowpenalty=8000
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\sffamily\bfseries\color{ink}\fontsize{21}{25}\selectfont\PaperTitle\par}
+\vspace{5pt}
+{\sffamily\color{ink}\fontsize{13.5}{16.5}\selectfont\PaperSubtitle\par}
+\vspace{12pt}
+{\large\PaperAuthor\par}
+\vspace{2pt}
+\Affiliation\quad$\cdot$\quad\href{mailto:\PaperEmail}{\texttt{\PaperEmail}}
+\end{center}
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+\begin{center}
+\small\sffamily
+\hyperref[sec:time]{Scope}\quad$\cdot$\quad\hyperref[sec:taxonomy]{Systems}\quad$\cdot$\quad\hyperref[sec:verify]{Verification}\quad$\cdot$\quad\hyperref[sec:search]{Search}\quad$\cdot$\quad\hyperref[sec:phys]{Physical design}\\[3pt]
+\hyperref[sec:reanalysis]{Reanalysis}\quad$\cdot$\quad\hyperref[sec:budget]{Deadlines}\quad$\cdot$\quad\hyperref[sec:outlook]{Open questions}\quad$\cdot$\quad\hyperref[app:audit]{Appendices}\quad$\cdot$\quad\href{https://github.com/qhy991/Awesome-LLM-Circuit-Agent}{Paper collection}
+\end{center}
+\input{introduction}
+\input{chronology}
+\input{taxonomy}
+\input{design}
+\input{physical}
+\input{evaluation}
+\input{horizons}
+\input{outlook}
+\appendix
+\input{audit}
+\input{extension}
+\clearpage
+\phantomsection\pdfbookmark[1]{References}{references}
+\bibliographystyle{unsrt}
+\bibliography{references}
+\end{document}

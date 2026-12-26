@@ -1,0 +1,27 @@
+track,first_submitted,name,arxiv_id
+Digital design,2023-05-23,ChipGPT,2305.14019v4
+Digital design,2023-11-08,AutoChip,2311.04887v2
+Verification,2023-08-10,RTLLM,2308.05345v3
+Verification,2023-09-14,VerilogEval,2309.07544v2
+Digital design,2024-11-01,Blocklove et al.,2411.11856v3
+Digital design,2024-12-10,MAGE,2412.07822v1
+Analog design,2024-05-23,AnalogCoder,2405.14918v2
+Analog design,2024-06-07,LLANA,2406.05250v3
+Digital design,2025-03-30,VFlow,2504.03723v2
+Digital design,2025-08-21,ASIC-Agent,2508.15940v1
+Verification,2025-11-19,TB or Not TB,2511.15767v1
+Verification,2025-12-23,NotSoTiny,2512.20823v1
+Analog design,2025-07-14,AnalogTester,2507.09965v1
+Analog design,2025-08-04,AnalogCoder-Pro,2508.02518v2
+Digital design,2026-02-25,FormalRTL,2603.08738v1
+Digital design,2026-06-03,RTLScout,2606.06530v3
+Verification,2026-03-03,SpecLoop,2603.02895v1
+Verification,2026-03-26,UCAgent,2603.25768v1
+Analog design,2026-03-25,AnalogAgent,2603.23910v1
+Analog design,2026-04-08,Sizing functions,2604.07387v4
+Digital design,2026-07-20,PicoRV32 study,2607.17528v3
+Digital design,2026-12-24,DeRTL,2612.40697v1
+Verification,2026-08-12,GateTruth,2608.12635v1
+Verification,2026-12-13,SILICONBENCH,2612.20526v1
+Analog design,2026-09-27,Analog Design Bench,2609.33356v2
+Analog design,2026-12-15,AMS-LayoutBench,2612.24915v1

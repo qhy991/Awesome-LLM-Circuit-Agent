@@ -1,0 +1,84 @@
+\section{When does a longer deadline change the answer?}\label{sec:budget}
+
+A team choosing a circuit design agent must decide both which tools to give it and how long to let it run. A two-hour evaluation might favor a system that reaches a workable topology quickly. At six hours a slower search might deliver a better result. We compare the latest scores recorded at two cutoffs on the same task list. The circuit itself can change between cutoffs. A pass at one deadline need not survive to the next.
+
+Consider the sampling-feedback amplifier in task 33~\cite[Fig.~6]{adb}. One run of GPT-5.6 Sol in Kimi Code first passed at 181.9 minutes. The agent could not see that verdict. It continued editing and submitted at 265 minutes with output noise of $317.7\,\mu$V against a $300\,\mu$V limit. The comparator in Section~\ref{sec:intro} failed when the evaluator changed the test. Here the agent changed the circuit while the criterion stayed fixed. This run failed at two hours as well, so comparing just the two deadlines would miss the intervening success.
+
+\subsection{Reconstructing the two deadlines}
+
+Long-Horizon Analog Design Bench evaluates 27 configurations on 50 transistor-level tasks with three attempts per task in its main experiment. The best configuration passed 148 of 150 attempts at two hours~\cite{adb}. With only two further successes possible for that configuration, the value of more time cannot be extrapolated from other models. We use the separate six-hour study, whose Figure~4 gives the pass rates at two hours and six hours for selected configurations. Table~\ref{tab:budget} compares the effects of changing the model, reasoning effort or harness. We reconstructed the counts in Table~\ref{tab:deadlines} using the unique-count rule in Appendix~\ref{app:systems}.
+
+\begin{table}[ht]
+\caption{Deadline comparisons reconstructed from Figure~4a--c of Long-Horizon Analog Design Bench~\cite{adb}. Each panel covers the same 50 tasks but has its own configuration set. Ranges are the smallest and largest pass counts across five configurations. Loss counts six-hour passes forgone by choosing a two-hour leader. Each pair tied at either endpoint is set aside once.}
+\label{tab:budget}
+\small\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Varied factor & Attempts & 2 hours & 6 hours & Flips / untied & Ties & Loss\\
+\midrule
+Model configuration &150&12--102&42--123&0/10&0&0/150\\
+Reasoning effort &50&4--36&4--41&0/10&0&0/50\\
+Agent harness &50&28--36&40--43&4/7&3&0--2/50\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The model comparison averages three attempts per task. Each of its five configurations gained between 14 and 20 percentage points. Changing the reasoning effort for GPT-5.6 Sol in Codex yields a different pattern. With one attempt per task, the two highest settings gained five and three passes. The remaining three gained none. Under the lowest setting, every run still unsuccessful at six hours had made its final circuit revision within the first hour~\cite{adb}. Neither comparison changed the ordering of the five settings.
+
+\subsection{A narrower spread can hide reversals}
+
+A harness is the software environment that manages the model's interaction with files and tools. With GPT-5.6 Sol at the same maximum effort and one attempt per task, the gap between the highest and lowest counts across five harnesses fell from eight tasks to three. The individual comparisons in Figure~\ref{fig:horizons} show why a smaller spread does not imply a more stable choice.
+
+\begin{figure}[tb]
+\centering
+\BeginAccSupp{method=pdfstringdef,unicode,Alt={Kimi Code moves from 28 to 43 passes while Codex moves from 36 to 41. At least 15 tasks changed from fail to pass under Kimi Code, versus at most 14 under Codex.}}
+\includegraphics[width=\linewidth]{figures/horizons.pdf}
+\EndAccSupp{}
+\caption{Deadline sensitivity for five harnesses running GPT-5.6 Sol on 50 tasks. Panel (a) orders configurations by pass count, breaking visual ties by the other endpoint. Panel (b) gives feasible counts of newly passing tasks, in the order at six hours. These are deterministic bounds, not confidence intervals. Derived from Figure~4c of the source study~\cite{adb}.}
+\label{fig:horizons}
+\end{figure}
+
+Pi and Codex shared first place at two hours. At six hours Pi shared first place with Kimi Code, which had ranked last. An engineer who chose Pi at the first deadline would still have a joint leader. An engineer who chose Codex by the same rule would finish two tasks behind. Among the seven pairs with no ties at either endpoint, Kimi Code overtook Codex, MCode and OpenCode. MCode also overtook OpenCode. The first three reversals survive removal of any one common task by~\eqref{eq:delete}. The fourth ends with a one-task gap and lacks that guarantee.
+
+\paragraph{Net gains and newly passing tasks.}
+If a harness passes $x$ of $N$ tasks at two hours and $y$ at six, how many individual tasks changed from fail to pass? Write $G$ for that count and $L$ for the count moving in the opposite direction. The net change is $y-x=G-L$. A new pass must come from an early failure and end in a late pass, so
+\begin{equation}
+  \max(0,y-x)\leq G\leq\min(N-x,y).
+  \label{eq:gains}
+\end{equation}
+Both endpoints are attainable given only these margins. Maximum overlap between the pass sets gives the lower bound. Filling late passes from early failures first gives the upper bound.
+
+Applying~\eqref{eq:gains} gives $[15,22]$ newly passing tasks for Kimi Code and $[5,14]$ for Codex. Even under the most favorable allocation of unknown task identities to Codex, Kimi Code gained more newly passing tasks. This result identifies a difference in transitions without identifying the tasks themselves. A net gain of 15 still allows as many as seven early passes to be lost. The experiment uses a single run per task and harness. These are properties of those scored attempts, with no claim of superiority on a fresh run.
+
+\paragraph{What the clock measures.}
+The source curves track the latest scored revision, carrying its score forward while later revisions await replay. Across the six-hour export the authors report 83,388 scored revisions and 13,041 pending revisions. Among 990 identity-audited trajectories with complete scores, 15 runs on 12 tasks passed at an earlier checkpoint and delivered a changed circuit that failed~\cite[Appendix, checkpoint records]{adb}. This subset documents a mechanism for regression. It does not identify the number of regressions between our two deadlines. Our bounds concern the reported scores, which may lag behind the most recent edits.
+
+\paragraph{Which tasks and which verifier?}
+Six configurations each made one pilot attempt per candidate task. The authors removed all tasks solved by six and all but one solved by five~\cite[Appendix, limits of the evidence]{adb}. These configurations also entered the evaluation. The filter can make the retained suite particularly difficult for them. Reading a score at two hours on a six-hour run also differs from telling the agent to finish at two hours.
+
+Task 5 changed its area accounting for resistors and the treatment of a capacitor exactly at the 100\,nF boundary. Only ten checkpoints identical to rescored submissions received updated verdicts. Other checkpoints retained earlier scores~\cite[Appendix~C]{adb}. The three reversals certified by~\eqref{eq:delete} in the harness panel therefore persist even if we omit task 5. Deleting one task cannot correct for missing replays on others.
+
+\subsection{Does guidance save time or raise final performance?}
+
+A topology blueprint fixes the device types and connections while leaving numerical choices such as dimensions and bias ratios to the optimizer. The effect of supplying one is a comparison of two search spaces. Table~\ref{tab:guide} computes the excess number of passes over the matching no-guidance baseline at each deadline.
+
+\begin{table}[ht]
+\caption{Added passes under guidance, from Long-Horizon Analog Design Bench Figure~4d--f~\cite{adb}. Each entry compares two cohorts at the same deadline. Gains are differences in totals and need not identify individual repairs.}
+\label{tab:guide}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Guidance and model & Attempts per arm & Gain at 2 h & Gain at 6 h\\
+\midrule
+Held-out handbook, DeepSeek V4 Pro &60&$+7$&$0$\\
+Workflow, DeepSeek V4 Pro &60&$+4$&$+1$\\
+Diagnostic tree, DeepSeek V4 Pro &60&$+3$&$+2$\\
+Topology blueprint, DeepSeek V4 Pro &150&$+43$&$+27$\\
+Topology blueprint, GPT-5.6 Sol &150&$+15$&$+1$\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+On the 20 held-out tasks, the handbook led 20 to 13 after two hours, but both cohorts reached 28 passes at six hours. On the full 50-task suite, GPT-5.6 Sol with a blueprint led 117 to 102 at two hours and 124 to 123 at six. DeepSeek V4 Pro retained a larger advantage, reaching 117 versus 90 at six hours. These endpoint differences are consistent with an early benefit from avoiding topology search. They do not establish how many minutes the blueprint saved on any one circuit. That requires paired times to the first qualifying solution and explicit treatment of unfinished runs.
+
+The full-suite general guidance in the source's panel (e) reuses information from the evaluated tasks. The four documents changed the six-hour count by $-10,-9,+3,0$ relative to 90 passes. The held-out documents in panel (d) were derived from the first 30 tasks and evaluated on the remaining 20. Neither comparison establishes transfer to arbitrary new topology families. Several panels also reuse a baseline, so their denominators must remain separate.

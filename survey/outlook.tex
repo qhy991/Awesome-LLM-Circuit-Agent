@@ -1,0 +1,111 @@
+\subsection{Finding, preserving and selecting a solution}
+
+IC-Atlas reports the first qualifying checkpoint at a median of 15.8\% of total CPU work for digital runs and 19.7\% for analog runs, conditional on reaching a qualifying checkpoint. Median best-to-first qualified quality ratios were 1.50 and 3.27, respectively~\cite[Fig.~6]{atlas}. These statistics describe the trajectories that reached feasibility. They say little about when a run selected at random will succeed. Further search can also lose value. Among runs with both a qualified history and a qualified final design, 10.1\% of digital and 7.9\% of analog runs delivered raw quality more than 5\% below their historical best~\cite[Fig.~8d]{atlas}.
+
+A protocol for analyzing this effect should define the historical set explicitly. For run $u$, let $\mathcal{X}_u$ contain all distinct saved candidates \emph{including the delivered version} $x_u^*$. Freeze the selection, then apply the same independent check $V$ to all candidates. Define $H_u$ to mean that some $x\in\mathcal{X}_u$ passes and $D_u$ to mean that $x_u^*$ passes. Because $D_u$ implies $H_u$,
+\begin{equation}
+                 \Pr(D)=\Pr(H)\Pr(D\mid H),\quad \Pr(H)>0 .
+                 \label{eq:selection}
+\end{equation}
+Here the probabilities can be empirical fractions over a specified set of complete runs. The first factor measures finding a qualifying design. The second measures delivering one once found. IC-Atlas grades the final submission independently of checkpoint registration. Its historical aggregates cannot simply be substituted for $H$ in~\eqref{eq:selection}.
+
+If only the final design is archived, one can evaluate delivery but cannot diagnose the search. If archived candidates lack necessary evaluations, an unobserved outcome can leave $H$ unknown. If the historical label comes from the agent's own tests and the delivery label comes from a hidden suite, a discrepancy may instead reflect a weak checker. These are reasons to preserve both the search-time observation and an independent replay.
+
+\section{Open questions and experimental design}\label{sec:outlook}
+
+\paragraph{Measure the value of information.}
+Consider a team deciding whether to show the agent post-route timing after each edit. Start two procedures from the same designs with the same model, timing requirements and allowed actions. Run the same analysis on each side, exposing post-route setup and hold reports in only one arm. Keep the number of edits fixed. Log the input actually seen by the model and prevent the hidden report from reappearing in shared summaries. Evaluate both final selections against the same independent suite. This contrast asks whether the more precise information helps per decision.
+
+\paragraph{Measure the value of waiting separately.}
+Repeat the comparison with the same elapsed-time budget. Allow the procedure using fast estimates to spend the time it saves on other candidates. Report the first qualifying time, the quality of the best feasible checkpoint, the final submission and the fraction of runs with no qualifying candidate by the deadline. A more informative report can improve each decision and still reduce the number of successful deliveries before a deadline. Report CPU work, simulator calls, parallel workers and human interventions alongside wall time.
+
+\paragraph{Choose the unit of generalization.}
+For digital tasks, group variants from the same repository. For analog tasks, keep closely related topologies and parameterizations together. Report paired outcomes on shared starting points. If per-task records are available, resample tasks or shared source groups, retaining both procedures and their repeats within a resampled group. Multiple seeds on one chip measure repeatability on that chip. Transfer to another chip needs a different experimental unit.
+
+\paragraph{Uncertainty and identifiability.}
+Reported totals identify the observed leader sets when every count can be recovered. They can also bound the effect of deleting a task (Section~\ref{sec:bound}). They cannot recover which tasks two systems both passed. The one-pass lead of Fable over Sol on the source tasks in Section~\ref{sec:transfer} illustrates the difference. We know which system the rule selects on those tasks. We cannot infer the frequency of the same choice under repeated sampling from that margin. Save matched task identifiers, repeats and routing seeds separately to distinguish task variation from repeated search and tool variation.
+
+\paragraph{Limits of this synthesis.}
+The temporal counts inherit the scope of a curated collection, including its emphasis on recent preprints and changing coverage of related topics. We did not apply a uniform prospective search to all years. The nested comparisons favor recent preprints with recoverable counts. The five main studies first appeared between 12 November and 18 December 2026. The summary statistics cannot recover the identity of failed tasks or identify causal effects of additional feedback. The physical examples range from open process models to reported tape-outs. No pooled estimate of manufacturing readiness follows from them.
+
+\subsection{Experiments that distinguish competing explanations}
+
+Table~\ref{tab:agenda} pairs each question with a controlled change and a measurable outcome. Several experiments can use the same saved histories, provided the evaluator records which observations each decision maker could see.
+
+\begin{table}[ht]
+\caption{Research questions motivated by observed failures. Each experiment compares paired runs or replays. The last column gives the proposed outcome.}
+\label{tab:agenda}
+\small
+\begin{tabularx}{\linewidth}{@{}P{.24\linewidth}LP{.27\linewidth}@{}}
+\toprule
+Question & What to change and what to hold fixed & What to measure\\
+\midrule
+Can a verifier guide stopping? & Add a margin or counterexample to a binary verdict. Freeze the hidden suite and stopping budget. & False acceptances and unnecessary rejections per task\\
+Which tool call pays for itself? & Compare an adaptive choice of simulation fidelity with a fixed schedule at equal cost. & Accepted designs per hour and time to first pass\\
+Can a repair change intent? & Permit or lock constraint edits on identical netlists. Replay against the original mode. & Cleared diagnostics that violate the reference\\
+Can a late failure guide an early edit? & Return path attribution or just slack. Keep placement seeds and edit sets fixed. & Setup repairs that also preserve hold and behavior\\
+Does memory transfer? & Freeze a library before holding out a source repository or topology family. Compare retrieval with a blank library. & Paired gains and losses on unseen families\\
+Can selection preserve a solution? & Replay multiple selectors over identical histories without exposing hidden verdicts. & Fraction of feasible runs delivering a valid candidate\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+A controller can lower false acceptance by refusing every candidate. Report refusals, timeouts and failed tool invocations against all assigned tasks, then report failures among deliveries. For an analog circuit, preserve the signed margins and perturbation draws as well. That record distinguishes a near miss from an unavailable measurement.
+
+\FloatBarrier
+\subsection{A longitudinal evaluation that separates agents from tools}
+
+A future comparison across model generations should keep a stable set of designs and a separate set of newly contributed tasks. The stable set tests for regressions under an unchanged contract. The new tasks test whether progress extends beyond widely circulated examples. Both sets need saved reference outputs and versioned test environments. Reporting only the changing test pool would mix changes in task difficulty with changes in the agent.
+
+\begin{table}[ht]
+\caption{A proposed two-release experiment. Each cell is a pass fraction on the same frozen tasks, with identical budgets and one external verifier. No cell is an experimental result of this survey.}
+\label{tab:release}
+\centering\small
+\begin{tabular}{@{}lcc@{}}
+\toprule
+& Original design tools & Updated design tools\\
+\midrule
+Original agent & $p_{00}$ & $p_{01}$\\
+Updated agent & $p_{10}$ & $p_{11}$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:release} separates the effect of an agent update under the original tools, $p_{10}-p_{00}$, from the effect of updating the tools under the original agent, $p_{01}-p_{00}$. The interaction $(p_{11}-p_{01})-(p_{10}-p_{00})$ asks whether the agent gains more with the newer tools. If a tool change makes an old command unavailable, report the interface failure and any adaptation separately. A new verifier creates a different comparison. In that case, regrade the archived submissions with both verifiers before attributing any change to better design.
+
+\subsection{What should a benchmark release?}
+
+For comparisons like ours, the five exclusion reasons in Figure~\ref{fig:screen} suggest concrete reporting choices. Include a baseline and stage outcomes when claiming a selection advantage (35 cases). For checks that need not be nested, publish joint outcomes (22). Link each verdict to a task and frozen submission (20). Give exact denominators, failures and timeouts (8). Distinguish candidate, attempt and delivered artifact (7). A study with a different objective may require different evidence. Table~\ref{tab:records} describes what would make each decision auditable.
+
+\begin{table}[ht]
+\caption{Records needed to distinguish a poor search, a poor choice and a weak test. These are proposed reporting requirements. A missing check leaves the corresponding property unresolved.}
+\label{tab:records}
+\small
+\begin{tabularx}{\linewidth}{@{}P{.20\linewidth}LL@{}}
+\toprule
+Unit & Preserve & What the record can establish\\
+\midrule
+Task and run & Task family, initial files, allowed changes, model, tools, seed and resource caps & Whether two methods faced the same problem and budget\\
+Design revision & Parent revision, artifact identifier, tool result and exact feedback returned & Which edit first changed a property and whether the agent could observe it\\
+Selection & Submission identifier, time, selector and saved alternatives & Whether a qualifying candidate was discarded\\
+Independent check & Tested revision, environment, conditions, verdict and margin & Whether a later failure reflects a different artifact or a different test\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Replaying the comparator failure requires the layout, device models, testbench and mismatch draw. Explaining the agent's choice also requires the tests it saw and the alternatives it saved.
+
+\section{Conclusion}\label{sec:conclusion}
+
+Feedback can help an agent find a defect and still leave the recipient uncertain about the design. A clock repair can clear a warning by changing the intended mode. A comparator can pass the agent's tests and fail under local mismatch. The first case calls for a protected specification. The second calls for a check under conditions the agent did not try.
+
+The usefulness of a diagnostic depends on what the controller can change. Waveform tracing helped both planners in VerilogCoder by different amounts. Across 384 matched AIChipBench attempts, switching from output-only to full-state feedback gained 169 passes and lost 18, a net gain of 151. In AnalogTriage the additional passes came with thousands of extra checker calls. An engineer comparing these mechanisms needs the cost and the failures in both directions.
+
+For an engineer choosing an agent, the distribution of lost passes matters more than the total. A stricter condition reduced reported passes in 19 of 20 comparisons. Every initial leader remained optimal in 14, tie breaking mattered in five and only IC-Atlas digital lost all initial leaders. Its selection loss is at least four passes in 46 after any one task is deleted. In AMS-LayoutBench, the count fell from 77 to 39 without changing a single rank.
+
+The tasks used to select an agent also shape the outcome. In AIChipBench, public and final leaders agreed within each decoder architecture after pooling all available starting points. When we chose an agent using the other architectures, either criterion cost ten passes in 48 attempts on Gemma. For a team interested only in adapting an existing scaffold, matching the source tasks to that goal reversed the relative advantage of the two criteria. A useful comparison therefore specifies both the selection tasks and the work the chosen agent will face.
+
+To evaluate a longer search, save the alternatives, the observations used to choose among them and the delivered version. Replaying a common verifier on these records separates failure to find a solution from failure to deliver one.
+
+\paragraph{Data and tools.}
+The dated sample comes from the pinned collection~\cite{repo}. The source archive provides data and offline scripts in \texttt{anc/}. OpenAI Codex assisted with retrieval, drafting, translation, analysis scripts, figures and typesetting. All experimental results come from the cited studies.

@@ -1,0 +1,78 @@
+\clearpage
+\section{Sensitivity to the choice of study and comparison}\label{app:extension}
+
+\subsection{What survives a change of endpoint?}
+
+We returned to the result tables identified in the 13 screening records. We kept each task set separate, included agent configurations with recoverable counts and removed duplicate rows. Table~\ref{tab:extension} covers 52 system rows in 14 comparisons because VeriRefine reports two benchmarks. The selection is retrospective. We call these the index comparisons to distinguish them from other experiments in the same papers. They do not replace the six comparisons in Table~\ref{tab:main}.
+
+\begin{table}[!htbp]
+\caption{Extension by endpoint. Sample gives systems, tasks and repeats. $R$ divides the final count by the initial count within a row. A dash means there are no untied pairs. Certified counts reversals satisfying the single-task deletion bound in~\eqref{eq:delete}. Loss is per system. R and H after VeriRefine denote RTLLM v2 and VerilogEval-Human v2.}
+\label{tab:extension}
+\small
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Study & Sample & Final / early & $R$ & Flips & Ties & Certified & Loss\\
+\midrule
+VeriMA~\cite{ft027} & $5\times 50\times 1$ & 212/230 & 92.17\% & 0/4 & 6 & 0 & 0/50 \\
+Veri-Sure~\cite{ft067} & $18\times 209\times 1$ & 2389/3516 & 67.95\% & 22/145 & 8 & 14 & 0--32/209 \\
+BM12~\cite{ft096} & $3\times 50\times 3$ & 233/317 & 73.50\% & 0/3 & 0 & 0 & 0/150 \\
+AutoVeriFix+~\cite{ft143} & $2\times 50\times 10$ & 635/838 & 75.78\% & 0/1 & 0 & 0 & 0/500 \\
+LocalV~\cite{ft200} & $3\times 60\times 1$ & 48/81 & 59.26\% & 0/3 & 0 & 0 & 0/60 \\
+VeriPower~\cite{ft009} & $2\times 3\times 1$ & 2/4 & 50.00\% & --- & 1 & 0 & 0--2/3 \\
+HINT~\cite{ft082} & $2\times 5\times 1$ & 10/10 & 100.00\% & --- & 1 & 0 & 0/5 \\
+VeriRefine R~\cite{ft098} & $2\times 50\times 1$ & 88/92 & 95.65\% & 0/1 & 0 & 0 & 0/50 \\
+VeriRefine H~\cite{ft098} & $2\times 156\times 1$ & 304/308 & 98.70\% & 0/1 & 0 & 0 & 0/156 \\
+CASCoDe~\cite{ft058} & $3\times 5\times 1$ & 14/15 & 93.33\% & --- & 3 & 0 & 0--1/5 \\
+VLM-CAD~\cite{ft075} & $2\times 12\times 5$ & 16/64 & 25.00\% & 0/1 & 0 & 0 & 0/60 \\
+RTLREX~\cite{ft048} & $2\times 100\times 1$ & 154/181 & 85.08\% & 0/1 & 0 & 0 & 0/100 \\
+HLS testbench~\cite{ft106} & $4\times 107\times 1$ & 362/419 & 86.40\% & 0/3 & 3 & 0 & 0--9/107 \\
+DUET~\cite{ft150} & $2\times 10\times 1$ & 9/10 & 90.00\% & 0/1 & 0 & 0 & 0/10 \\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+The first five rows move from syntax or compilation to functional tests. The next four add engineering requirements or synthesis to a functional or contractual pass. CASCoDe adds electrical criteria after layout checks. VLM-CAD tightens analog specifications. RTLREX requires a high-level representation in addition to valid equivalent RTL. The last two rows evaluate testbenches and proof outcomes. These checks vary in what they establish. In particular, an agent can see the golden testbench in Veri-Sure~\cite[Sec.~5.1]{ft067}.
+
+Thirteen rows lose passes. Nine have a unique winner at both stages. Five have an initial tie for first place. In four of these, the choice among the leaders changes the final count. Three rows have no strictly ordered pair at both endpoints. HINT saturates both checks. In VeriPower, each system passes two of three functional tests at the project level. The control then qualifies on neither project, while the plugin configuration qualifies on both~\cite[Table~2]{ft009}. The two partial scores on the third project do not count as passes.
+
+In the analog studies, VLM-CAD and its comparator retain $8/34$ early passes under specification A and $8/30$ under B. Both have five attempts per task but unequal internal optimization budgets. In CASCoDe, omitting the one circuit with an electrical failure leaves $12/12$. The two comparisons measure different requirements.
+
+\FloatBarrier
+\subsection{Which findings depend on the comparison?}
+
+Table~\ref{tab:extchecks} shows how the results for the 13 additional studies change when we vary the inclusion criteria or choose a different experiment within a paper.
+
+\begin{table}[!htbp]
+\caption{Changes to the comparison set. Drop counts declines in reported passes, Flip any strict reversal, Switch disjoint leader sets and Tie an initial tie with both a loss and an optimal choice. Alternatives replace original rows.}
+\label{tab:extchecks}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Selection & Papers & Rows & Drop & Flip & Switch & Tie\\
+\midrule
+Original reference comparisons & 5 & 6 & 6 & 3 & 1 & 1\\
+Extension & 13 & 14 & 13 & 1 & 0 & 4\\
+Omit AutoVeriFix+ and DUET & 11 & 12 & 11 & 1 & 0 & 4\\
+Omit both verification artifacts & 11 & 12 & 11 & 1 & 0 & 3\\
+Direct counts or statuses only & 7 & 8 & 7 & 0 & 0 & 2\\
+Omit Veri-Sure & 12 & 13 & 12 & 0 & 0 & 3\\
+Replace VeriMA by its contract experiment & 13 & 14 & 13 & 2 & 1 & 4\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\paragraph{Sensitivity of Table~\ref{tab:choices}.}
+Omitting the rounded clock results gives $(13,5,1)$. Excluding the three comparisons in which all systems tie initially gives $(13,3,1)$. Either substituting the VeriMA experiment below or including Novara in AnalogLayoutWorld gives $(13,5,2)$. Each change alone creates a second comparison with disjoint leader sets.
+
+\paragraph{Remove one paper at a time.}
+We remove both VeriRefine benchmarks together. Across 13 deletions from the extension, 11--13 comparisons lose passes, three or four depend on tie breaking and none loses all initial leaders. Only deleting Veri-Sure eliminates strict reversals. It supplies 145 of 164 untied pairs and uses the same golden testbench for feedback and acceptance~\cite[Sec.~5.1]{ft067}. Restricting it to GPT-5.2 leaves two reversals among three untied pairs. Neither clears the deletion bound. The largest tie loss remains 32 of 209.
+
+\paragraph{Hold systems fixed.}
+Veri-Sure retains $777/900$ passes on easy tasks, $1092/1546$ on medium and $520/1070$ on hard tasks. Both VeriRefine and VerilogCoder lose two passes per benchmark. At synthesis, VeriRefine leads $45$ to $43$ on RTLLM and VerilogCoder leads $153$ to $151$ on Human. Pooling hides both leads at $200$ initial and $196$ final passes each.
+
+\paragraph{Change the experiment.}
+On 60 RealBench tasks with DeepSeek-V4-Flash, the VeriMA Toolkit passes 50 syntax and 19 functional checks with the interface contract in the prompt and 49 and 21 with it disabled~\cite[Table~4 and App.~C]{ft027}. Choosing by syntax costs two passes. A one-task deletion can erase the initial margin. One rerun cannot isolate a prompt effect.
+
+\paragraph{Check the reporting assumptions.}
+Only two feedback rows in AutoVeriFix+ Table~III give compatible pass@1 pairs for 500 outputs. The trace-aware syntax rate of 92.9\% has no integer solution~\cite{ft143}. DUET counts final proof status per plan item, and properties can change~\cite{ft150}. Excluding the three explicitly discussed revisions leaves seven non-vacuous passes among seven proofs. In LocalV, allowing truncation admits MAGE at 37 syntax and 13 functional passes~\cite[Table~3]{ft200}. It adds one reversal below the leader. The supplement gives the block counts.

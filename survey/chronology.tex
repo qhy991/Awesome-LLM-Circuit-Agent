@@ -1,0 +1,114 @@
+\section{Scope, study selection and historical context}\label{sec:time}
+
+\subsection{Two sources of evidence}
+
+We call a system a \emph{circuit design agent} when a language model can use an external observation to choose a subsequent design or verification action. A generator whose samples are ranked once by a fixed script provides a useful baseline. A controller that reads a failing trace and chooses whether to rewrite a module, strengthen a test or spend another simulation has agency under this definition. One model can perform several such roles.
+
+We use a scoping review to connect this definition to a wider body of work. The \emph{dated collection} measures how the mix of material in one public reading list changed across first-submission cohorts. It includes benchmarks, non-agent methods and background papers. The \emph{technical synthesis} selects studies for which we can identify the task, allowed edits, observations and acceptance conditions. It includes additional papers found outside that collection. A paper selected for discussion need not contribute to the dated count. This separation matters because our supplemental search deliberately emphasizes recent work.
+
+\paragraph{Dated collection.}
+The 266 rows in revision \texttt{6dc44f6} of \emph{Awesome-LLM-Circuit-Agent}~\cite{repo} refer to 265 distinct sources. We corrected two misdirected links, set aside one unresolved link and excluded 33 sources without comparable arXiv dates. The 231 remaining records span 22 May 2023 to 10 December 2026. We use the first submission date, even where a later version informed our reading. Appendix~\ref{app:audit} examines the effects of revisions and retrospective collection.
+
+\paragraph{Technical synthesis.}
+We searched through 26 December 2026. The December lists for \texttt{cs.AR}, \texttt{cs.AI}, \texttt{cs.LG}, \texttt{cs.SE} and \texttt{eess.SY} contained 10,757 distinct arXiv identifiers. Of 65 title matches, six were already in the collection. Thirteen targeted additions brought the initial ledger to 337 records. A follow-up search for agents tested on frozen RTL after public feedback identified AIChipBench~\cite{aichip}. This brought the ledger to 338 without changing the dated collection. We traced six earlier studies separately. We kept this inventory fixed when checking coverage against other surveys and publication venues.
+
+We revisited all 338 records by title or source description, matching 303 to version-specific abstract metadata. We cite 82 of these records, including 53 in the dated collection. We also cite the repository, six historical works, three studies traced through a survey and four further studies from venue searches, for 96 references in all. The inventory includes resources and non-agent methods. Its composition cannot estimate the prevalence of a technique in the field.
+
+\paragraph{Different criteria for methods and counts.}
+A diagnostic method can be informative even if its paper reports only a final pass rate. Tracing the generation and repair sections of Liu et al.~\cite{liu} led us to RTLFixer, VeriAssist and VerilogCoder~\cite{rtlfixer,veriassist,verilogcoder}. The venue search in Appendix~\ref{app:audit} also found RTLFixer. We examined four further cases of feedback in generated scripts, interactive layout, sizing and testbench repair~\cite{chateda,layoutcopilot,adollm,correctbench}. None changes the dated sample or the quantitative comparisons.
+
+\paragraph{Which results support a quantitative comparison?}
+We first identify the submitted artifact and the system that produced it. To compare cumulative checks, each system must face the same task set with the same number of attempts, both checks must refer to the same submission, and the final pass must imply the earlier pass. We require counts or percentages with a unique integer reconstruction. We keep one comparison of published means explicitly separate from count-based retention. Table~\ref{tab:selection} illustrates other uses of evidence.
+
+We retain six reference comparisons from five studies to make our choice of endpoints open to inspection. We then vary the endpoint within AIChipBench~\cite{aichip}. Its cross-architecture experiment also meets the cumulative criterion. Its feedback intervention changes the information available during search, and its routing experiment replaces one performance estimate with another. We analyze each experiment on its own terms. This retrospective choice of examples does not enumerate all eligible studies.
+
+\begin{figure}[ht]
+\centering\small
+\setlength{\fboxsep}{5pt}
+\fcolorbox{accent}{accent!4}{\parbox{.94\linewidth}{\centering
+\textbf{338 records}\quad 265 repository sources $+$ 59 new title hits $+$ 13 targeted $+$ 1 follow-up\\[3pt]
+69 initially cited \quad 61 outside scope \quad \textbf{207 for follow-up} \quad 1 unresolved}}\\[2pt]
+$\downarrow$ \quad Set aside one withdrawn version and one poster abstract\\[3pt]
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Runtime feedback & Eligible & Uncertain & Excluded & Total\\
+\midrule
+\textbf{Documented} & 13 & 15 & \textbf{92} & \textbf{120}\\
+Absent in the evaluated workflow & 0 & 0 & 78 & 78\\
+Unresolved & 0 & 3 & 4 & 7\\
+\midrule
+All follow-up reports screened & 13 & 18 & 174 & 205\\
+\bottomrule
+\end{tabular*}\\[3pt]
+$\downarrow$ \quad Primary reason for each of the \textbf{92} exclusions with documented feedback\\[3pt]
+\setlength{\unitlength}{4pt}
+\newcommand{\reasonrow}[2]{#1 & #2 & \textcolor{accent}{\rule{#2\unitlength}{4.5pt}}\\}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrl@{}}
+\toprule
+Reason & Reports & \begin{picture}(40,4)(0,-.4)
+\color{muted}\scriptsize
+\multiput(0,0)(10,0){5}{\line(0,1){.65}}
+\put(0,0){\line(1,0){40}}
+\put(0,2.1){\makebox(0,0){0}}\put(10,2.1){\makebox(0,0){10}}
+\put(20,2.1){\makebox(0,0){20}}\put(30,2.1){\makebox(0,0){30}}\put(40,2.1){\makebox(0,0){40}}
+\end{picture}\\
+\reasonrow{Missing comparator or second check}{35}
+\reasonrow{Checks need not be cumulative}{22}
+\reasonrow{Different tasks or unpaired submissions}{20}
+\reasonrow{Denominator or counts unresolved}{8}
+\reasonrow{Different unit of analysis}{7}
+\bottomrule
+\end{tabular*}
+\caption{From discovery to comparable evidence. Feedback status and eligibility answer different questions. The 13 studies added to the 69 initially cited records yield 82 citations from the inventory. The 120 reports with feedback belong to the follow-up subset only.}
+\label{fig:screen}
+\end{figure}
+
+\paragraph{What prevents quantitative comparison across circuit agents?}\label{sec:screening}
+Of the 205 follow-up reports we could screen, 120 document feedback that can change a subsequent action (Figure~\ref{fig:screen}). Thirteen meet our comparison criteria and 15 leave eligibility unresolved. Of the 92 excluded, 77 lack a comparator or second check, a cumulative relation, or a pairing on the same tasks and submissions. We assign one primary reason to each report. Several conditions can fail together.
+
+An intervention that changes the agent's feedback can legitimately produce two different circuits. It can tell us which procedure delivered more passing designs. It cannot tell us how a stricter check would have changed the ordering on a fixed set of submissions. The screen measures suitability for that particular question. The original reference studies and the separate analyses of AIChipBench and Long-Horizon Analog Design Bench~\cite{aichip,adb} lie outside this follow-up denominator. Appendix~\ref{app:audit} details the sampling and coding decisions.
+
+\begin{table}[ht]
+\caption{How the unit of observation determines the use of a study. The examples document selection decisions in a purposive review.}
+\label{tab:selection}
+\small
+\begin{tabularx}{\linewidth}{@{}P{.23\linewidth}LL@{}}
+\toprule
+Study & What can be compared & Use in this survey\\
+\midrule
+IC-Atlas~\cite{atlas} & Two checks on the same final design & Separate digital and analog comparisons\\
+AIChipBench~\cite{aichip} & Feedback and final checks by system & Compare systems within each feedback condition\\
+AnalogTriage~\cite{triage} & Copies of the same starting designs & Paired repairs produce different outputs\\
+BeyondDRC~\cite{beyonddrc} & Stress performance relative to humans & A relative shortfall need not violate a design limit\\
+Long-Horizon Analog Design Bench~\cite{adb} & Scores at two deadlines & Later checkpoints can replace earlier designs\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[tb]
+\centering
+\BeginAccSupp{method=pdfstringdef,unicode,Alt={Selected digital, verification and analog studies by first submission month. Early feedback for Verilog in 2023 coexists with later work on analog sizing, verification and physical evaluation.}}
+\includegraphics[width=\linewidth]{figures/milestones.pdf}
+\EndAccSupp{}
+\caption{Three parallel developments in 26 selected papers. Dates are first arXiv submissions, including studies outside the fixed repository subset. A dash means no example was selected for that cell. Row heights are categorical. Lines group examples by topic without asserting citation or priority.}
+\label{fig:milestones}
+\end{figure}
+
+\subsection{The expanding scope of the design task}
+
+Figure~\ref{fig:milestones} follows three parallel lines of development. We use the first public submission to date each example. A feature discussed below may have appeared in a later revision.
+
+\paragraph{2023. Making outputs executable.}
+ChatEDA illustrated how a generated script could adjust a clock period after a timing report~\cite{chateda}. Chip-Chat documented a collaborative design process, ChipGPT added candidate processing and selection, and VeriGen examined how domain-specific training affected Verilog generation~\cite{chipchat,chipgpt,verigen}. VerilogEval compared simulation behavior on 156 HDLBits tasks, while RTLLM separated syntax, functionality and design quality~\cite{verilogeval,rtllm}. AutoChip already returned compiler and simulation diagnostics to the model in November~\cite{autochip}. RTLFixer used compiler feedback and retrieved guidance to correct syntax~\cite{rtlfixer}. Both workflows could revisit an earlier answer. ChipNeMo also illustrates a parallel branch in which the desired output was an engineering answer, a script or an analysis of a bug report~\cite{chipnemo}. Each required a different notion of a correct response.
+
+\paragraph{2024. Choosing representations and observations.}
+LayoutCopilot returned proposed layouts to the designer for review and revision~\cite{layoutcopilot}. AnalogCoder generated executable circuit construction code and reused successful subcircuits~\cite{analogcoder}. LaMAGIC studied generation of topology from specifications~\cite{lamagic}. LLANA used a language model to constrain the search space for Bayesian optimization of analog layout~\cite{llana}. The three systems delegate different decisions to a learned model. A good constraint can improve the optimizer's sampling efficiency even if the model cannot draw a layout. VeriAssist generated a testbench along with RTL and used simulation to revise the design~\cite{veriassist}. VerilogCoder linked waveforms to code through an abstract syntax tree~\cite{verilogcoder}. In RTL, Blocklove et al.~\cite{feedback} compared iterative feedback against repeated generation, while MAGE sampled candidate designs and checked intermediate states~\cite{mage}. Together these studies made the location of the intervention a research variable.
+
+\paragraph{2025. Extending the optimization loop.}
+VFlow searched over graphs of model invocations. ORFS-agent explored implementation settings, and ASIC-Agent divided RTL generation, verification, hardening and integration among specialized roles~\cite{vflow,orfs,asicagent}. AnalogCoder-Pro connected waveforms and error reports to parameter search. AnalogTester addressed testbench construction, and AnalogSAGE organized experience across iterations~\cite{pro,analogtester,sage}. Verification also became an optimization target in its own right. TB or Not TB used simulation coverage to rank stimuli during training, and NotSoTiny built a renewable set of tasks from community hardware designs~\cite{tb,notso}. The resulting feedback could concern how thoroughly a design had been exercised as well as how it behaved.
+
+\paragraph{2026. Rechecking the handoff.}
+By March, UCAgent was tracking consistency between specifications, coverage and tests in a block-level workflow~\cite{ucagent}. In July, tool-interactive experiments on PicoRV32 documented failures at the boundary between an agent and commercial EDA commands~\cite{picorv}. September brought evaluations of hours-long analog design sessions~\cite{adb}. November and December brought studies of submitted layouts, local variation, and the behavior of tools written by agents~\cite{alw,atlas,ams,meta,tools}. These studies also exposed an asymmetry. Once an agent can choose its own diagnostics, its final log may reveal more about its search policy than about the suitability of its design for reuse.
+
+\paragraph{Continuity across the four years.}
+Consider the comparator in Section~\ref{sec:intro}. A topology generator can propose a differential pair. A sizing agent can adjust device dimensions. A layout agent can change matching geometry while preserving every netlist connection. A verifier can hold the resulting geometry fixed and perturb device parameters. Each decision changes the input to the next. A useful history of this field must therefore track which degrees of freedom each experiment grants and what the next evaluator can observe.

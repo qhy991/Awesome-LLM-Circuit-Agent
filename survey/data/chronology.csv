@@ -1,0 +1,232 @@
+arxiv_id,first_submitted,version_date,section,readme_rows,title
+2305.13243v2,2023-05-22,2023-11-14,Digital Circuit Design (RTL) / Code Generation & Synthesis / Retrieval and prompting,715,Chip-Chat: Challenges and Opportunities in Conversational Hardware Design
+2308.00708v1,2023-07-28,2023-07-28,Digital Circuit Design (RTL) / Code Generation & Synthesis / Training data and model reliability,705,VeriGen: A Large Language Model for Verilog Code Generation
+2308.05345v3,2023-08-10,2023-11-11,Datasets & Benchmarks / RTL generation and generalization,1044,RTLLM: An Open-Source Benchmark for Design RTL Generation with Large Language Model
+2309.07544v2,2023-09-14,2023-12-10,Datasets & Benchmarks / RTL generation and generalization,1045,VerilogEval: Evaluating Large Language Models for Verilog Code Generation
+2403.08193v1,2024-03-13,2024-03-13,Analog Circuit Design / Sizing & Optimization,984,Learning-driven Physically-aware Large-scale Circuit Gate Sizing
+2403.11202v2,2024-03-17,2024-07-10,Digital Circuit Design (RTL) / Code Generation & Synthesis / Training data and model reliability,704,Data is all you need: Finetuning LLMs for Chip Design via an Automated design-data augmentation framework
+2404.00477v3,2024-03-30,2024-04-16,Analog Circuit Design / Specialized Applications,1018,DE-HNN: An effective neural model for Circuit Netlist representation
+2406.05250v3,2024-06-07,2024-12-06,Analog Circuit Design / Sizing & Optimization,983,LLM-Enhanced Bayesian Optimization for Efficient Analog Layout Constraint Generation
+2407.08473v1,2024-07-11,2024-07-11,Datasets & Benchmarks / Tools and multimodal tasks,1091,Natural language is not enough: Benchmarking multi-modal generative AI for Verilog generation
+2407.10424v5,2024-07-15,2025-05-11,Digital Circuit Design (RTL) / Code Generation & Synthesis / Training data and model reliability,703,CodeV: Empowering LLMs with HDL Generation through Multi-Level Summarization
+2407.18269v2,2024-07-19,2024-08-29,Analog Circuit Design / Topology & Schematic Generation,963,LaMAGIC: Language-Model-based Topology Generation for Analog Integrated Circuits
+2407.18271v4,2024-07-21,2025-04-19,Digital Circuit Design (RTL) / Reinforcement Learning Approaches,870,Large Language Model for Verilog Generation with Code-Structure-Guided Reinforcement Learning
+2407.18272v1,2024-07-22,2024-07-22,Analog Circuit Design / Specialized Applications,1017,AICircuit: A Multi-Level Dataset and Benchmark for AI-Driven Analog Integrated Circuit Design
+2407.19150v1,2024-07-27,2024-07-27,Analog Circuit Design / Sizing & Optimization,982,RoSE-Opt: Robust and Efficient Analog Circuit Parameter Optimization with Knowledge-infused Reinforcement Learning
+2411.03471v2,2024-11-05,2025-01-27,Datasets & Benchmarks / Efficiency and synthesis,1068,MetRex: A Benchmark for Verilog Code Metric Reasoning Using LLMs
+2411.13899v2,2024-11-21,2025-06-02,Analog Circuit Design / Topology & Schematic Generation,962,Schemato -- An LLM for Netlist-to-Schematic Conversion
+2412.05301v1,2024-11-25,2024-11-25,Analog Circuit Design / Specialized Applications,1016,DocEDA: Automated Extraction and Design of Analog Circuits from Documents with Large Language Model
+2502.07980v1,2025-02-11,2025-02-11,Digital Circuit Design (RTL) / Reasoning & Graph-Based,941,CIRCUIT: A Benchmark for Circuit Interpretation and Reasoning Capabilities of LLMs
+2502.11812v2,2025-02-17,2025-06-13,Analog Circuit Design / Specialized Applications,1019,Towards Understanding Fine-Tuning Mechanisms of LLMs via Circuit Analysis
+2503.13301v2,2025-03-17,2026-05-28,Analog Circuit Design / Specialized Applications,1014,LIMCA: LLM for Automating Analog In-Memory Computing Architecture Design Exploration
+2504.03723v2,2025-03-30,2025-07-13,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Agent coordination and debugging,929,VFlow: Discovering Optimal Agentic Workflows for Verilog Generation
+2504.01986v2,2025-03-31,2025-05-30,Datasets & Benchmarks / RTL generation and generalization,1043,TuRTLe: A Unified Evaluation of LLMs for RTL Generation
+2504.10369v2,2025-04-14,2025-09-22,Digital Circuit Design (RTL) / Optimization (PPA-aware) / RTL rewriting and power,822,SymRTLO: Enhancing RTL Code Optimization with LLMs and Neuron-Inspired Symbolic Reasoning
+2504.14625v3,2025-04-20,2025-05-01,Analog Circuit Design / Workflows & Multi-Agent,1004,Towards Optimal Circuit Generation: Multi-Agent Collaboration Meets Collective Intelligence
+2504.14560v3,2025-04-20,2025-05-01,Digital Circuit Design (RTL) / Reasoning & Graph-Based,942,ReasoningV: Efficient Verilog Code Generation with Adaptive Hybrid Reasoning Model
+2505.13479v1,2025-05-11,2025-05-11,Digital Circuit Design (RTL) / Reasoning & Graph-Based,939,RTL++: Graph-enhanced LLM for RTL Code Generation
+2505.15873v2,2025-05-21,2025-05-26,Digital Circuit Design (RTL) / Reasoning & Graph-Based,940,Abstractions-of-Thought: Intermediate Representations for LLM Reasoning in Hardware Design
+2505.21923v2,2025-05-28,2025-10-27,Analog Circuit Design / Specialized Applications,1015,FALCON: An ML Framework for Fully Automated Layout-Constrained Analog Circuit Design
+2506.01497v2,2025-06-02,2025-11-19,Analog Circuit Design / Topology & Schematic Generation,961,SPICEMixer - Netlist-Level Circuit Evolution
+2506.03122v1,2025-06-03,2025-06-03,Analog Circuit Design / Topology & Schematic Generation,959,AUTOCIRCUIT-RL: Reinforcement Learning-Driven LLM for Automated Circuit Topology Generation
+2506.08332v3,2025-06-10,2026-04-30,Digital Circuit Design (RTL) / Optimization (PPA-aware) / Timing and physical design,847,ORFS-agent: Tool-Using Agents for Chip Design Optimization
+2506.10501v2,2025-06-12,2025-06-18,Digital Circuit Design (RTL) / Verification & Testing / Debugging and repair,782,BugGen: A Self-Correcting Multi-Agent LLM Pipeline for Realistic RTL Bug Synthesis
+2506.18424v1,2025-06-23,2025-06-23,Analog Circuit Design / Workflows & Multi-Agent,1003,A Large Language Model-based Multi-Agent Framework for Analog Circuits' Sizing Relationships Extraction
+2507.00444v2,2025-07-01,2025-07-19,Analog Circuit Design / Topology & Schematic Generation,958,DiffCkt: A Diffusion Model-Based Hybrid Neural Network Framework for Automatic Transistor-Level Generation of Analog Circuits
+2507.04736v2,2025-07-07,2026-04-10,Digital Circuit Design (RTL) / Optimization (PPA-aware) / RTL rewriting and power,821,ChipSeek: Optimizing Verilog Generation via EDA-Integrated Reinforcement Learning
+2507.09965v1,2025-07-14,2025-07-14,Analog Circuit Design / Specialized Applications,1013,AnalogTester: A Large Language Model-Based Framework for Automatic Testbench Generation in Analog Circuit Design
+2508.02518v2,2025-08-04,2025-08-31,Analog Circuit Design / Workflows & Multi-Agent,1002,AnalogCoder-Pro: Unifying Analog Circuit Generation and Optimization via Multi-modal LLMs
+2508.13172v1,2025-08-09,2025-08-09,Analog Circuit Design / Sizing & Optimization,981,White-Box Reasoning: Synergizing LLM Strategy and gm/Id Data for Automated Analog Circuit Design
+2508.08709v1,2025-08-12,2025-08-12,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Architecture exploration,890,CRADLE: Conversational RTL Design Space Exploration with LLM-based Multi-Agent Systems
+2508.15940v1,2025-08-21,2025-08-21,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Design automation and implementation,917,ASIC-Agent: An Autonomous Multi-Agent System for ASIC Design with Benchmark Evaluation
+2508.18462v1,2025-08-25,2025-08-25,Digital Circuit Design (RTL) / Reinforcement Learning Approaches,867,VERIRL: Boosting the LLM-based Verilog Code Generation via Reinforcement Learning
+2510.15899v1,2025-09-10,2025-09-10,Digital Circuit Design (RTL) / Optimization (PPA-aware) / RTL rewriting and power,820,"LLM-VeriPPA: Power, Performance, and Area Optimization aware Verilog Code Generation with Large Language Models"
+2509.14169v1,2025-09-17,2025-09-17,Analog Circuit Design / Sizing & Optimization,980,TopoSizing: An LLM-aided Framework of Topology-based Understanding and Sizing for AMS Circuits
+2510.15914v2,2025-09-27,2026-10-17,Digital Circuit Design (RTL) / Code Generation & Synthesis / Retrieval and prompting,711,VeriGRAG: Enhancing LLM-Based Verilog Code Generation with Structure-Aware Soft Prompts
+2509.25510v2,2025-09-29,2025-12-22,Analog Circuit Design / Sizing & Optimization,979,EEsizer: LLM-Based AI Agent for Sizing of Analog and Mixed Signal Circuit
+2510.05327v1,2025-10-06,2025-10-06,Digital Circuit Design (RTL) / Code Generation & Synthesis / Retrieval and prompting,712,DeepV: A Model-Agnostic Retrieval-Augmented Framework for Verilog Code Generation with a High-Quality Knowledge Base
+2512.00016v1,2025-10-19,2025-10-19,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Agent coordination and debugging,927,Architect in the Loop Agentic Hardware Design and Verification
+2510.17002v1,2025-10-19,2025-10-19,Analog Circuit Design / Topology & Schematic Generation,957,EEschematic: Multimodal-LLM Based AI Agent for Schematic Generation of Analog Circuit
+2510.21407v1,2025-10-24,2025-10-24,Digital Circuit Design (RTL) / Reinforcement Learning Approaches,866,REvolution: An Evolutionary Framework for RTL Generation driven by Large Language Models
+2512.00020v3,2025-10-29,2026-08-14,Resources & Learning,1138,Large Language Model for Verilog Code Generation: Literature Review and the Road Ahead
+2511.03697v1,2025-11-05,2025-11-05,Analog Circuit Design / Workflows & Multi-Agent,1001,AnaFlow: Agentic LLM-based Workflow for Reasoning-Driven Explainable and Sample-Efficient Analog Circuit Sizing
+2511.06067v1,2025-11-08,2025-11-08,Digital Circuit Design (RTL) / Verification & Testing / Design and verification workflows,801,Automating Hardware Design and Verification from Architectural Papers via a Neural-Symbolic Graph Framework
+2511.12033v2,2025-11-15,2026-02-24,Digital Circuit Design (RTL) / Reinforcement Learning Approaches,865,EARL: Entropy-Aware RL Alignment of LLMs for Reliable RTL Code Generation
+2511.13139v1,2025-11-17,2025-11-17,Digital Circuit Design (RTL) / Verification & Testing / Design and verification workflows,802,Think with Self-Decoupling and Self-Verification: Automated RTL Design with Backtrack-ToT
+2511.15767v1,2025-11-19,2025-11-19,Digital Circuit Design (RTL) / Verification & Testing / Testbenches and coverage,769,TB or Not TB: Coverage-Driven Direct Preference Optimization for Verilog Stimulus Generation
+2511.16395v1,2025-11-20,2025-11-20,Digital Circuit Design (RTL) / Verification & Testing / Design and verification workflows,803,CorrectHDL: Agentic HDL Design with LLMs Leveraging High-Level Synthesis as Reference
+2511.19472v2,2025-11-22,2025-11-26,Digital Circuit Design (RTL) / Code Generation & Synthesis / HLS and specialized designs,725,PrefixGPT: Prefix Adder Optimization by a Generative Pre-trained Transformer
+2511.19669v2,2025-11-24,2026-03-26,Analog Circuit Design / Sizing & Optimization,978,HeaRT: A Hierarchical Circuit Reasoning Tree-Based Agentic Framework for AMS Design Optimization
+2512.03053v2,2025-11-25,2026-04-16,Digital Circuit Design (RTL) / Code Generation & Synthesis / Feedback and refinement,690,Mitigating hallucinations and omissions in LLMs for invertible problems: An application to hardware logic design automation
+2511.20099v4,2025-11-25,2026-03-03,Digital Circuit Design (RTL) / Code Generation & Synthesis / Specifications and representations,676,QiMeng-CRUX: Narrowing the Gap Between Natural Language and Verilog via Core Refined Understanding eXpression for Circuit Design
+2511.20090v2,2025-11-25,2025-11-26,Digital Circuit Design (RTL) / Verification & Testing / Debugging and repair,781,R3A: Reliable RTL Repair Framework with Multi-Agent Fault Localization and Stochastic Tree-of-Thoughts Patch Generation
+2512.05073v1,2025-12-04,2025-12-04,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Agent coordination and debugging,928,David vs. Goliath: Can Small Models Win Big with Agentic AI in Hardware Design?
+2512.05341v1,2025-12-05,2025-12-05,Digital Circuit Design (RTL) / Code Generation & Synthesis / Training data and model reliability,701,When Forgetting Builds Reliability: LLM Unlearning for Reliable Hardware Code Generation
+2512.05371v1,2025-12-05,2025-12-05,Digital Circuit Design (RTL) / Reasoning & Graph-Based,938,ChipMind: Retrieval-Augmented Reasoning for Long-Context Circuit Design Specifications
+2512.06247v2,2025-12-06,2026-01-22,Digital Circuit Design (RTL) / Verification & Testing / Design and verification workflows,800,DUET: Agentic Design Understanding via Experimentation and Testing
+2512.11398v1,2025-12-12,2025-12-12,Digital Circuit Design (RTL) / Code Generation & Synthesis / Specifications and representations,675,AutoFSM: A Multi-agent Framework for FSM Code Generation with IR and SystemC-Based Testing
+2512.20823v1,2025-12-23,2025-12-23,Datasets & Benchmarks / RTL generation and generalization,1041,"NotSoTiny: A Large, Living Benchmark for RTL Code Generation"
+2512.22435v1,2025-12-27,2025-12-27,Analog Circuit Design / Workflows & Multi-Agent,1000,AnalogSAGE: Self-evolving Analog Design Multi-Agents with Stratified Memory and Grounded Experience
+2601.01765v1,2026-01-05,2026-01-05,Datasets & Benchmarks / Efficiency and synthesis,1066,A New Benchmark for the Appropriate Evaluation of RTL Code Optimization
+2601.06268v2,2026-01-09,2026-02-09,Digital Circuit Design (RTL) / Optimization (PPA-aware) / Timing and physical design,846,Automated QoR improvement in OpenROAD with coding agents
+2601.07315v5,2026-01-12,2026-09-17,Analog Circuit Design / Sizing & Optimization | Analog Circuit Design / Workflows & Multi-Agent,977 | 999,VLM-CAD: VLM-Optimized Collaborative Agent Design Workflow for Analog Circuit Sizing
+2601.07593v1,2026-01-12,2026-01-12,Digital Circuit Design (RTL) / Verification & Testing / Testbenches and coverage,768,GRPO with State Mutations: Improving LLM-Based Hardware Test Plan Generation
+2601.19941v1,2026-01-16,2026-01-16,Datasets & Benchmarks / Efficiency and synthesis,1065,Bench4HLS: End-to-End Evaluation of LLMs in High-Level Synthesis Code Generation
+2601.19747v2,2026-01-27,2026-10-15,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Agent coordination and debugging,926,"Veri-Sure: Multi-Agent RTL Code Generation with Temporal Tracing, Slicing and Formal Verification"
+2601.21448v2,2026-01-29,2026-02-01,Datasets & Benchmarks / Tools and multimodal tasks,1090,ChipBench: A Next-Step Benchmark for Evaluating LLM Performance in AI-Aided Chip Design
+2603.08715v2,2026-02-04,2026-04-11,Datasets & Benchmarks / RTL generation and generalization,1040,VeriInteresting: An Empirical Study of Model Prompt Interactions in Verilog Code Generation
+2603.08716v1,2026-02-06,2026-02-06,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Design automation and implementation,915,Design Conductor: An agent autonomously builds a 1.5 GHz Linux-capable RISC-V CPU
+2602.10218v2,2026-02-10,2026-03-21,Digital Circuit Design (RTL) / Code Generation & Synthesis / Feedback and refinement,689,ACE-RTL: When Agentic Context Evolution Meets RTL-Specialized LLMs
+2603.08719v2,2026-02-10,2026-03-11,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Agent coordination and debugging,925,SiliconMind-V1: Multi-Agent Distillation and Debug-Reasoning Workflows for Verilog Code Generation
+2603.08718v1,2026-02-10,2026-02-10,Datasets & Benchmarks / RTL generation and generalization,1039,CktEvo: Repository-Level RTL Code Benchmark for Design Evolution
+2602.11966v1,2026-02-12,2026-02-12,Digital Circuit Design (RTL) / Code Generation & Synthesis / HLS and specialized designs,724,MING: An Automated CNN-to-Edge MLIR HLS framework
+2602.12962v1,2026-02-13,2026-02-13,Digital Circuit Design (RTL) / Optimization (PPA-aware) / Accelerator architectures,854,TriGen: NPU Architecture for End-to-End Acceleration of Large Language Models based on SW-HW Co-Design
+2603.08738v1,2026-02-25,2026-02-25,Digital Circuit Design (RTL) / Verification & Testing / Formal proofs and equivalence,745,FormalRTL: Verified RTL Synthesis at Scale
+2602.22425v1,2026-02-25,2026-02-25,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Architecture exploration,889,ArchAgent: Agentic AI-driven Computer Architecture Discovery
+2603.02895v1,2026-03-03,2026-03-03,Digital Circuit Design (RTL) / Verification & Testing / Formal proofs and equivalence,744,SpecLoop: An Agentic RTL-to-Specification Framework with Formal Verification Feedback Loop
+2603.08745v1,2026-03-04,2026-03-04,Resources & Learning,1142,ChatNeuroSim: An LLM Agent Framework for Automated Compute-in-Memory Accelerator Deployment and Optimization
+2603.05225v1,2026-03-05,2026-03-05,Resources & Learning,1141,AI+HW 2035: Shaping the Next Decade
+2603.05904v2,2026-03-06,2026-03-18,Digital Circuit Design (RTL) / Optimization (PPA-aware) / Accelerator architectures,853,LUMINA: LLM-Guided GPU Architecture Exploration via Bottleneck Analysis
+2603.09161v2,2026-03-10,2026-07-31,Digital Circuit Design (RTL) / Reasoning & Graph-Based,937,"Wrong Code, Right Structure: Learning Netlist Representations from Imperfect LLM-Generated RTL"
+2603.11287v2,2026-03-11,2026-05-10,Datasets & Benchmarks / Efficiency and synthesis,1064,"Synthesis-in-the-Loop Evaluation of LLMs for RTL Generation: Quality, Reliability, and Failure Modes"
+2603.11489v1,2026-03-12,2026-03-12,Digital Circuit Design (RTL) / Verification & Testing / Debugging and repair,780,AutoVeriFix+: High-Correctness RTL Generation via Trace-Aware Causal Fix and Semantic Redundancy Pruning
+2603.13767v2,2026-03-14,2026-07-28,Digital Circuit Design (RTL) / Optimization (PPA-aware) / Synthesis and EDA tools,837,"Retrieve, Schedule, Reflect: LLM Agents for Chip QoR Optimization"
+2603.14239v1,2026-03-15,2026-03-15,Digital Circuit Design (RTL) / Verification & Testing / Contracts and assertions,756,QiMeng-CodeV-SVA: Training Specialized LLMs for Hardware Assertion Generation via RTL-Grounded Bidirectional Data Synthesis
+2603.17204v1,2026-03-17,2026-03-17,Digital Circuit Design (RTL) / Optimization (PPA-aware) / Synthesis and EDA tools,836,CODMAS: A Dialectic Multi-Agent Collaborative Framework for Structured RTL Optimization
+2603.18102v1,2026-03-18,2026-03-18,Datasets & Benchmarks / Physical and analog design,1082,HWE-Bench: Can Language Models Perform Board-level Schematic Designs?
+2603.19347v3,2026-03-19,2026-03-30,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Agent coordination and debugging,924,Exploring the Agentic Frontier of Verilog Code Generation
+2603.19333v1,2026-03-19,2026-03-19,Digital Circuit Design (RTL) / Optimization (PPA-aware) / RTL rewriting and power,819,POET: Power-Oriented Evolutionary Tuning for LLM-Based RTL PPA Optimization
+2603.22535v1,2026-03-23,2026-03-23,Resources & Learning,1140,SCALE-Sim TPU: Validating and Extending SCALE-Sim for TPUs
+2603.24618v1,2026-03-24,2026-03-24,Analog Circuit Design / Specialized Applications,1012,Causal AI For AMS Circuit Design: Interpretable Parameter Effects Analysis
+2603.23668v1,2026-03-24,2026-03-24,Resources & Learning,1139,Energy Efficient Software Hardware CoDesign for Machine Learning: From TinyML to Large Language Models
+2603.23910v1,2026-03-25,2026-03-25,Analog Circuit Design / Workflows & Multi-Agent,994,AnalogAgent: Self-Improving Analog Circuit Design Automation with LLM Agents
+2603.25719v2,2026-03-26,2026-05-01,Digital Circuit Design (RTL) / Code Generation & Synthesis / HLS and specialized designs,723,Agent Factories for High Level Synthesis: How Far Can General-Purpose Coding Agents Go in Hardware Optimization?
+2603.25769v1,2026-03-26,2026-03-26,Digital Circuit Design (RTL) / Code Generation & Synthesis / Specifications and representations,674,IncreRTL: Traceability-Guided Incremental RTL Generation under Requirement Evolution
+2603.25768v1,2026-03-26,2026-03-26,Digital Circuit Design (RTL) / Verification & Testing / Testbenches and coverage,767,UCAgent: An End-to-End Agent for Block-Level Functional Verification
+2603.25243v1,2026-03-26,2026-03-26,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Design automation and implementation,916,FluxEDA: A Unified Execution Infrastructure for Stateful Agentic EDA
+2604.02811v2,2026-04-03,2026-04-15,Digital Circuit Design (RTL) / Verification & Testing / Contracts and assertions,754,ChatSVA: Bridging SVA Generation for Hardware Verification via Task-Specific LLMs
+2604.07387v4,2026-04-08,2026-12-12,Analog Circuit Design / Sizing & Optimization,976,A Self-Calibrating Framework for Analog Circuit Sizing Using LLM-Derived Analytical Equations
+2604.08932v2,2026-04-10,2026-08-11,Digital Circuit Design (RTL) / Verification & Testing / Testbenches and coverage,766,From Indiscriminate to Targeted: Functionally Critical Signal-Driven Assertion Generation using LLMs for Efficient RTL Verification
+2604.11044v1,2026-04-13,2026-04-13,Digital Circuit Design (RTL) / Verification & Testing / Contracts and assertions,755,Automated SVA Generation with LLMs
+2604.14989v3,2026-04-16,2026-12-07,Digital Circuit Design (RTL) / Optimization (PPA-aware) / RTL rewriting and power,818,Dr. RTL: Autonomous Agentic RTL Optimization through Tool-Grounded Self-Improvement
+2604.14550v2,2026-04-16,2026-04-19,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Agent coordination and debugging,923,VeriGraphi: A Multi-Agent Framework of Hierarchical RTL Generation for Large Hardware Designs
+2604.15388v1,2026-04-16,2026-04-16,Digital Circuit Design (RTL) / Code Generation & Synthesis / Training data and model reliability,700,Exploring LLM-based Verilog Code Generation with Data-Efficient Fine-Tuning and Testbench Automation
+2604.15082v1,2026-04-16,2026-04-16,Digital Circuit Design (RTL) / Optimization (PPA-aware) / Synthesis and EDA tools,835,Autonomous Evolution of EDA Tools: Multi-Agent Self-Evolved ABC
+2604.20916v1,2026-04-22,2026-04-22,Analog Circuit Design / Workflows & Multi-Agent,998,AnalogMaster: Large Language Model-based Automated Analog IC Design Framework from Image to Layout
+2604.23100v1,2026-04-25,2026-04-25,Digital Circuit Design (RTL) / Verification & Testing / Contracts and assertions,753,From Language to Logic: Bridging LLMs & Formal Representations for RTL Assertion Generation
+2604.23602v1,2026-04-26,2026-04-26,Digital Circuit Design (RTL) / Optimization (PPA-aware) / Timing and physical design,845,TimingLLM: A Two-Stage Retrieval-Augmented Framework for Pre-Synthesis Timing Prediction from Verilog
+2604.25083v2,2026-04-28,2026-10-12,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Architecture exploration,888,Agentic Architect: An Agentic AI Framework for Architecture Design Exploration and Optimization
+2604.25191v2,2026-04-28,2026-06-01,Digital Circuit Design (RTL) / Optimization (PPA-aware) / Timing and physical design,844,How Can Reinforcement Learning Achieve Expert-level Placement?
+2604.26153v1,2026-04-28,2026-04-28,Digital Circuit Design (RTL) / Optimization (PPA-aware) / Synthesis and EDA tools,834,RAG-Enhanced Kernel-Based Heuristic Synthesis (RKHS): A Structured Methodology Using Large Language Models for Hardware Design
+2604.27238v1,2026-04-29,2026-04-29,Digital Circuit Design (RTL) / Code Generation & Synthesis / Training data and model reliability,699,SafeTune: Mitigating Data Poisoning in LLM Fine-Tuning for RTL Code Generation
+2604.27780v1,2026-04-30,2026-04-30,Datasets & Benchmarks / Bugs and formal checks,1055,RuC: HDL-Agnostic Rule Completion Benchmark Generation
+2604.27643v1,2026-04-30,2026-04-30,Digital Circuit Design (RTL) / Verification & Testing / Testbenches and coverage,765,HAVEN: Hybrid Automated Verification ENgine for UVM Testbench Synthesis with LLMs
+2605.01404v1,2026-05-02,2026-05-02,Datasets & Benchmarks / Physical and analog design,1081,AMSnet-q: Unsupervised Circuit Identification and Performance Labeling for AMS Circuits
+2605.01836v1,2026-05-03,2026-05-03,Digital Circuit Design (RTL) / Optimization (PPA-aware) / Timing and physical design,843,PipeRTL: Timing-Aware Pipeline Optimization at IR-Level for RTL Generation
+2605.05170v1,2026-05-06,2026-05-06,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Hardware and software codesign,903,Design Conductor 2.0: An agent builds a TurboQuant inference accelerator in 80 hours
+2605.04704v2,2026-05-06,2026-05-07,Digital Circuit Design (RTL) / Verification & Testing / Testbenches and coverage,764,UVMarvel: an Automated LLM-aided UVM Machine for Subsystem-level RTL Verification
+2605.05773v2,2026-05-07,2026-12-06,Analog Circuit Design / Topology & Schematic Generation,956,CircuitFormer: A Circuit Language Model for Analog Topology Design from Natural Language Prompt
+2605.06936v4,2026-05-07,2026-10-07,Datasets & Benchmarks / Physical and analog design,1080,"Bridging the Last Mile of Circuit Design: PostEDA-Bench, a Hierarchical Benchmark for PPA Convergence and DRC Fixing"
+2605.10093v2,2026-05-11,2026-11-18,Analog Circuit Design / Sizing & Optimization,975,RFAmpDesigner: A Two-Level LLM-guided Optimization Framework for Automated Differential CMOS RF Amplifier Sizing
+2605.15237v1,2026-05-14,2026-05-14,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Hardware and software codesign,902,A3D: Agentic AI flow for autonomous Accelerator Design
+2605.17892v1,2026-05-18,2026-05-18,Digital Circuit Design (RTL) / Code Generation & Synthesis / Specifications and representations,673,CPPL: A Circuit Prompt Programming Language
+2605.27472v1,2026-05-26,2026-05-26,Datasets & Benchmarks / Bugs and formal checks,1054,AssertLLM2: A Comprehensive LLM Benchmark for Assertion Generation from Design Specifications
+2606.09867v1,2026-06-01,2026-06-01,Digital Circuit Design (RTL) / Code Generation & Synthesis / Feedback and refinement,687,EstRTL: Functional Estimation Guided RTL Code Generation
+2606.04246v1,2026-06-02,2026-06-02,Digital Circuit Design (RTL) / Reinforcement Learning Approaches,863,StepPRM-RTL: Stepwise Process-Reward Guided LLM Fine-Tuning for Enhanced RTL Synthesis
+2606.06530v3,2026-06-03,2026-09-14,Digital Circuit Design (RTL) / Optimization (PPA-aware) / Synthesis and EDA tools,833,RTLScout: Joint Agentic Code and Synthesis Optimization for Efficient Digital Circuits
+2606.05680v1,2026-06-04,2026-06-04,Digital Circuit Design (RTL) / Code Generation & Synthesis / Feedback and refinement,688,CASS-RTL: Correctness-Aware Subspace Steering for RTL Generation with LLMs
+2606.08380v1,2026-06-07,2026-06-07,Digital Circuit Design (RTL) / Code Generation & Synthesis / HLS and specialized designs,722,Programming Domain-Specific FPGA Hardblocks from HLS: An RTL Blackbox Approach
+2606.08944v1,2026-06-08,2026-06-08,Digital Circuit Design (RTL) / Optimization (PPA-aware) / RTL rewriting and power,817,LongRTL: Graph-Similarity-Guided LLM-driven Long Context RTL Optimization
+2606.13735v1,2026-06-11,2026-06-11,Datasets & Benchmarks / RTL generation and generalization,1038,VHDLSuite: Unified Pipeline for LLM VHDL Generation with Data Synthesis and Evaluation
+2606.15500v1,2026-06-13,2026-06-13,Digital Circuit Design (RTL) / Code Generation & Synthesis / Feedback and refinement,686,LLM4RTL: Tool-Assisted LLM for RTL Generation
+2606.15052v1,2026-06-13,2026-06-13,Analog Circuit Design / Workflows & Multi-Agent,997,PANDA: An LLM-Enhanced Performance-Driven Analog Design Framework Bridging Design Intent and Layout Generation
+2606.17253v8,2026-06-15,2026-12-08,Datasets & Benchmarks / Physical and analog design,1079,"PDAGENT-BENCH: Characterizing, Grounding, and Architecting LLM/VLM Agents for VLSI Physical Design"
+2606.17128v3,2026-06-15,2026-06-18,Digital Circuit Design (RTL) / Verification & Testing / Design and verification workflows,799,Shift-Left High-Level Synthesis Verification via Knowledge-Augmented LLM Agent
+2606.17461v1,2026-06-16,2026-06-16,Digital Circuit Design (RTL) / Optimization (PPA-aware) / RTL rewriting and power,816,AUTOGATE: Automated Clock Gating via Toggling-Aware LLM-based RTL Rewriting
+2606.23759v1,2026-06-22,2026-06-22,Digital Circuit Design (RTL) / Verification & Testing / Debugging and repair,779,VeriPilot: An LLM-Powered Verilog Debugging Framework
+2606.25673v1,2026-06-24,2026-06-24,Resources & Learning,1137,Croc: Training the Next Generation Chip Designers on Domain-Specific End-to-End Open Source Silicon
+2606.27350v3,2026-06-25,2026-07-17,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Design automation and implementation,914,"CHIA: An open-source framework for principled, agentic AI-driven hardware/software co-design research"
+2606.27666v1,2026-06-26,2026-06-26,Datasets & Benchmarks / Tools and multimodal tasks,1089,MultModLM: A multi-modal benchmark for Large-Language Model based hardware schematic generation
+2606.28279v1,2026-06-26,2026-06-26,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Design automation and implementation,913,Agentic Hardware Design as Repository-Level Code Evolution
+2607.03701v1,2026-07-04,2026-07-04,Analog Circuit Design / Workflows & Multi-Agent,996,SABLE: An NDA-Safe Closed-Loop LLM Framework for Analog Circuit Optimization in Industrial EDA Flows
+2607.09616v1,2026-07-10,2026-07-10,Resources & Learning,1136,LLM for EDA in Front-End Design: Challenges and Opportunities
+2607.13079v3,2026-07-12,2026-08-17,Datasets & Benchmarks / RTL generation and generalization,1037,ChipVerilog: A Large-Scale OpenCores-Derived Benchmark for LLM-Based Verilog RTL Generation
+2607.14165v1,2026-07-15,2026-07-15,Analog Circuit Design / Workflows & Multi-Agent,995,Towards Reliable AI-Assisted Analog Design: Template-Constrained LLM Agents for SAR ADC Generation
+2607.16855v1,2026-07-18,2026-07-18,Digital Circuit Design (RTL) / Verification & Testing / Formal proofs and equivalence,743,Rtl2lean: Automated RTL-to-Lean Translation with Hierarchical Theorem Generation and Lemma Reuse
+2607.17053v1,2026-07-19,2026-07-19,Digital Circuit Design (RTL) / Verification & Testing / Debugging and repair,778,MechMem-RTL: Reusing Verified Mechanism Memories for LLM-Based RTL Repair
+2607.17528v3,2026-07-20,2026-07-23,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Design automation and implementation,912,Can AI Agents Really Complete RTL-to-GDS? Lessons from Benchmarking Tool-Interactive EDA Workflows
+2607.18519v1,2026-07-20,2026-07-20,Digital Circuit Design (RTL) / Code Generation & Synthesis / Feedback and refinement,685,A Progressive Approach to Synthesizable RTL Design Generation Using LLMs
+2607.20638v1,2026-07-22,2026-07-22,Datasets & Benchmarks / Bugs and formal checks,1053,WaveformQA: Benchmarking LLM Temporal Reasoning on Digital Waveforms
+2607.22759v1,2026-07-23,2026-07-23,Datasets & Benchmarks / RTL generation and generalization,1036,Benchmarking LLMs for Verilog Design Flows
+2607.24854v1,2026-07-25,2026-07-25,Digital Circuit Design (RTL) / Code Generation & Synthesis / Specifications and representations,672,VClare: Resolving Imperfect Specifications in LLM-Based Verilog Generation
+2607.23523v1,2026-07-26,2026-07-26,Digital Circuit Design (RTL) / Code Generation & Synthesis / Specifications and representations,671,CircuitWeave: Topology-Behavior Alignment for Executable Multimodal RTL Generation
+2607.27259v1,2026-07-29,2026-07-29,Digital Circuit Design (RTL) / Verification & Testing / Formal proofs and equivalence,742,CircuitProver: Agentic Lean 4 Theorem Proving with Reusable Circuit Proof Library for Hardware Verification
+2607.27879v2,2026-07-30,2026-10-22,Digital Circuit Design (RTL) / Optimization (PPA-aware) / RTL rewriting and power,815,ARES: Adaptive Reasoning-Effort Steering for PPA- and Cost-Aware RTL Optimization with LLM Agents
+2607.28877v1,2026-07-30,2026-07-30,Digital Circuit Design (RTL) / Verification & Testing / Formal proofs and equivalence,741,Open-Source LLM-Driven Formal Verification: A Multi-Agent Pipeline for RTL Repair
+2607.29283v1,2026-07-31,2026-07-31,Digital Circuit Design (RTL) / Code Generation & Synthesis / Training data and model reliability,698,RTLCurator: Label-Efficient Data Curation for RTL Generation
+2608.00894v4,2026-08-01,2026-11-18,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Hardware and software codesign,901,Contour: Extensible Mapping Surfaces for Agentic Accelerator Kernel Generation
+2608.02915v1,2026-08-03,2026-08-03,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Architecture exploration,887,LACE: Large Language Model Aided Multi-Agent Framework for Agile RISC-V Instruction Extension
+2608.04907v1,2026-08-05,2026-08-05,Digital Circuit Design (RTL) / Verification & Testing / Security and assurance,791,LLM-Assisted Detection and Repair of Hardware Security Vulnerabilities in Verilog Designs
+2608.07625v2,2026-08-07,2026-08-19,Digital Circuit Design (RTL) / Code Generation & Synthesis / Specifications and representations,670,HINT: Toward an Executable Hardware-Intent Representation Layer for LLM-Driven RTL Generation
+2608.16934v2,2026-08-09,2026-08-19,Digital Circuit Design (RTL) / Code Generation & Synthesis / Feedback and refinement,684,SeqFeed: Improving Agentic RTL Code Generation with Sequential Behavior Feedback
+2608.09874v1,2026-08-10,2026-08-10,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Architecture exploration,886,ArchAgent v2: A Case Study with the Data Prefetching Championship
+2608.12635v1,2026-08-12,2026-08-12,Datasets & Benchmarks / Bugs and formal checks,1052,GateTruth: Auditing the Rigor of RTL Design Benchmarks via Mutation Testing
+2608.13027v2,2026-08-13,2026-08-25,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Architecture exploration,885,Why Do Prefetchers Fail? Let Agents Answer
+2608.12751v2,2026-08-13,2026-08-14,Digital Circuit Design (RTL) / Optimization (PPA-aware) / Synthesis and EDA tools,832,SynAct: A Reasoning-Acting Large Language Model Agent for Adaptive Synthesis Optimization
+2608.12684v1,2026-08-13,2026-08-13,Digital Circuit Design (RTL) / Verification & Testing / Contracts and assertions,752,Spec-Driven Hardware Evolution via Executable Contract Refinement and Proof-Guided RTL Update
+2608.16733v1,2026-08-17,2026-08-17,Digital Circuit Design (RTL) / Optimization (PPA-aware) / Synthesis and EDA tools,831,GoalEvolve: From Handcrafted Algorithm Priors to Goal-Driven Evolution of Physical Design Algorithms
+2608.22110v2,2026-08-22,2026-09-23,Resources & Learning,1134,How Weight Encoding Affects Language Model Placement and Performance on the Apple Neural Engine
+2608.21962v1,2026-08-22,2026-08-22,Digital Circuit Design (RTL) / Verification & Testing / Formal proofs and equivalence,740,NoTB: Oracle-Free Triage of LLM-Generated RTL via Cross-Model Formal Consensus
+2608.22938v1,2026-08-24,2026-08-24,Digital Circuit Design (RTL) / Code Generation & Synthesis / Feedback and refinement,683,Execution-Anchored Hallucination Calibration Reranking for Verilog Code Generation
+2608.23317v1,2026-08-24,2026-08-24,Analog Circuit Design / Topology & Schematic Generation,955,Spicing up Genetic Netlist Generation with LLMs
+2608.26049v1,2026-08-26,2026-08-26,Digital Circuit Design (RTL) / Code Generation & Synthesis / Training data and model reliability,697,RTLGuard: A Lightweight Teacher-Student Defense for Poisoned RTL Code Generation Models
+2608.27184v1,2026-08-27,2026-08-27,Resources & Learning,1135,LLMs in Digital EDA: A perspective on shifting roles from Generation to Orchestration
+2608.30932v1,2026-08-31,2026-08-31,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Architecture exploration,884,Beacon: LLM Multi-Agent Driven Hardware Design Space Exploration for Heterogeneous Multi-Chiplet Deep Learning Accelerators
+2608.30659v1,2026-08-31,2026-08-31,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Design automation and implementation,911,LLM-based Hardware Development with Hierarchical IRs and End-to-End Multi-Agent Workflow
+2609.09526v1,2026-09-08,2026-09-08,Datasets & Benchmarks / Efficiency and synthesis,1063,Benchmarking Agentic HLS Design Tasks With HLS-Eval
+2609.09519v1,2026-09-08,2026-09-08,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Hardware and software codesign,900,HLSFactory-Agent: Large-Scale Agentic HLS Dataset Construction from Academic and Open-Source Projects
+2609.16729v1,2026-09-15,2026-09-15,Digital Circuit Design (RTL) / Code Generation & Synthesis / Specifications and representations,669,SpecLens: LLM-Based Verilog Generation with Specification-Derived Constraints via Behavioral Divergence
+2609.18022v2,2026-09-16,2026-09-18,Datasets & Benchmarks / Bugs and formal checks,1051,VeriBugBench: An Empirically Grounded Framework for Constructing Verilog RTL Debugging Benchmarks
+2609.21157v1,2026-09-17,2026-09-17,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Hardware and software codesign,899,Can Agents Design Better Chips with a Higher Level Abstraction?
+2609.25335v1,2026-09-21,2026-09-21,Datasets & Benchmarks / RTL generation and generalization,1035,GRADE-RTL: Evaluating LLM-Generated RTL Beyond Compilation
+2609.25873v1,2026-09-22,2026-09-22,Analog Circuit Design / Sizing & Optimization,974,AgenticSizing: A Large Language Model-based Multi-Agent Framework for Analog Circuit Sizing
+2610.03971v1,2026-10-02,2026-10-02,Datasets & Benchmarks / Efficiency and synthesis,1062,An Executable Benchmark for LLM-Based HLS Repair:Design Complexity and Repair Underconstraint
+2610.03219v1,2026-10-02,2026-10-02,Digital Circuit Design (RTL) / Verification & Testing / Debugging and repair,776,Evidence-Guided Repository-Level RTL Repair
+2610.05037v2,2026-10-04,2026-11-09,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Hardware and software codesign,898,SparseCraft: Agentic Hardware-Software Co-Optimization for Sparse Computing
+2610.05380v1,2026-10-04,2026-10-04,Datasets & Benchmarks / RTL generation and generalization,1034,VHDL-REPOBENCH: A Repository-Level Benchmark for Evaluating Large Language Models on VHDL Design Generation
+2610.06790v2,2026-10-05,2026-10-22,Digital Circuit Design (RTL) / Verification & Testing / Debugging and repair,777,Back to the Future: Rethinking EDA Infrastructure for Agentic Systems in Chip Design Verification
+2610.10580v1,2026-10-06,2026-10-06,Resources & Learning,1133,A Survey on LLM-Integrated Hardware Design Verification
+2610.10858v1,2026-10-07,2026-10-07,Analog Circuit Design / Sizing & Optimization,973,RFChipAgent: Multi-Agentic AI Flow for Analog/RF Chip Design
+2610.18891v1,2026-10-09,2026-10-09,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Design automation and implementation,910,From Prompts to Silicon: Scaling LLM-Assisted Chip Design with the AI Hardware Design League
+2610.21570v1,2026-10-15,2026-10-15,Digital Circuit Design (RTL) / Verification & Testing / Testbenches and coverage,763,Independent Data-Integrity Verification for LLM-Driven Functional Coverage Closure in Hardware Design
+2610.24234v2,2026-10-16,2026-11-13,Analog Circuit Design / Workflows & Multi-Agent,993,"Who Plans, Who Edits? Verified, Cost-Aware Division of Labor for LLM-Driven Analog Layout Repair"
+2610.26904v1,2026-10-16,2026-10-16,Digital Circuit Design (RTL) / Reinforcement Learning Approaches,862,Pareto-Optimal RTL Code Generation via Multi-Objective Reinforcement Learning with Large Language Models
+2610.23724v1,2026-10-16,2026-10-16,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Architecture exploration,882,"Agentic AI for Heterogeneous System Design Across Chip, Scale-Up, and Scale-Out Domains"
+2610.24977v1,2026-10-18,2026-10-18,Digital Circuit Design (RTL) / Code Generation & Synthesis / Feedback and refinement,682,CorrectRTL: Boost RTL Generation Quality Through Automated Self-Correction with Instruction Decomposition
+2610.37706v1,2026-10-26,2026-10-26,Digital Circuit Design (RTL) / Code Generation & Synthesis / Training data and model reliability,696,Search-Guided Reasoning Trace Curation for Verilog Generation
+2610.39570v1,2026-10-29,2026-10-29,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Architecture exploration,883,LLM Agent-Based Design of RISC-V CPUs with FPGA-in-the-Loop Evaluation
+2610.39380v1,2026-10-29,2026-10-29,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Hardware and software codesign,897,Learning to Formulate: Agentic Hardware-Software Co-Design of AI Infrastructure through Progressive Optimization and Verification
+2610.39882v1,2026-10-29,2026-10-29,Analog Circuit Design / Sizing & Optimization,972,LAMP: LLM-Driven Analog Placement through Adaptive Tool Composition
+2612.17479v1,2026-10-31,2026-10-31,Digital Circuit Design (RTL) / Optimization (PPA-aware) / Synthesis and EDA tools,830,The Reach and Ceiling of Rebuilding the Chip Design Toolchain with LLM Agents
+2611.10798v2,2026-11-07,2026-11-23,Digital Circuit Design (RTL) / Code Generation & Synthesis / Specifications and representations,668,RTLREX: LLM-Guided Framework for Exact High-Level RTL Recovery
+2611.12982v1,2026-11-08,2026-11-08,Datasets & Benchmarks / Physical and analog design,1076,ICLayout-Bench: Benchmarking LLM Agents for Custom Circuit Layout Design
+2611.12048v2,2026-11-09,2026-11-12,Datasets & Benchmarks / Physical and analog design,1078,Evaluating AI Agents for Industrial-Level Chip Floorplanning: A Framework and Empirical Study
+2611.13020v1,2026-11-09,2026-11-09,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Design automation and implementation,909,ChipOmni: A General-Purpose AI Agent for Electronic Design Automation
+2611.12333v1,2026-11-09,2026-11-09,Analog Circuit Design / Topology & Schematic Generation,954,AMSchem: Automated Schematic Visualization of AMS Circuits via Verifiable Agentic Generation
+2611.11710v1,2026-11-09,2026-11-09,Analog Circuit Design / Workflows & Multi-Agent,992,CASCoDe: A Closed-Loop Agentic Framework for Analog Sizing and Layout Co-Design
+2611.13705v1,2026-11-10,2026-11-10,Digital Circuit Design (RTL) / Verification & Testing / Formal proofs and equivalence,739,Agentic AI Meets Formal Verification in the Era of Agentic Hardware Development
+2611.13713v1,2026-11-10,2026-11-10,Digital Circuit Design (RTL) / Optimization (PPA-aware) / Synthesis and EDA tools,829,Toward Autonomous RTL and Synthesis Optimization: Benchmarking and Self-Improving Agents
+2611.16991v1,2026-11-12,2026-11-12,Datasets & Benchmarks / Physical and analog design,1077,AnalogLayoutWorld: An Open Benchmark for Agentic Analog Layout Design
+2611.16202v1,2026-11-12,2026-11-12,Digital Circuit Design (RTL) / Verification & Testing / Testbenches and coverage,762,An Agentic Python Framework for LLM-Driven UVM Testbench Synthesis with Closed-Loop Compiler Feedback
+2611.18517v1,2026-11-13,2026-11-13,Datasets & Benchmarks / Physical and analog design,1075,OpenLayout: An Open and Agentic-Driven Platform for Holistic VLSI Physical Design and Benchmarking
+2611.22328v1,2026-11-17,2026-11-17,Analog Circuit Design / Sizing & Optimization,971,PVTSizing 2.0: A Fast and Reliable Analog Circuit Sizing Operator for Agentic EDA Workflows
+2611.23905v1,2026-11-18,2026-11-18,Digital Circuit Design (RTL) / Verification & Testing / Design and verification workflows,798,Inference-Time Scaling in Agentic Hardware Verification Workflows: A Multi-Strategy Characterization Across Protocol Complexity
+2611.25339v1,2026-11-19,2026-11-19,Digital Circuit Design (RTL) / Verification & Testing / Security and assurance,790,From FIPS to FPGA with LLM Agents: Measuring What Tests and Reviews Miss in Post-Quantum Cryptographic Hardware
+2611.25774v1,2026-11-19,2026-11-19,Digital Circuit Design (RTL) / Multi-Agent Systems & Workflows / Hardware and software codesign,896,DS2Agent: Holistic Device Agents for Accelerated Embedded Board-Level Design
+2612.11771v1,2026-11-20,2026-11-20,Digital Circuit Design (RTL) / Verification & Testing / Formal proofs and equivalence,738,Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking
+2611.33453v2,2026-11-24,2026-12-22,Digital Circuit Design (RTL) / Verification & Testing / Security and assurance,789,SecID: An LLM-Guided Framework for Threat-Aware Secondary Asset Identification with Quantitative RTL Analysis
+2612.04375v1,2026-11-25,2026-11-25,Datasets & Benchmarks / Physical and analog design,1074,IC-Atlas: Benchmarking AI Agents for Chip Design from Specifications to Physical Layout
+2611.33748v1,2026-11-25,2026-11-25,Digital Circuit Design (RTL) / Verification & Testing / Debugging and repair,775,REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback
+2612.01084v1,2026-12-01,2026-12-01,Digital Circuit Design (RTL) / Verification & Testing / Design and verification workflows,797,VeriPower: A Spiral Approach to Agentic Chip Design and Verification
+2612.15051v1,2026-12-09,2026-12-09,Digital Circuit Design (RTL) / Code Generation & Synthesis / HLS and specialized designs,721,GENIE: Letting Coding Agents Out of the Bottle for Hardware Design
+2612.16515v1,2026-12-10,2026-12-10,Digital Circuit Design (RTL) / Verification & Testing / Formal proofs and equivalence,737,OptiLean: Trusted and Scalable Agentic Hardware Optimization under Formal Specifications

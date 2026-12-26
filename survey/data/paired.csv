@@ -1,0 +1,13 @@
+task,agent,n,output_only,full_state,full_only,output_only_pass
+Nano T2,Sol 5.6,32,12,24,15,3
+Nano T2,Astra 6,32,17,28,12,1
+Nano T2,Opus 5.5,32,18,26,10,2
+Nano T2,Fable 5.1,32,15,25,12,2
+Nano T3,Sol 5.6,32,7,22,15,0
+Nano T3,Astra 6,32,7,22,16,1
+Nano T3,Opus 5.5,32,10,24,15,1
+Nano T3,Fable 5.1,32,9,23,15,1
+Qwen 0.8B,Sol 5.6,32,16,29,14,1
+Qwen 0.8B,Astra 6,32,13,24,14,3
+Qwen 0.8B,Opus 5.5,32,10,23,14,1
+Qwen 0.8B,Fable 5.1,32,10,25,17,2

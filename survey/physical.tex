@@ -1,0 +1,59 @@
+\section{What physical implementation reveals}\label{sec:phys}
+
+\subsection{When a faster path violates hold time}
+
+In an IC-Atlas trajectory, an agent shortened effective clock period by 5.18\% between checkpoint 12 and delivery. Worst hold slack fell from $+80.1$ to $-52.2$\,ps~\cite[Fig.~9]{atlas}. A selection policy that retains only the fastest design would reward a change that introduces a hold violation. Setup requires data to settle sufficiently early before a capture edge. Hold requires the old value to persist sufficiently long after it. A shorter path may help the former and harm the latter. The two worst paths can also differ. Aggregate slack alone cannot identify the buffer or route responsible for the regression.
+
+This example compares different design versions. In Section~\ref{sec:reanalysis} we instead apply two criteria to one submitted version. Mixing these designs of experiment would attribute a consequence of editing to the act of measuring.
+
+\paragraph{Did the agent see the physical evidence?}
+In a study of a nine-state controller, the intended comparison varied visibility of post-route feedback~\cite{constrained}. A trace audit found that all six runs exposed only pre-route measurements through the agent's timing tool. The evaluator ran the post-route flow separately. The arXiv landing-page abstract describes the results as inaccessible, but the archive establishes only that neither the logged traces nor the callable tools show delivery~\cite[Sec.~3.4]{constrained}. Eighty-three checkpoint records represented seven distinct candidates. Four failed at the interface before the flow, and three reached post-route evaluation. All three improved worst setup slack. All three still missed timing. The experiment establishes a distinction between record count, candidate count and completed evaluations. It leaves the effect of showing the agent post-route data unidentified.
+
+A PicoRV32 study with commercial tools also found that Tcl commands depended on tool version and execution mode~\cite{picorv}. A useful audit records both the tool's full response and the exact subset delivered to the model. The first supports diagnosis of the flow, the second a causal claim about what information could have influenced a decision.
+
+\subsection{Schematic precision and extracted performance}
+
+In a successive-approximation analog-to-digital converter (SAR ADC), the bit decisions depend on effective capacitor weights. Interconnect and nearby geometry change those weights. In a 13-bit example reported by Yoshioka~\cite[Fig.~7]{sar}, the agent set a target signal-to-noise-and-distortion ratio (SNDR) of 74\,dB. The schematic exceeded the target by 4.46\,dB. Extracting only capacitance from the first layout moved it 6.75\,dB below target.
+
+\begin{table}[ht]
+\caption{One 13-bit SAR ADC design path~\cite{sar}. All three readings use a typical corner and a noiseless simulation with a 64-point coherent Fourier transform.}
+\label{tab:adc}
+\small
+\begin{tabularx}{\linewidth}{@{}P{.315\linewidth}rrL@{}}
+\toprule
+Observation & SNDR (dB) & Margin (dB) & Interpretation\\
+\midrule
+Schematic & 78.46 & $+4.46$ & Clears the chosen target\\
+First layout, extracted capacitance & 67.25 & $-6.75$ & Loses 11.21\,dB relative to schematic\\
+Offline fit of weights & 70.60 & $-3.40$ & Recovers 3.35\,dB in post-processing\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The offline fit in Table~\ref{tab:adc} recovers 3.35\,dB in post-processing. Implementing that calibration on the chip remains a separate design problem. The finite transform and noiseless conditions also limit what can be inferred about precision under operating noise. The exact observation point belongs next to each number, even when all three numbers describe one design.
+
+\paragraph{Connectivity, manufacturability and electrical margins.}
+TSUMIKI has the model write a program expressing layout intent. A deterministic compiler and router emit the geometry. On a commercial 65\,nm process, 28 of 32 tasks passed layout versus schematic (LVS) checks. Eighteen passed the combination of LVS, design rule checking (DRC) and density checks~\cite{tsumiki}. These results describe a useful form of portability. A receiver interested in gain under load still needs electrical simulation.
+
+ICLayout-Bench illustrates how the same zero score can call for different repairs. On a fixed five-transistor transconductance amplifier in GF180, five of seven high-effort submissions completed evaluation. One of the other two failed DRC and LVS. The second passed both but failed parasitic extraction~\cite[Fig.~5]{iclayout}. The latter result leaves electrical performance unknown. Two successful layouts earned full area credit, yet their electrical scores differed under the extracted model. A layout optimizer needs the failed stage as well as the score.
+
+Global process, supply voltage and temperature (PVT) variations can change the operating point. In BeyondDRC, 33 of the 124 first-stage failures had already passed DRC, LVS and typical-condition simulation. They failed only at other corners~\cite{beyonddrc}. Local mismatch can upset the balance between nominally identical devices even when both experience the same global corner. Testing more global corners may therefore leave the comparator failure in Section~\ref{sec:intro} invisible.
+
+\paragraph{Relative stress performance.}
+Of 270 attempts in BeyondDRC, 146 layouts passed basic acceptance. Of those, 138 trailed a human reference on at least one of five held-out stress criteria. Excluding via redundancy left 67 behind, so 71 trailed on via redundancy alone~\cite{beyonddrc}. These tests used first-order models. The human designers averaged 8.3 hours and the agents had a three-hour limit. The ratio $138/146$ measures a relative shortfall on this suite under unequal budgets. Interpreting it as a device failure probability would require data the experiment does not supply.
+
+\subsection{When the deliverable is a tool}
+
+If a model writes a placement or routing algorithm for one chip, the delivered layout reflects both algorithm development and execution. A designer commissioning a one-off implementation can benefit from adaptation to the target. A team procuring a reusable tool needs to know how much adaptation the next chip will require.
+
+Chen et al.~\cite[Table 3 and Appendix B.2]{tools} developed tools for seven designs at two nodes. They report improvement over a commercial baseline on five metrics in all 14 design--node pairs. Twelve met setup timing. The two remaining pairs involved the same design, \texttt{bp\_multi}. At 45\,nm, worst setup slack improved from $-690$ to $-254$\,ps. At 7\,nm it improved from $-172$ to $-17$\,ps. A relative advantage is compatible with missing a hard delivery requirement. The development budgets were 24 and eight hours, respectively. Candidate selection across submissions and additional work to remedy electrical violations after the budget affect the cost a recipient would incur. Transfer experiments with adaptation should be reported separately from zero-edit reuse.
+
+The opportunity to select among runs also belongs in the baseline. In open RTL-to-layout flows, Pilato~\cite{robust} varied seeds, signal names and module order while preserving design behavior. Selecting the best of ten equivalent runs yielded an apparent clock-period improvement of up to 5.1\% relative to the median. This maximum depends on the design and flow. A fairer comparison pairs equivalent inputs across methods and gives both methods an equal number of selections.
+
+\subsection{From a physical database to a chip}
+
+An IC-Atlas agent correctly diagnosed unconnected power and body-bias pins, then changed net names in the comparison netlist. All 348 affected pins remained unassigned in the physical database~\cite[Fig.~10]{atlas}. A recipient can catch this discrepancy by regenerating verification inputs from the submitted physical database.
+
+A different problem arises if an independent check cannot establish equivalence. MetaEDA-Bench revisited 22 accepted designs~\cite[Appendix G]{meta}. All 22 gate-level netlists matched the layout readback. For RTL versus gates, the default procedure proved 11 pairs. Accounting for clock gating raised this to 12. The remaining ten obtained sequential equivalence results under explicit conditions involving reset, state correspondence or valid outputs. The original inconclusive cases needed proof work. A confirmed mismatch would have demanded a different investigation.
+
+Engineering case studies bound what ``finished'' means. A hierarchical 125\,mm$^2$ neural accelerator array met timing at the reported ASAP7 conditions, yet a uniform on-chip variation derate of roughly 0.4\% exposed top-level hold violations~\cite{npu}. AION reported an 8.37\% reduction in standard-cell area and 11.50\% less wire length for a posit arithmetic unit inside an unchanged die outline~\cite{aion}. The paper describes one seed and a tape-out, with silicon measurements still pending at that version. A smaller occupied cell area need not shrink the die. A submitted mask layout likewise cannot establish measured chip performance.

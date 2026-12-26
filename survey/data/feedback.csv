@@ -1,0 +1,4 @@
+version,location,feedback,n,visible,public,accepted,hours_table,agent_hours
+2611.33093v1,50,output-only,384,219,199,144,38,1926.8
+2611.33093v1,50,coarse-state,384,252,252,208,38,1941.1
+2611.33093v1,50,full-state,384,314,314,295,38,1931.5

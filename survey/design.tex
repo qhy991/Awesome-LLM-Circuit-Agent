@@ -1,0 +1,181 @@
+\section{From intent to a testable claim}\label{sec:verify}
+
+\subsection{A missing cycle in a specification}
+
+Suppose a sender must deliver three words, $A,B,C$, in order. At each rising edge a transfer occurs if both \texttt{valid} and \texttt{ready} are high. The sender must hold the current word during a stall. A faulty implementation advances its pointer whenever \texttt{valid} is high. A testbench that always asserts \texttt{ready} cannot distinguish these two designs. Table~\ref{tab:stall} introduces exactly one stalled edge.
+
+\begin{table}[ht]
+\caption{Illustrative trace constructed for this survey. The receiver observes $A,B,C$ from the correct sender and $A,C$ from the faulty one.}
+\label{tab:stall}
+\small
+\begin{tabularx}{\linewidth}{@{}ccLL@{}}
+\toprule
+Edge & Ready & Advance on transfer & Advance on valid alone\\
+\midrule
+1 & 1 & Present $A$, transfer $A$ & Present $A$, transfer $A$\\
+2 & 0 & Present $B$, hold $B$ & Present $B$, discard $B$ after edge\\
+3 & 1 & Present $B$, transfer $B$ & Present $C$, transfer $C$\\
+4 & 1 & Present $C$, transfer $C$ & No word valid\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+A scoreboard reports the first wrong received word on edge 3. The faulty transition occurred on edge 2. Delaying the output could move the reported mismatch while leaving the lost word unrecoverable. A diagnostic useful for repair must expose the enable condition of the pointer at the earlier edge.
+
+The source of the specification determines whether an agent will even look for this failure. SpecLoop describes an existing implementation, regenerates RTL from the description and uses equivalence counterexamples to refine it~\cite{specloop}. If the original sender drops $B$, faithful reconstruction can reproduce the defect. FormalRTL uses an executable software model as a reference~\cite{formalrtl}. Such a model can fix the output sequence and still leave the permitted latency ambiguous. VClare studies how to repair incomplete or contradictory specifications using text and simulation evidence~\cite{vclare}. The authority to decide between competing interpretations belongs with the person or system that owns the requirement.
+
+\subsection{Testing the checker}
+
+Revealing the error in Table~\ref{tab:stall} requires a stimulus that creates a stall, a monitor that records completed transfers, and an oracle that knows the intended sequence. A coverage counter may confirm the stall without observing a lost word. A correct assertion may never see its antecedent. If the test generator and the design generator share the same mistaken interpretation, another round of generation can reinforce the error.
+
+Triptych supplies linked evidence for 130 RTL bugs, separating root-cause statements, assertions that detect violations and positive and negative stimuli~\cite{triptych}. UCAgent uses hierarchical labels to connect specifications, coverage and test artifacts through a configurable 31-stage workflow~\cite{ucagent}. These mechanisms make it possible to distinguish a missed input condition from a faulty decision rule. For multi-module problems such as ChipVerilog~\cite{chipverilog}, this distinction also helps identify the first module to violate a contract.
+
+Mutation testing asks a complementary question. If a known change is injected, does the testbench notice it? GateTruth reports that 46 of 60 testbenches detected at least 95\% of the injected mutations under its protocol~\cite{gatetruth}. A mutation score depends on which changes were generated and whether they alter observable behavior. It cannot estimate the probability of detecting an arbitrary design defect.
+
+VeriScope instead studied disagreement among evaluators. In a stratified sample of 100 simulation passes with divergent judgments, manual review attributed 70 cases to insufficient tests, 12 to RTL defects and 18 to evaluator error~\cite{veriscope}. The denominator is the disagreement sample. Twelve percent would be an inappropriate estimate of defect prevalence among all simulation passes. An evaluation intended to estimate that prevalence would also need a sample of cases on which the evaluators agreed.
+
+CorrectBench~\cite[Tables I--II]{correctbench} uses disagreement across generated RTL implementations to locate suspect test scenarios. Its evaluator reserves mutants of the reference RTL. Over five runs on 156 tasks, a mean of 155.8 testbenches passed the syntax check and 124.0 accepted the reference implementation. Only 109.4 also agreed with the reference testbench on at least eight of ten mutants. A checker that accepts every implementation could clear the second test. The last test asks whether it can also discriminate among implementations.
+
+\subsection{What a proof covers}
+
+A safety property can require data to remain stable while a transfer is blocked. A liveness property can require every offered word eventually to transfer. A receiver that may remain stalled forever defeats the latter. A receiver assumed always ready makes the stall property vacuous. The environment assumptions should therefore appear alongside the proved statement, with a witness that the relevant condition can occur.
+
+OptiLean fixes a functional specification and a worst-case completion bound, then asks for an implementation and a proof~\cite{optilean}. Compositional proofs make it possible to reuse local results, provided that the caller establishes the assumptions required by the component. The translation between the hardware and its formal model remains part of the argument.
+
+AssertALL provides a concrete accounting of that translation~\cite{assertall}. Its bridge theorem has 128 obligations. Nineteen hold by construction in the chosen configuration. Of the 109 requiring proof, 63 were proved. The other 46 enter the theorem as explicit assumptions after bounded checking, with 44 reaching the planned depth. A reader deciding whether to reuse the result needs both the top-level statement and this partition. For operational screening, GRADE-RTL separates interface, compilation, elaboration, completeness and equivalence checks~\cite{grade}. A timeout can block a candidate from proceeding just as a counterexample can. Only the latter provides an observed violating behavior.
+
+\section{How feedback changes a design}\label{sec:search}
+
+\subsection{Localization and repair in RTL}
+
+Compilation diagnostics often name the line that needs editing. A mismatch at a module output can originate several state transitions earlier. MAGE uses state checkpoints to bring detection closer to the first divergent transition~\cite{mage}. DeRTL separates structural, protocol and functional requirements, compiles them to an executable intermediate representation, and replays individual instances using their actual inputs~\cite{dertl}. When a module computes the expected output for those inputs but the integrated result is wrong, the upstream connection or a preceding transition deserves attention.
+
+On the 17 ChipVerilog tasks with at least three modules, direct generation solved none within five candidates for each of the three evaluated models. Repairing directly generated candidates solved five tasks per model. Contract-guided generation alone solved three. Combining contract guidance and repair solved ten for DeepSeek V4 Pro, ten for Claude Opus 4.5 and nine for GPT-5.4 Sol~\cite[Table III]{dertl}. These are task counts recovered from pass@5. Without task identities the five and three cannot be added as disjoint successes. The experiment also changes the cost of obtaining each candidate.
+
+DeRTL also illustrates why the direction of conditioning matters. On ChipVerilog, 95.24\% of candidates passing the preliminary check passed the official suite. The residual failure rate among preliminary passes was therefore 4.76\%. The reported 0.93\% conditions on official failures and measures how many the preliminary check let through~\cite{dertl}. The first conditional probability informs a recipient. The second informs the designer of a screening test.
+
+\subsection{Which transformations are legal?}
+
+The agent may choose a flow parameter, replace a local expression, change the number of pipeline stages, or alter the entire schedule. These interventions expand the search space in different ways. ORFS-agent selects implementation parameters~\cite{orfs}. RTLScout exposes subcircuit-level synthesis and arithmetic choices in a hardware description language~\cite{rtlscout}. Dr.~RTL inspects timing paths and compares rewrites~\cite{drrtl}. AUTOGATE uses long activity traces to guide clock gating~\cite{autogate}. An activity trace supports a power estimate for that workload. A low switching count alone says little about whether a sleeping block wakes correctly.
+
+Let $A$ denote area, $C$ the cycles needed for a fixed workload and $T$ the cycle time. Area times runtime is $ACT$. Using $AT$ instead can reward the addition of pipeline stages even when they increase latency for the workload. For a stream, initiation interval and backpressure may matter more than single-request latency. The required observation point must be settled before an optimizer can judge a faster design.
+
+Beyond Equivalence compares cycle-level agreement with agreement on task outputs~\cite[Table 2]{beyond}. Under the latter contract, which permits rescheduling computations and memory accesses, the best of three runs achieved a smaller area--runtime product on each of six tasks. An improved matrix multiplication design could still consume more energy. The estimate used post-synthesis activity and did not capture every effect of routing or clock distribution. This comparison establishes what a particular relaxation made attainable. It cannot establish cycle equivalence for the newly selected design.
+
+\paragraph{Which reference determines an improvement?}
+Fang et al.~\cite[Table~1]{rtlopt} distinguish beating a suboptimal input from beating a human-optimized reference after checking equivalence. The former tests whether the agent can recover avoidable inefficiency. The latter asks whether it can advance an already optimized design. PostEDA-Bench~\cite[Table~3]{posteda} reports success over five runs per task and a normalized improvement score for partial progress. Its single- and multiple-objective tasks differ. Dividing their success rates would not measure how many of the same designs satisfy one more constraint.
+
+\subsection{When a compiler chooses the hardware}
+
+Suppose an agent unrolls a loop in C++ to process four samples per cycle. Four reads still compete for a single memory port. The program can compile and return the right values while the hardware schedule serializes the accesses. A schedule report may prompt the agent to partition storage. This is a change of representation in Table~\ref{tab:matrix}. To compare the same implementation later, save the directives, tool version and generated RTL with the source.
+
+HLS-Eval~\cite[Fig.~2]{hlseval} gives a coding agent a C++ compiler during search. On its basic generation tasks, the authors evaluated ten samples per case for parsing, compilation, functional behavior and high-level synthesis (HLS). With gpt-oss-120b, pass@10 reached 100\% at each stage and pass@1 exceeded 90\%. Every task had a synthesizable solution among ten tries. Which solution would a controller choose using only the observations available before delivery?
+
+TuRTLe~\cite[Sec.~II]{turtle} evaluates generated RTL through syntax, functionality and synthesis and compares implementation quality with a human reference. Its single-sample results illustrate a different baseline. A cascade of tests run by an evaluator can locate failures even if no result ever reaches a generator. To measure the benefit of the compiler feedback in HLS-Eval, one could withhold the diagnostics in one arm while fixing the sampling budget, final selector and independent tests.
+
+\subsection{Analog design separates topology from sizing}
+
+Suppose an amplifier misses its gain target. The operating point may be poor, or the topology may have insufficient voltage headroom. A change in transistor width modifies transconductance, output resistance and parasitics together. Adding a second gain stage introduces a new stability problem. One gain measurement rarely distinguishes these explanations.
+
+Write $G$ for a topology, $\theta$ for its sizes and bias parameters, $c$ for an operating condition, and $m_j$ for the signed margin of specification $j$, positive on the acceptable side. A fixed-topology sizing problem asks whether
+\begin{equation}
+  \exists\,\theta\in\Theta(G)\quad \forall\,c\in\mathcal C,\ \forall\,j,\qquad
+  m_j(G,\theta,c)\geq 0 .
+  \label{eq:sizing}
+\end{equation}
+Moving the existential quantifier inside the loop over corners would allow a different manufactured geometry at each corner. A circuit with a programmable trim can adapt only through the controls and measurements the contract actually permits. A failed finite search leaves the feasibility of~\eqref{eq:sizing} unresolved.
+
+Several representations help a model decide which variable to change. LaMAGIC generates topology, while CircuitFormer learns a vocabulary of frequent subcircuits to encode connectivity~\cite{lamagic,circuitformer}. TopoSizing recovers relationships among devices, blocks and stages~\cite{toposizing}. Bujana and Karsilayan~\cite{calibrate} have the model write a sizing function and recalibrate its predictions against simulated circuit and device measurements. A designer can inspect an erroneous equation separately from an incorrect identification of the circuit stage. AnalogCoder-Pro delegates part of the continuous search to Bayesian optimization~\cite{pro}. In each case the interface to the optimizer limits the repairs it can find.
+
+ADO-LLM~\cite[Fig.~1 and Tables 3 and 5]{adollm} shows why the source of a candidate matters. A language model uses previously simulated designs to propose one point in a batch. Gaussian process Bayesian optimization supplies four more. At 105 simulations the best hybrid point met the listed constraints on each of two circuits. The initialization also changed. To isolate the effect of the model's proposals, one could hold the initial points fixed and replace just the fifth proposal. Best points alone cannot tell us how often the procedure would deliver a feasible circuit.
+
+\subsection{What a paired repair experiment establishes}\label{sec:paired}
+
+AnalogTriage offers a particularly informative comparison~\cite[Sec.~4.3 and Appendix A]{triage}. Two procedures start from copies of the same 60 PhyChip candidates, using GPT-5.4-mini and two subsequent repair opportunities. The candidates cover current mirrors, common-source amplifiers and differential pairs. One procedure follows AnalogPro. The other can route a measurable but failing candidate to a numerical search that preserves topology. A solution is written back into the executable design and evaluated again.
+
+\begin{table}[ht]
+\caption{Paired outcomes for 60 starting candidates~\cite{triage}. Each row and column refers to a procedure applied to the same initial designs. A non-pass may include an evaluation error.}
+\label{tab:repair}
+\small\centering
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+ & AnalogTriage pass & AnalogTriage non-pass & Total\\
+\midrule
+AnalogPro pass & 18 & 0 & 18\\
+AnalogPro non-pass & 20 & 22 & 42\\
+\midrule
+Total & 38 & 22 & 60\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table~\ref{tab:repair} shows why the net gain is informative here. All 18 baseline successes survived, and 20 additional candidates passed. Nineteen of the 20 were common-source designs. One was a current mirror. A team whose failures mostly involve differential pairs should place little weight on the pooled gain alone. The successful fixed-topology replays demonstrate that a topology change was unnecessary for these 20 candidates.
+
+Equal revision opportunities still permitted very different amounts of computation. After initial generation the baseline invoked the checker 86 times. AnalogTriage invoked it 16,769 times, including 16,703 during search. The source records lack wall time. Dividing the difference in invocations by 20 gives about 834 additional checker calls per net additional success across this cohort. This accounting ratio includes calls spent on unsuccessful attempts. It is neither a measured latency nor the average cost of repairing a successful candidate. To isolate the routing decision, a follow-up comparison would give both procedures access to the same numerical budget and vary the rule for spending it.
+
+\subsection{What persists across iterations?}
+
+\paragraph{Model parameters.}
+ChipSeek uses EDA outcomes to shape rewards for Verilog generation~\cite{chipseek}. The clock-constraint study in the introduction reports an instructive training sequence on the same 99 files~\cite[Table VI]{sdc}. For Qwen3-8B, tool sanity passes increased from 33 to 82 after supervised fine-tuning and to 84 after reinforcement learning. Counts that also met the specification rose from 10 to 63 to 72. The last training step gains two under one criterion and nine under the other. These are displayed means over five runs.
+
+The reward also defines what future policies learn to optimize. A learner rewarded only for removing diagnostics can choose the wrong clock source in Section~\ref{sec:intro}. A practical comparison would train from one checkpoint on the same files and tool budget, varying whether a reward requires specification agreement. On untouched designs, count both incorrect repairs that clear the checker and correct repairs that it rejects. The published training sequence changes the training procedure and cannot isolate this reward effect.
+
+\paragraph{Memory.}
+AnalogAgent divides generation, optimization and knowledge curation among roles and retrieves prior experience for later designs~\cite{analogagent}. AnalogSAGE uses a stratified memory~\cite{sage}. Dr.~RTL retains strategies derived from parallel rewrites~\cite{drrtl}. A study of transfer should freeze the initial memory and split by design family. When neighboring parameterizations of one amplifier are assigned to different splits, retrieving the earlier dimensions may be sufficient to solve the purportedly new task.
+
+\paragraph{Control flow.}
+VFlow treats a workflow as a graph of model invocations~\cite{vflow}. RTLStrategist distinguishes repair under the current workflow from revising the strategy itself~\cite{strategist}. ACE-RTL exchanges information between a generator, a reflector and a coordinator while exploring parallel debugging trajectories~\cite{ace}. The distinction between coordination and extra sampling is experimentally consequential. One control is independent sampling at the same total budget with the same final selector. Comparing time to the first qualifying artifact tests exploration. Comparing the probability of delivering such an artifact once it exists tests selection. The two can move in opposite directions.
+
+\subsection{When does division of labor pay off?}
+
+A verification specialist can send a designer either a mismatch at the output or a trace that identifies the first faulty state transition. The trace can save the designer a second search. In contrast, two independent designers exploring alternative pipelines can gain from diversity even if they never exchange a trace. Removing one designer also removes its compute budget. Table~\ref{tab:handoffs} proposes ways to isolate the value of the information exchanged.
+
+\begin{table}[ht]
+\caption{What one role hands to the next. The last column proposes a comparison to test the value of that handoff.}
+\label{tab:handoffs}
+\small
+\begin{tabularx}{\linewidth}{@{}P{.23\linewidth}LL@{}}
+\toprule
+Organization & Information passed & Comparison with the same budget\\
+\midrule
+Staged checks, UCAgent~\cite{ucagent} & Links among requirements, tests and coverage & Give the same checker outputs with and without these links\\
+Parallel repair, ACE-RTL~\cite{ace} & RTL candidates and reflections on failures & Run independent branches with the same final selector\\
+Memory, AnalogAgent~\cite{analogagent} & Prior designs and optimization experience & Freeze the library and withhold related circuit families\\
+Planning, RTLStrategist~\cite{strategist} & A plan that a failed attempt can change & Keep the plan fixed while allowing the same number of edits\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+A planner can also decide which model should make an edit and when to switch to a more expensive one. Dai and Mohammadi~\cite[Table V]{roles} tested such a controller on four held-out analog layout repairs, twice per task. Both the controller and GPT-6 Astra alone fixed seven of eight episodes. On three tasks the controller spent only 15--40\% as much per verified fix. On the open connection task, the report identified the net, but the layout lacked the wire names needed to locate it. Escalation cost \$2.771 per fix on that task, against \$1.431 for Astra alone. Including failed attempts, spend per verified fix across the suite was \$0.457 for the controller and \$0.422 for Astra alone.
+
+The apparent economy of delegation therefore depends on the mix of repairs. The controller also updated its estimates across episodes. A deployment study should report the order of jobs and retain the cost of unsuccessful escalations. Eight episodes provide little evidence about the frequency of a costly routing mistake on another design family.
+
+\subsection{Which mechanisms improve delivery?}\label{sec:mechanisms}
+
+An engineer with another hour to spend can buy a better diagnostic or try more designs. The experiments in Table~\ref{tab:mechanism} distinguish these options to different degrees. Each row compares systems within one study. The outcomes use different tasks and pass criteria.
+
+\begin{table}[ht]
+\caption{Changes during search. Each arm can produce its own submission. Counts are functional or final passes unless specified.}
+\label{tab:mechanism}
+\small
+\begin{tabularx}{\linewidth}{@{}P{.24\linewidth}LL@{}}
+\toprule
+Intervention & Evidence within the study & What else can change?\\
+\midrule
+Waveform tracing~\cite[Table~2]{verilogcoder} & Planner 1 rises from 66.7 to 78.2\%. Planner 2 rises from 74.4 to 94.2\%. & Both planners gain access to another tool. Equal token use was not established.\\
+Waveform specialists and memory~\cite[Tables~2, 5]{ft027} & Full system, single debugging agent and no memory average 44.00, 43.67 and 41.00 passes out of 50. & Debugging starts on different subsets. The three runs per arm give little precision.\\
+State location~\cite[Table~34]{aichip} & Of 384 matched comparisons, 169 pass only with full state and 18 only with output feedback. & Instances, caps and final evaluator match. Actual edits and runtime can differ.\\
+Fixed-topology search~\cite{triage} & Passes rise from 18 to 38 out of 60. & Checker calls rise from 86 to 16,769.\\
+Training for clock repair~\cite[Table~VI]{sdc} & After supervised training, the reinforcement step raises mean specification passes from 63 to 72 of 99. & Training and policy change together.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\paragraph{Does the planner affect the value of a trace?}
+On 156 VerilogEval-Human v2 problems, adding waveform tracing yields gains of 11.5 and 19.8 percentage points under the two planners. The difference of 8.3 points uses displayed rates. A graph-based plan records signal relations that a trace can help check. Testing this explanation requires the four configurations under a common resource cap, with the same problems and repeated runs. The observed difference alone cannot identify the cause.
+
+\paragraph{A better repair fraction can accompany fewer deliveries.}
+VeriMA's single RTLLM v2 run repairs 10 of 14 tasks sent to waveform debugging and delivers 44 of 50 functional designs. Removing waveform memory raises the conditional repair fraction to 11 of 12 but reduces deliveries to 42 of 50 and increases token use from 3.40 to 4.61 million~\cite[Table~2]{ft027}. The debugging subsets differ. For an intervention on the repair policy alone, copy the same failed designs to each arm. For a workflow comparison, charge both arms for all 50 tasks.
+
+\paragraph{Which gains persist?}
+Topology guidance can help an analog optimizer reach a working circuit earlier even if the unguided search catches up (Section~\ref{sec:budget}). A multi-agent or memory intervention can similarly change the number of branches visited. Logging both the first feasible candidate and the delivered version distinguishes faster discovery from better selection. Section~\ref{sec:visible} uses matched attempts to examine what richer diagnostics change.

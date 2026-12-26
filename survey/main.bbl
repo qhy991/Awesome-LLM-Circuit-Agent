@@ -1,0 +1,509 @@
+\begin{thebibliography}{10}
+
+\bibitem{sdc}
+Geuna Chang, Sohee Son, Min Kim, and Youngsoo Shin.
+\newblock {Post-Synthesis Clock-Constraint Repair Using an LLM Agent}.
+\newblock \href{https://arxiv.org/abs/2612.30219v1}{arXiv:2612.30219v1}, 2026.
+
+\bibitem{ams}
+Tianrun Gou, Qingyao Yang, Vincent Xu, Charles Chen, Kevin Li, Bei Yu, Ngai Wong, and Elvis Zhang.
+\newblock {AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout}.
+\newblock \href{https://arxiv.org/abs/2612.24915v1}{arXiv:2612.24915v1}, 2026.
+
+\bibitem{atlas}
+Qingyao Yang, Tianrun Gou, Wendong Xu, Chenchen Ding, Liang Chen, Kuan Li, and Ngai Wong.
+\newblock {IC-Atlas: Benchmarking AI Agents for Chip Design from Specifications to Physical Layout}.
+\newblock \href{https://arxiv.org/abs/2612.04375v1}{arXiv:2612.04375v1}, 2026.
+
+\bibitem{aichip}
+Guangyuan Wang, Chengran Li, Minchen Luo, Jichen Feng, Mengdi Wang, and Yifan Zhang.
+\newblock {AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design}.
+\newblock \href{https://arxiv.org/abs/2611.33093v1}{arXiv:2611.33093v1}, 2026.
+
+\bibitem{pan}
+Jingyu Pan, Guanglei Zhou, Chen-Chia Chang, Isaac Jacobson, Jiang Hu, and Yiran Chen.
+\newblock {A Survey of Research in Large Language Models for Electronic Design Automation}.
+\newblock {\em ACM Trans. Des. Autom. Electron. Syst.}, 30(3):34:1--34:21, 2025.
+\newblock \href{https://doi.org/10.1145/3715324}{doi:10.1145/3715324}. \href{https://arxiv.org/abs/2501.09655v1}{arXiv:2501.09655v1}.
+
+\bibitem{wu}
+Zhengfeng Wu, Ziyi Chen, Nnaemeka Achebe, Vaibhav~V. Rao, Pratik Shrestha, and Ioannis Savidis.
+\newblock {Emerging ML-AI Techniques for Analog and RF EDA}.
+\newblock \href{https://arxiv.org/abs/2506.00007v1}{arXiv:2506.00007v1}, 2025.
+
+\bibitem{liu}
+Jiawei Liu, Peiyi Han, Yuntao Lu, Su~Zheng, Fengyu Yan, and Bei Yu.
+\newblock {Agentic Electronic Design Automation: A Handoff Perspective}.
+\newblock \href{https://arxiv.org/abs/2606.19795v2}{arXiv:2606.19795v2}, 2026.
+
+\bibitem{dawn}
+Zelin Zang, Yuhang Song, Aili Wang, Bingo Wing-Kuen Ling, Qi~Sun, Zhen Lei, Fuji Yang, Cheng Zhuo, and Jiebo Luo.
+\newblock {The Dawn of Agentic EDA: A Survey of Autonomous Digital Chip Design}.
+\newblock \href{https://arxiv.org/abs/2512.23189v2}{arXiv:2512.23189v2}, 2025.
+
+\bibitem{youngman}
+Matthew Youngman, Cristian Sestito, and Themis Prodromakis.
+\newblock {LLMs in Digital EDA: A perspective on shifting roles from Generation to Orchestration}.
+\newblock \href{https://arxiv.org/abs/2608.27184v1}{arXiv:2608.27184v1}, 2026.
+
+\bibitem{xing}
+Mingzhe Xing, Bowei Dai, Xuanzhe Ye, Boyuan Zeng, Ziqi Li, Shudong Chen, Bing Li, Hailong Shi, Zhiqiang Li, Hanbo Jia, Zhixiong Di, Tianyu Jia, Zhicheng Yao, Bin Zhang, Zhiwei Xu, Peipei Liu, Chang Tian, and Hangyu Mao.
+\newblock {Agentic Chip Design: A Survey of Architectures, Design Methodologies, and Evaluation}.
+\newblock \href{https://www.preprints.org/manuscript/202611.0766}{Preprints.org 202611.0766.v1}, 2026.
+
+\bibitem{zheng}
+Hao Zheng, Jaime~Rafael Imperial, Bardia Nadimi, and Xiangfei Kong.
+\newblock {A Survey on LLM-Integrated Hardware Design Verification}.
+\newblock \href{https://arxiv.org/abs/2610.10580v1}{arXiv:2610.10580v1}, 2026.
+
+\bibitem{susan}
+Hepziba Susan, Shivaranjani~G. R., Malik Imran, Sumathi Gokulanathan, Muhammad Rashid, and Zain~Ul Abideen.
+\newblock {Large Language Models for RTL Design: A Review of Generation, Verification, Evaluation, and Implementation}.
+\newblock \href{https://arxiv.org/abs/2612.02496v1}{arXiv:2612.02496v1}, 2026.
+
+\bibitem{repo}
+{qhy991}.
+\newblock {Awesome-LLM-Circuit-Agent}.
+\newblock \href{https://github.com/qhy991/Awesome-LLM-Circuit-Agent/tree/6dc44f6a5fd01983b1ed0159bdac85e99dd2446e}{GitHub, snapshot 6dc44f6}, 2026.
+
+\bibitem{rtlfixer}
+Yunda Tsai, Mingjie Liu, and Haoxing Ren.
+\newblock {RTLFixer: Automatically Fixing RTL Syntax Errors with Large Language Model}.
+\newblock In {\em DAC}, pages 53:1--53:6, 2024.
+\newblock \href{https://doi.org/10.1145/3649329.3657353}{doi:10.1145/3649329.3657353}. \href{https://arxiv.org/abs/2311.16543v3}{arXiv:2311.16543v3}.
+
+\bibitem{veriassist}
+Hanxian Huang, Zhenghan Lin, Zixuan Wang, Xin Chen, Ke~Ding, and Jishen Zhao.
+\newblock {Towards LLM-Powered Verilog RTL Assistant: Self-Verification and Self-Correction}.
+\newblock \href{https://arxiv.org/abs/2406.00115v1}{arXiv:2406.00115v1}, 2024.
+
+\bibitem{verilogcoder}
+Chia-Tung Ho, Haoxing Ren, and Brucek Khailany.
+\newblock {VerilogCoder: Autonomous Verilog Coding Agents with Graph-based Planning and Abstract Syntax Tree (AST)-based Waveform Tracing Tool}.
+\newblock {\em Proc. AAAI Conf. Artif. Intell.}, 39(1):300--307, 2025.
+\newblock \href{https://doi.org/10.1609/aaai.v39i1.32007}{doi:10.1609/aaai.v39i1.32007}. \href{https://arxiv.org/abs/2408.08927v2}{arXiv:2408.08927v2}.
+
+\bibitem{chateda}
+Haoyuan Wu, Zhuolun He, Xinyun Zhang, Xufeng Yao, Su~Zheng, Haisheng Zheng, and Bei Yu.
+\newblock {ChatEDA: A Large Language Model Powered Autonomous Agent for EDA}.
+\newblock {\em IEEE Trans. Comput.-Aided Des. Integr. Circuits Syst.}, 43(10):3184--3197, 2024.
+\newblock \href{https://doi.org/10.1109/TCAD.2024.3383347}{doi:10.1109/TCAD.2024.3383347}. \href{https://arxiv.org/abs/2308.10204v4}{arXiv:2308.10204v4}.
+
+\bibitem{layoutcopilot}
+Bingyang Liu, Haoyi Zhang, Xiaohan Gao, Zichen Kong, Xiyuan Tang, Yibo Lin, Runsheng Wang, and Ru~Huang.
+\newblock {LayoutCopilot: An LLM-Powered Multiagent Collaborative Framework for Interactive Analog Layout Design}.
+\newblock {\em IEEE Trans. Comput.-Aided Des. Integr. Circuits Syst.}, 44(8):3126--3139, 2025.
+\newblock \href{https://doi.org/10.1109/TCAD.2025.3529805}{doi:10.1109/TCAD.2025.3529805}. \href{https://arxiv.org/abs/2406.18873v3}{arXiv:2406.18873v3}.
+
+\bibitem{adollm}
+Yuxuan Yin, Yu~Wang, Boxun Xu, and Peng Li.
+\newblock {ADO-LLM: Analog Design Bayesian Optimization with In-Context Learning of Large Language Models}.
+\newblock In {\em ICCAD}, pages 81:1--81:9, 2024.
+\newblock \href{https://doi.org/10.1145/3676536.3676816}{doi:10.1145/3676536.3676816}. \href{https://arxiv.org/abs/2406.18770v2}{arXiv:2406.18770v2}.
+
+\bibitem{correctbench}
+Ruidi Qiu, Grace~Li Zhang, Rolf Drechsler, Ulf Schlichtmann, and Bing Li.
+\newblock {CorrectBench: Automatic Testbench Generation with Functional Self-Correction using LLMs for HDL Design}.
+\newblock In {\em DATE}, pages 1--7, 2025.
+\newblock \href{https://doi.org/10.23919/DATE64628.2025.10992873}{doi:10.23919/DATE64628.2025.10992873}. \href{https://arxiv.org/abs/2411.08510v1}{arXiv:2411.08510v1}.
+
+\bibitem{adb}
+{Analog Design Bench Team}.
+\newblock {Long-Horizon Analog Design Bench: Benchmarking Agents on Hours-Long Analog and Mixed-Signal Circuit Design Tasks}.
+\newblock \href{https://arxiv.org/abs/2609.33356v2}{arXiv:2609.33356v2}, 2026.
+
+\bibitem{triage}
+Yundeng Li, Yuxin Zhao, Zhiqin Zhang, Zhuoyi Lin, and Zhiguang Cao.
+\newblock {AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents}.
+\newblock \href{https://arxiv.org/abs/2612.23942v2}{arXiv:2612.23942v2}, 2026.
+
+\bibitem{beyonddrc}
+Xintian Li, Zhishuai Zhang, and Lu~Jie.
+\newblock {BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout}.
+\newblock \href{https://arxiv.org/abs/2612.35410v1}{arXiv:2612.35410v1}, 2026.
+
+\bibitem{chipchat}
+Jason Blocklove, Siddharth Garg, Ramesh Karri, and Hammond Pearce.
+\newblock {Chip-Chat: Challenges and Opportunities in Conversational Hardware Design}.
+\newblock In {\em MLCAD}, pages 1--6, 2023.
+\newblock \href{https://doi.org/10.1109/MLCAD58807.2023.10299874}{doi:10.1109/MLCAD58807.2023.10299874}. \href{https://arxiv.org/abs/2305.13243v2}{arXiv:2305.13243v2}.
+
+\bibitem{chipgpt}
+Kaiyan Chang, Ying Wang, Haimeng Ren, Mengdi Wang, Shengwen Liang, Yinhe Han, Huawei Li, and Xiaowei Li.
+\newblock {ChipGPT: How far are we from natural language hardware design}.
+\newblock \href{https://arxiv.org/abs/2305.14019v4}{arXiv:2305.14019v4}, 2023.
+
+\bibitem{verigen}
+Shailja Thakur, Baleegh Ahmad, Hammond Pearce, Benjamin Tan, Brendan Dolan-Gavitt, Ramesh Karri, and Siddharth Garg.
+\newblock {VeriGen: A Large Language Model for Verilog Code Generation}.
+\newblock {\em ACM Trans. Des. Autom. Electron. Syst.}, 29(3):46:1--46:31, 2024.
+\newblock \href{https://doi.org/10.1145/3643681}{doi:10.1145/3643681}. \href{https://arxiv.org/abs/2308.00708v1}{arXiv:2308.00708v1}.
+
+\bibitem{verilogeval}
+Mingjie Liu, Nathaniel Pinckney, Brucek Khailany, and Haoxing Ren.
+\newblock {Invited Paper: VerilogEval: Evaluating Large Language Models for Verilog Code Generation}.
+\newblock In {\em ICCAD}, pages 1--8, 2023.
+\newblock \href{https://doi.org/10.1109/ICCAD57390.2023.10323812}{doi:10.1109/ICCAD57390.2023.10323812}. \href{https://arxiv.org/abs/2309.07544v2}{arXiv:2309.07544v2}.
+
+\bibitem{rtllm}
+Yao Lu, Shang Liu, Qijun Zhang, and Zhiyao Xie.
+\newblock {RTLLM: An Open-Source Benchmark for Design RTL Generation with Large Language Model}.
+\newblock In {\em ASP-DAC}, pages 722--727, 2024.
+\newblock \href{https://doi.org/10.1109/ASP-DAC58780.2024.10473904}{doi:10.1109/ASP-DAC58780.2024.10473904}. \href{https://arxiv.org/abs/2308.05345v3}{arXiv:2308.05345v3}.
+
+\bibitem{autochip}
+Shailja Thakur, Jason Blocklove, Hammond Pearce, Benjamin Tan, Siddharth Garg, and Ramesh Karri.
+\newblock {AutoChip: Automating HDL Generation Using LLM Feedback}.
+\newblock \href{https://arxiv.org/abs/2311.04887v2}{arXiv:2311.04887v2}, 2023.
+
+\bibitem{chipnemo}
+Mingjie Liu, Teodor-Dumitru Ene, Robert Kirby, Chris Cheng, Nathaniel Pinckney, Rongjian Liang, Jonah Alben, Himyanshu Anand, Sanmitra Banerjee, Ismet Bayraktaroglu, Bonita Bhaskaran, Bryan Catanzaro, Arjun Chaudhuri, Sharon Clay, Bill Dally, Laura Dang, Parikshit Deshpande, Siddhanth Dhodhi, Sameer Halepete, Eric Hill, Jiashang Hu, Sumit Jain, Ankit Jindal, Brucek Khailany, George Kokai, Kishor Kunal, Xiaowei Li, Charley Lind, Hao Liu, Stuart Oberman, Sujeet Omar, Ghasem Pasandi, Sreedhar Pratty, Jonathan Raiman, Ambar Sarkar, Zhengjiang Shao, Hanfei Sun, Pratik~P Suthar, Varun Tej, Walker Turner, Kaizhe Xu, and Haoxing Ren.
+\newblock {ChipNeMo: Domain-Adapted LLMs for Chip Design}.
+\newblock \href{https://arxiv.org/abs/2311.00176v5}{arXiv:2311.00176v5}, 2023.
+
+\bibitem{analogcoder}
+Yao Lai, Sungyoung Lee, Guojin Chen, Souradip Poddar, Mengkang Hu, David~Z. Pan, and Ping Luo.
+\newblock {AnalogCoder: Analog Circuit Design via Training-Free Code Generation}.
+\newblock {\em Proc. AAAI Conf. Artif. Intell.}, 39(1):379--387, 2025.
+\newblock \href{https://doi.org/10.1609/aaai.v39i1.32016}{doi:10.1609/aaai.v39i1.32016}. \href{https://arxiv.org/abs/2405.14918v2}{arXiv:2405.14918v2}.
+
+\bibitem{lamagic}
+Chen-Chia Chang, Yikang Shen, Shaoze Fan, Jing Li, Shun Zhang, Ningyuan Cao, Yiran Chen, and Xin Zhang.
+\newblock {LaMAGIC: Language-Model-based Topology Generation for Analog Integrated Circuits}.
+\newblock In {\em ICML}, volume 235 of {\em PMLR}, pages 6253--6262, 2024.
+\newblock \href{https://proceedings.mlr.press/v235/chang24c.html}{PMLR proceedings}. \href{https://arxiv.org/abs/2407.18269v2}{arXiv:2407.18269v2}.
+
+\bibitem{llana}
+Guojin Chen, Keren Zhu, Seunggeun Kim, Hanqing Zhu, Yao Lai, Bei Yu, and David~Z. Pan.
+\newblock {LLM-Enhanced Bayesian Optimization for Efficient Analog Layout Constraint Generation}.
+\newblock \href{https://arxiv.org/abs/2406.05250v3}{arXiv:2406.05250v3}, 2024.
+
+\bibitem{feedback}
+Jason Blocklove, Shailja Thakur, Benjamin Tan, Hammond Pearce, Siddharth Garg, and Ramesh Karri.
+\newblock {Automatically Improving LLM-based Verilog Generation using EDA Tool Feedback}.
+\newblock {\em ACM Trans. Des. Autom. Electron. Syst.}, 30(6):100:1--100:26, 2025.
+\newblock \href{https://doi.org/10.1145/3723876}{doi:10.1145/3723876}. \href{https://arxiv.org/abs/2411.11856v3}{arXiv:2411.11856v3}.
+
+\bibitem{mage}
+Yujie Zhao, Hejia Zhang, Hanxian Huang, Zhongming Yu, and Jishen Zhao.
+\newblock {MAGE: A Multi-Agent Engine for Automated RTL Code Generation}.
+\newblock In {\em DAC}, pages 1--7, 2025.
+\newblock \href{https://doi.org/10.1109/DAC63849.2025.11133191}{doi:10.1109/DAC63849.2025.11133191}. \href{https://arxiv.org/abs/2412.07822v1}{arXiv:2412.07822v1}.
+
+\bibitem{vflow}
+Yangbo Wei, Zhen Huang, Lei He, Li~Huang, Ting-Jung Lin, and Wei~W. Xing.
+\newblock {VFlow: Discovering Optimal Agentic Workflows for Verilog Generation}.
+\newblock In {\em ASP-DAC}, pages 355--361, 2026.
+\newblock \href{https://doi.org/10.1109/ASP-DAC66049.2026.11420713}{doi:10.1109/ASP-DAC66049.2026.11420713}. \href{https://arxiv.org/abs/2504.03723v2}{arXiv:2504.03723v2}.
+
+\bibitem{orfs}
+Amur Ghose, Andrew~B. Kahng, Sayak Kundu, and Zhiang Wang.
+\newblock {ORFS-agent: Tool-Using Agents for Chip Design Optimization}.
+\newblock In {\em MLCAD}, pages 1--13, 2025.
+\newblock \href{https://doi.org/10.1109/MLCAD65511.2025.11189204}{doi:10.1109/MLCAD65511.2025.11189204}. \href{https://arxiv.org/abs/2506.08332v3}{arXiv:2506.08332v3}.
+
+\bibitem{asicagent}
+Ahmed Allam, Youssef Mansour, and Mohamed Shalan.
+\newblock {ASIC-Agent: An Autonomous Multi-Agent System for ASIC Design with Benchmark Evaluation}.
+\newblock In {\em ICLAD}, pages 23--29, 2025.
+\newblock \href{https://doi.org/10.1109/ICLAD65226.2025.00033}{doi:10.1109/ICLAD65226.2025.00033}. \href{https://arxiv.org/abs/2508.15940v1}{arXiv:2508.15940v1}.
+
+\bibitem{pro}
+Yao Lai, Souradip Poddar, Sungyoung Lee, Guojin Chen, Mengkang Hu, Bei Yu, Ping Luo, and David~Z. Pan.
+\newblock {AnalogCoder-Pro: Unifying Analog Circuit Generation and Optimization via Multimodal LLMs}.
+\newblock {\em IEEE Trans. Comput.-Aided Des. Integr. Circuits Syst.}, 45(11):5149--5162, 2026.
+\newblock \href{https://doi.org/10.1109/TCAD.2026.3673493}{doi:10.1109/TCAD.2026.3673493}. \href{https://arxiv.org/abs/2508.02518v2}{arXiv:2508.02518v2}.
+
+\bibitem{analogtester}
+Weiyu Chen, Chengjie Liu, Wenhao Huang, Jinyang Lyu, Mingqian Yang, Yuan Du, Li~Du, and Jun Yang.
+\newblock {AnalogTester: A Large Language Model-Based Framework for Automatic Testbench Generation in Analog Circuit Design}.
+\newblock In {\em ISEDA}, pages 201--207, 2025.
+\newblock \href{https://doi.org/10.1109/ISEDA65950.2025.11100397}{doi:10.1109/ISEDA65950.2025.11100397}. \href{https://arxiv.org/abs/2507.09965v1}{arXiv:2507.09965v1}.
+
+\bibitem{sage}
+Zining Wang, Jian Gao, Weimin Fu, Xiaolong Guo, and Xuan Zhang.
+\newblock {AnalogSAGE: Self-evolving Analog Design Multi-Agents with Stratified Memory and Grounded Experience}.
+\newblock \href{https://arxiv.org/abs/2512.22435v1}{arXiv:2512.22435v1}, 2025.
+
+\bibitem{tb}
+Bardia Nadimi, Khashayar Filom, Deming Chen, and Hao Zheng.
+\newblock {TB or Not TB: Coverage-Driven Direct Preference Optimization for Verilog Stimulus Generation}.
+\newblock \href{https://arxiv.org/abs/2511.15767v1}{arXiv:2511.15767v1}, 2025.
+
+\bibitem{notso}
+Razine~Moundir Ghorab, Emanuele Parisi, Cristian Gutierrez, Miquel Alberti-Binimelis, Miquel Moreto, Dario Garcia-Gasulla, and Gokcen Kestor.
+\newblock {NotSoTiny: A Large, Living Benchmark for RTL Code Generation}.
+\newblock In {\em DAC}, pages 176:1--176:7, 2026.
+\newblock \href{https://doi.org/10.1145/3770743.3804379}{doi:10.1145/3770743.3804379}. \href{https://arxiv.org/abs/2512.20823v1}{arXiv:2512.20823v1}.
+
+\bibitem{ucagent}
+Junyue Wang, Zhicheng Yao, Yan Pi, Xiaolong Li, Fangyuan Song, Jinru Wang, Yunlong Xie, Sa~Wang, and Yungang Bao.
+\newblock {UCAgent: An End-to-End Agent for Block-Level Functional Verification}.
+\newblock \href{https://arxiv.org/abs/2603.25768v1}{arXiv:2603.25768v1}, 2026.
+
+\bibitem{picorv}
+Jinyuan Deng, Zhengrui Chen, Xufeng Wei, Tianyu Xing, Chenyi Wen, Qi~Sun, and Cheng Zhuo.
+\newblock {Can AI Agents Really Complete RTL-to-GDS? Lessons from Benchmarking Tool-Interactive EDA Workflows}.
+\newblock \href{https://arxiv.org/abs/2607.17528v3}{arXiv:2607.17528v3}, 2026.
+
+\bibitem{alw}
+{NovaSilicon Team}.
+\newblock {AnalogLayoutWorld: An Open Benchmark for Agentic Analog Layout Design}.
+\newblock \href{https://arxiv.org/abs/2611.16991v1}{arXiv:2611.16991v1}, 2026.
+
+\bibitem{meta}
+Yi~Ren, Zhihang Yuan, Chenhao Xue, Shenglu Hua, Bingzhe Wu, Runsheng Wang, Yuan Xie, Yibo Lin, and Guangyu Sun.
+\newblock {MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?}
+\newblock \href{https://arxiv.org/abs/2612.35130v2}{arXiv:2612.35130v2}, 2026.
+
+\bibitem{tools}
+Ming Chen, Chengrui Gao, Rong-Xi Tan, Peng Xie, Ruo-Tong Chen, Xi~Lin, Haoyuan Xu, Haopu Shang, Siyuan Xu, Mingxuan Yuan, Ke~Xue, and Chao Qian.
+\newblock {LLM Agents Can Beat Commercial EDA Tool from Scratch}.
+\newblock \href{https://arxiv.org/abs/2612.35488v1}{arXiv:2612.35488v1}, 2026.
+
+\bibitem{specloop}
+Fu-Chieh Chang, Yu-Hsin Yang, Hung-Ming Huang, Yun-Chia Hsu, Yin-Yu Lin, Ming-Fang Tsai, Chun-Chih Yang, and Pei-Yuan Wu.
+\newblock {SpecLoop: An Agentic RTL-to-Specification Framework with Formal Verification Feedback Loop}.
+\newblock \href{https://arxiv.org/abs/2603.02895v1}{arXiv:2603.02895v1}, 2026.
+
+\bibitem{strategist}
+Shukai Liu, Yu~Zhou, Qimin Xu, Siyu Wang, Cailian Chen, and Xinping Guan.
+\newblock {RTLStrategist: Task-Adaptive and Revisable Workflow Strategies for Multi-Agent RTL Generation}.
+\newblock \href{https://arxiv.org/abs/2612.28436v1}{arXiv:2612.28436v1}, 2026.
+
+\bibitem{rtlscout}
+Felix Arnold, Ryan Amaudruz, Dimitrios Tsaras, Renzo Andri, and Lukas Cavigelli.
+\newblock {RTLScout: Joint Agentic Code and Synthesis Optimization for Efficient Digital Circuits}.
+\newblock \href{https://arxiv.org/abs/2606.06530v3}{arXiv:2606.06530v3}, 2026.
+
+\bibitem{analogagent}
+Zhixuan Bao, Zhuoyi Lin, Jiageng Wang, Jinhai Hu, Yuan Gao, Yaoxin Wu, Xiaoli Li, and Xun Xu.
+\newblock {AnalogAgent: Self-Improving Analog Circuit Design Automation with LLM Agents}.
+\newblock In {\em KDD}, volume~2, pages 10419--10429, 2026.
+\newblock \href{https://doi.org/10.1145/3770855.3818993}{doi:10.1145/3770855.3818993}. \href{https://arxiv.org/abs/2603.23910v1}{arXiv:2603.23910v1}.
+
+\bibitem{ace}
+Chenhui Deng, Zhongzhi Yu, Guan-Ting Liu, Nathaniel Pinckney, Brucek Khailany, and Haoxing Ren.
+\newblock {ACE-RTL: When Agentic Context Evolution Meets RTL-Specialized LLMs}.
+\newblock \href{https://arxiv.org/abs/2602.10218v2}{arXiv:2602.10218v2}, 2026.
+
+\bibitem{drrtl}
+Wenji Fang, Yao Lu, Shang Liu, Jing Wang, Ziyan Guo, Junxian He, Fengbin Tu, and Zhiyao Xie.
+\newblock {Dr. RTL: Autonomous Agentic RTL Optimization through Tool-Grounded Self-Improvement}.
+\newblock \href{https://arxiv.org/abs/2604.14989v3}{arXiv:2604.14989v3}, 2026.
+
+\bibitem{chipseek}
+Zhirong Chen, Kaiyan Chang, Zhuolin Li, Cangyuan Li, Xinyang He, Chujie Chen, Mengdi Wang, Haobo Xu, Yinhe Han, Huawei Li, and Ying Wang.
+\newblock {ChipSeek: Optimizing Verilog Generation via EDA-Integrated Reinforcement Learning}.
+\newblock In {\em ACL (Volume 1, Long Papers)}, pages 25180--25201, 2026.
+\newblock \href{https://doi.org/10.18653/v1/2026.acl-long.1154}{doi:10.18653/v1/2026.acl-long.1154}. \href{https://arxiv.org/abs/2507.04736v2}{arXiv:2507.04736v2}.
+
+\bibitem{silicon}
+Shang Liu, Wenji Fang, Jing Wang, Ziyan Guo, Yao Lu, and Zhiyao Xie.
+\newblock {SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering}.
+\newblock \href{https://arxiv.org/abs/2612.20526v1}{arXiv:2612.20526v1}, 2026.
+
+\bibitem{formalrtl}
+Kezhi Li, Min Li, Xiangyu Wen, Shibo Zhao, Jieying Wu, Junhua Huang, and Qiang Xu.
+\newblock {FormalRTL: Verified RTL Synthesis at Scale}.
+\newblock \href{https://arxiv.org/abs/2603.08738v1}{arXiv:2603.08738v1}, 2026.
+
+\bibitem{vclare}
+Zhuorui Zhao, Bing Li, Yu~Li, Zheyu Yan, and Ulf Schlichtmann.
+\newblock {VClare: Resolving Imperfect Specifications in LLM-Based Verilog Generation}.
+\newblock \href{https://arxiv.org/abs/2607.24854v1}{arXiv:2607.24854v1}, 2026.
+
+\bibitem{triptych}
+Yinshuai Li, Jinyan Xu, Liangwei Qiu, Wei Peng, and Yinqian Zhang.
+\newblock {Triptych: Benchmarking LLM Agents on RTL Bugs with Linked Root Causes, Assertions, and Stimuli}.
+\newblock \href{https://arxiv.org/abs/2612.26821v1}{arXiv:2612.26821v1}, 2026.
+
+\bibitem{chipverilog}
+Yan Tan, Jiping Du, Xiangchen Meng, and Yangdi Lyu.
+\newblock {ChipVerilog: A Large-Scale OpenCores-Derived Benchmark for LLM-Based Verilog RTL Generation}.
+\newblock \href{https://arxiv.org/abs/2607.13079v3}{arXiv:2607.13079v3}, 2026.
+
+\bibitem{gatetruth}
+Meet Bhadra.
+\newblock {GateTruth: Auditing the Rigor of RTL Design Benchmarks via Mutation Testing}.
+\newblock \href{https://arxiv.org/abs/2608.12635v1}{arXiv:2608.12635v1}, 2026.
+
+\bibitem{veriscope}
+Wei Zhang, Jian Yang, Jiajun Wu, Junhang Cheng, Chufan He, Yihang Lou, and Xianglong Liu.
+\newblock {VeriScope: Measuring Verification-Ready Verilog Artifacts}.
+\newblock \href{https://arxiv.org/abs/2612.01356v1}{arXiv:2612.01356v1}, 2026.
+
+\bibitem{optilean}
+Felix Arnold, Giulio Girelli, Ryan Amaudruz, Renzo Andri, and Lukas Cavigelli.
+\newblock {OptiLean: Trusted and Scalable Agentic Hardware Optimization under Formal Specifications}.
+\newblock \href{https://arxiv.org/abs/2612.16515v1}{arXiv:2612.16515v1}, 2026.
+
+\bibitem{assertall}
+Yu~Zeng and Todd Swanson.
+\newblock {Compositional RTL Verification with Theorem Proving and Model Checking}.
+\newblock \href{https://arxiv.org/abs/2612.32439v1}{arXiv:2612.32439v1}, 2026.
+
+\bibitem{grade}
+Hepziba Susan, Shivaranjani~G. R., Malik Imran, Muhammad Rashid, Sumathi Gokulanathan, and Zain~Ul Abideen.
+\newblock {GRADE-RTL: Evaluating LLM-Generated RTL Beyond Compilation}.
+\newblock \href{https://arxiv.org/abs/2609.25335v1}{arXiv:2609.25335v1}, 2026.
+
+\bibitem{dertl}
+Yan Tan, Xiangchen Meng, Zijun Jiang, and Yangdi Lyu.
+\newblock {DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation}.
+\newblock \href{https://arxiv.org/abs/2612.40697v1}{arXiv:2612.40697v1}, 2026.
+
+\bibitem{autogate}
+Yiting Wang, Chenhui Deng, Chia-Tung Ho, Yanqing Zhang, Zhuo Feng, Cunxi Yu, Ang Li, Gang Qu, and Brucek Khailany.
+\newblock {AUTOGATE: Automated Clock Gating via Toggling-Aware LLM-based RTL Rewriting}.
+\newblock \href{https://arxiv.org/abs/2606.17461v1}{arXiv:2606.17461v1}, 2026.
+
+\bibitem{beyond}
+Felix Arnold, Ryan Amaudruz, Renzo Andri, and Lukas Cavigelli.
+\newblock {Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents}.
+\newblock \href{https://arxiv.org/abs/2612.01783v1}{arXiv:2612.01783v1}, 2026.
+
+\bibitem{rtlopt}
+Wenji Fang, Yao Lu, Jinghua Wang, and Zhiyao Xie.
+\newblock {Toward Autonomous RTL and Synthesis Optimization: Benchmarking and Self-Improving Agents}.
+\newblock \href{https://arxiv.org/abs/2611.13713v1}{arXiv:2611.13713v1}, 2026.
+
+\bibitem{posteda}
+Pengju Liu, Nuo Xu, Jinwei Tang, Yu~Cao, and Caiwen Ding.
+\newblock {Bridging the Last Mile of Circuit Design: PostEDA-Bench, a Hierarchical Benchmark for PPA Convergence and DRC Fixing}.
+\newblock \href{https://arxiv.org/abs/2605.06936v4}{arXiv:2605.06936v4}, 2026.
+
+\bibitem{hlseval}
+Stefan Abi-Karam and Callie Hao.
+\newblock {Benchmarking Agentic HLS Design Tasks With HLS-Eval}.
+\newblock \href{https://arxiv.org/abs/2609.09526v1}{arXiv:2609.09526v1}, 2026.
+
+\bibitem{turtle}
+Dario Garcia-Gasulla, Gokcen Kestor, Emanuele Parisi, Miquel Albert\'{i}-Binimelis, Cristian Gutierrez, Razine~Moundir Ghorab, Orlando Montenegro, Bernat Homs, and Miquel Moreto.
+\newblock {TuRTLe: A Unified Evaluation of LLMs for RTL Generation}.
+\newblock In {\em MLCAD}, pages 1--12, 2025.
+\newblock \href{https://doi.org/10.1109/MLCAD65511.2025.11189228}{doi:10.1109/MLCAD65511.2025.11189228}. \href{https://arxiv.org/abs/2504.01986v2}{arXiv:2504.01986v2}.
+
+\bibitem{circuitformer}
+Md~Touhidul Islam, Sujan~Kumar Saha, and Farimah Farahmandi.
+\newblock {CircuitFormer: A Circuit Language Model for Analog Topology Design from Natural Language Prompt}.
+\newblock \href{https://arxiv.org/abs/2605.05773v2}{arXiv:2605.05773v2}, 2026.
+
+\bibitem{toposizing}
+Ziming Wei, Zichen Kong, Yuan Wang, David~Z. Pan, and Xiyuan Tang.
+\newblock {TopoSizing: An LLM-Aided Framework of Topology-Based Understanding and Sizing for AMS Circuits}.
+\newblock {\em IEEE Trans. Comput.-Aided Des. Integr. Circuits Syst.}, 45(11):5136--5148, 2026.
+\newblock \href{https://doi.org/10.1109/TCAD.2026.3685525}{doi:10.1109/TCAD.2026.3685525}. \href{https://arxiv.org/abs/2509.14169v1}{arXiv:2509.14169v1}.
+
+\bibitem{calibrate}
+Antonio~J. Bujana and Aydin~I. Karsilayan.
+\newblock {A Self-Calibrating Framework for Analog Circuit Sizing Using LLM-Derived Analytical Equations}.
+\newblock \href{https://arxiv.org/abs/2604.07387v4}{arXiv:2604.07387v4}, 2026.
+
+\bibitem{roles}
+Xilai Dai and Saeed Mohammadi.
+\newblock {Who Plans, Who Edits? Verified, Cost-Aware Division of Labor for LLM-Driven Analog Layout Repair}.
+\newblock \href{https://arxiv.org/abs/2610.24234v2}{arXiv:2610.24234v2}, 2026.
+
+\bibitem{ft027}
+Yuxin Zhao, Zhiqin Zhang, Ni~Zhang, Jinhai Hu, Zhuoyi Lin, and Zhiguang Cao.
+\newblock {VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation}.
+\newblock \href{https://arxiv.org/abs/2612.23601v2}{arXiv:2612.23601v2}, 2026.
+
+\bibitem{constrained}
+Sarthak Bhardwaj.
+\newblock {Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes}.
+\newblock \href{https://arxiv.org/abs/2612.11765v1}{arXiv:2612.11765v1}, 2026.
+
+\bibitem{sar}
+Kentaro Yoshioka.
+\newblock {The Era of Vibe Tapeout: Dark Age or Golden Age for Analog Circuit Design?}
+\newblock \href{https://arxiv.org/abs/2610.15240v2}{arXiv:2610.15240v2}, 2026.
+
+\bibitem{tsumiki}
+Kentaro Yoshioka.
+\newblock {TSUMIKI: Local Open-Weight LLMs for Analog IC Layout Behind the Foundry Firewall}.
+\newblock \href{https://arxiv.org/abs/2612.03056v1}{arXiv:2612.03056v1}, 2026.
+
+\bibitem{iclayout}
+Zhangmai Li, Tianrui Ma, Zheng Weng, Mo~Zou, Zidong Du, Yifan Hao, Yongwei Zhao, Wei Li, Jing Li, Qi~Guo, and Yunji Chen.
+\newblock {ICLayout-Bench: Benchmarking LLM Agents for Custom Circuit Layout Design}.
+\newblock \href{https://arxiv.org/abs/2611.12982v1}{arXiv:2611.12982v1}, 2026.
+
+\bibitem{robust}
+Christian Pilato.
+\newblock {Reproducible but Not Robust: An Empirical Study of Open-Source RTL-to-GDS Flows}.
+\newblock \href{https://arxiv.org/abs/2612.09567v1}{arXiv:2612.09567v1}, 2026.
+
+\bibitem{npu}
+Shaohua Dong.
+\newblock {Chip Design by Conversation: A 125 mm$^2$ NPU Array from RTL to Layout}.
+\newblock \href{https://arxiv.org/abs/2612.36377v1}{arXiv:2612.36377v1}, 2026.
+
+\bibitem{aion}
+Filippo Quadri, Davide Schiavone, David Mallas\'{e}n, and David Atienza.
+\newblock {The Model Draws, the Tools Decide: A Fully Open-Source, AI-Driven Extension of the 130nm IHP SG13G2 PDK}.
+\newblock \href{https://arxiv.org/abs/2612.07261v1}{arXiv:2612.07261v1}, 2026.
+
+\bibitem{ft075}
+Guanyuan Pan, Shuai Wang, Yugui Lin, Tiansheng Zhou, Pietro Li\`{o}, Zhenxin Zhao, and Yaqi Wang.
+\newblock {VLM-CAD: VLM-Optimized Collaborative Agent Design Workflow for Analog Circuit Sizing}.
+\newblock \href{https://arxiv.org/abs/2601.07315v5}{arXiv:2601.07315v5}, 2026.
+
+\bibitem{ft067}
+Jiale Liu, Taiyu Zhou, and Tianqi Jiang.
+\newblock {Veri-Sure: Multi-Agent RTL Code Generation with Temporal Tracing, Slicing and Formal Verification}.
+\newblock \href{https://arxiv.org/abs/2601.19747v2}{arXiv:2601.19747v2}, 2026.
+
+\bibitem{ft096}
+Angshuman Chakravertty, Rahul Koshti, Buddhi~Prakash Sharma, and Vinay Chamola.
+\newblock {Benchmarking LLMs for Verilog Design Flows}.
+\newblock \href{https://arxiv.org/abs/2607.22759v1}{arXiv:2607.22759v1}, 2026.
+
+\bibitem{ft143}
+Yan Tan, Xiangchen Meng, Zijun Jiang, and Yangdi Lyu.
+\newblock {AutoVeriFix+: High-Correctness RTL Generation via Trace-Aware Causal Fix and Semantic Redundancy Pruning}.
+\newblock \href{https://arxiv.org/abs/2603.11489v1}{arXiv:2603.11489v1}, 2026.
+
+\bibitem{ft200}
+Hanqi Lyu, Di~Huang, Yaoyu Zhu, Kangcheng Liu, Bohan Dou, Chongxiao Li, Pengwei Jin, Shuyao Cheng, Rui Zhang, Zidong Du, Qi~Guo, Xing Hu, and Yunji Chen.
+\newblock {LocalV: Exploiting Information Locality for IP-level Verilog Generation}.
+\newblock \href{https://openreview.net/forum?id=jiFcyj5VLe}{OpenReview, manuscript arXiv:2602.00704v1}, 2026.
+
+\bibitem{ft009}
+Haocheng Ma, Guanyuan Chen, and Yier Jin.
+\newblock {VeriPower: A Spiral Approach to Agentic Chip Design and Verification}.
+\newblock \href{https://arxiv.org/abs/2612.01084v1}{arXiv:2612.01084v1}, 2026.
+
+\bibitem{ft082}
+Tairan Cheng, Yi~Liu, Dongsheng Zuo, Zhengyuan Shi, Hongji Zhang, Xiangfei Hu, Maoshuo He, Hao Yan, and Qiang Xu.
+\newblock {HINT: Toward an Executable Hardware-Intent Representation Layer for LLM-Driven RTL Generation}.
+\newblock \href{https://arxiv.org/abs/2608.07625v2}{arXiv:2608.07625v2}, 2026.
+
+\bibitem{ft098}
+Xiangfei Kong, Tasnim Tabassum, Marwan Abdelwahab, and Hao Zheng.
+\newblock {A Progressive Approach to Synthesizable RTL Design Generation Using LLMs}.
+\newblock \href{https://arxiv.org/abs/2607.18519v1}{arXiv:2607.18519v1}, 2026.
+
+\bibitem{ft058}
+Ziming Wei, Bingyang Liu, and David~Z. Pan.
+\newblock {CASCoDe: A Closed-Loop Agentic Framework for Analog Sizing and Layout Co-Design}.
+\newblock \href{https://arxiv.org/abs/2611.11710v1}{arXiv:2611.11710v1}, 2026.
+
+\bibitem{ft048}
+Wuqian Tang, Fangzhou Liu, Ruijie Wang, TingTing Hwang, Bei Yu, and Chun-Yao Wang.
+\newblock {RTLREX: LLM-Guided Framework for Exact High-Level RTL Recovery}.
+\newblock \href{https://arxiv.org/abs/2611.10798v2}{arXiv:2611.10798v2}, 2026.
+
+\bibitem{ft106}
+Zhihan Xiao, Hongbing Lang, Zhe Zhao, Luke~Ztz Hu, and Songping Mai.
+\newblock {Shift-Left High-Level Synthesis Verification via Knowledge-Augmented LLM Agent}.
+\newblock \href{https://arxiv.org/abs/2606.17128v3}{arXiv:2606.17128v3}, 2026.
+
+\bibitem{ft150}
+Gus~Henry Smith, Sandesh Adhikary, Vineet Thumuluri, Karthik Suresh, Vivek Pandit, Kartik Hegde, Hamid Shojaei, and Chandra Bhagavatula.
+\newblock {DUET: Agentic Design Understanding via Experimentation and Testing}.
+\newblock In {\em DVCon U.S.}, 2026.
+\newblock \href{https://dvcon-proceedings.org/document/duet-agentic-design-understanding-via-experimentation-and-testing/}{Proceedings}. \href{https://arxiv.org/abs/2512.06247v2}{arXiv:2512.06247v2}.
+
+\end{thebibliography}
